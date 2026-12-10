@@ -1,5 +1,5 @@
 const path = require('node:path');
-require('dotenv').config({ path: path.resolve(__dirname, '../../.env'), quiet: true });
+require('dotenv').config({ path: path.resolve(__dirname, '../../../.env'), quiet: true });
 
 function integer(env, name, fallback, min, max) {
   const value = env[name] === undefined ? fallback : Number(env[name]);

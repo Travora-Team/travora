@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 100" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="frontWaveGrad" x1="0" y1="20" x2="430" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9CD5FC" stop-opacity="0.72"/>
+      <stop offset="48%" stop-color="#6FC2FA" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#96D2FB" stop-opacity="0.70"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 100 L0 68 C116 32, 224 44, 318 66 C366 77, 404 62, 430 44 L430 100 Z" fill="url(#frontWaveGrad)"/>
+  <path d="M0 100 L0 82 C130 56, 252 68, 430 58 L430 100 Z" fill="#FFFFFF" fill-opacity="0.28"/>
+</svg>

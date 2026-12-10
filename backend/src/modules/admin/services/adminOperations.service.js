@@ -1,6 +1,7 @@
 const crypto = require('crypto');
 const ApiError = require('../../../shared/utils/ApiError');
 const { slugify } = require('../../../shared/utils/slugify');
+const { sendPartnerLifecycleEmail } = require('../../../shared/services/notificationService');
 
 function createAdminOperationsService(pool, { ensureSeedData, resolveAdminReviewerId }) {
   async function getProviders({ status, kind, search } = {}) {
@@ -293,7 +294,39 @@ function createAdminOperationsService(pool, { ensureSeedData, resolveAdminReview
       );
 
       await client.query('COMMIT');
-      return updatedRes.rows[0];
+
+      // Send Approval or Rejection email (with rejection reason) to Partner
+      let emailNotification = null;
+      if (status === 'approved' || status === 'rejected') {
+        const provInfoRes = await pool
+          .query(
+            `SELECT p.name_ar, p.contact_email, u.email AS owner_email, u.display_name
+             FROM travora.providers p
+             LEFT JOIN travora.users u ON u.id = p.owner_user_id
+             WHERE p.id = $1 LIMIT 1`,
+            [app.provider_id]
+          )
+          .catch(() => ({ rows: [] }));
+        const provInfo = provInfoRes.rows[0];
+        const recipientEmail = provInfo?.contact_email || provInfo?.owner_email;
+        if (recipientEmail) {
+          emailNotification = await sendPartnerLifecycleEmail(
+            status === 'approved' ? 'PARTNER_APPROVED_TO_PARTNER' : 'PARTNER_REJECTED_TO_PARTNER',
+            {
+              toEmail: recipientEmail,
+              partnerName: provInfo?.name_ar || app.legal_name,
+              applicantName: provInfo?.display_name || 'شريك ترافورا',
+              registrationReference: app.registration_reference,
+              decisionNotes: notes,
+            }
+          );
+        }
+      }
+
+      return {
+        ...updatedRes.rows[0],
+        emailNotification,
+      };
     } catch (err) {
       await client.query('ROLLBACK');
       throw err;

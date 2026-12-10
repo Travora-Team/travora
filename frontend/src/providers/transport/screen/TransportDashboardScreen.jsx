@@ -1,40 +1,119 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
+import transportImg from '../../../assets/section4/transport.webp';
 import { useAuth } from '../../../shared/context/AuthContext';
-import { ProviderWorkspaceBar } from '../../../shared/components/ProviderWorkspaceBar';
+import { useLanguage } from '../../../shared/context/LanguageContext';
+import {
+  ProviderAreaChart,
+  ProviderDashboardShell,
+} from '../../../shared/components/ProviderDashboardShell';
+import { DashboardStatsStrip } from '../../../shared/components/DashboardModal';
+import {
+  ProviderReelsTab,
+  ProviderSupportTab,
+} from '../../../shared/components/ProviderSharedTabs';
 import { transportProviderApi } from '../api/transportApi';
-import { TransportSvgAnimation } from '../components/TransportSvgAnimation';
-import { TRANSPORT_SUBTYPES } from '../models/transportModel';
+import {
+  TransportBookingsTab,
+  TransportCustomersTab,
+  TransportFleetTab,
+  TransportPayoutsTab,
+  TransportReportsTab,
+  TransportRoutesTab,
+  TransportSettingsTab,
+} from '../components/TransportTabs';
+
+const SUBTYPES = [
+  { id: 'transport_company', ar: 'شركة نقل سياحي', en: 'Transport Company' },
+  { id: 'car_owner', ar: 'مالك سيارة خاصة', en: 'Private Car Owner' },
+  { id: 'car_rental', ar: 'تأجير سيارات', en: 'Car Rental' },
+];
+
+function VehicleDistributionDonut({ isAr, counts = {}, total = 0 }) {
+  const sedan = Number(counts.sedan) || 0;
+  const van = Number(counts.van) || 0;
+  const bus = Number(counts.bus) || 0;
+  const sum = sedan + van + bus || 1;
+  const r = 42;
+  const circ = 2 * Math.PI * r;
+  const seg1 = (sedan / sum) * circ;
+  const seg2 = (van / sum) * circ;
+  const seg3 = (bus / sum) * circ;
+
+  return (
+    <div className="rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+      <h3 className="text-sm font-black text-[#0D2447]">
+        {isAr ? 'توزيع الحجوزات حسب نوع المركبة' : 'Bookings by Vehicle Type'}
+      </h3>
+      <div className="mt-3 flex items-center justify-between gap-3">
+        <div className="relative h-28 w-28 shrink-0">
+          <svg viewBox="0 0 110 110" className="h-full w-full -rotate-90">
+            <circle cx="55" cy="55" r={r} fill="none" stroke="#EEF4FA" strokeWidth="14" />
+            {total > 0 && (
+              <>
+                <circle cx="55" cy="55" r={r} fill="none" stroke="#0099FF" strokeWidth="14" strokeDasharray={`${seg1} ${circ}`} strokeDashoffset="0" />
+                <circle cx="55" cy="55" r={r} fill="none" stroke="#00C8A8" strokeWidth="14" strokeDasharray={`${seg2} ${circ}`} strokeDashoffset={-seg1} />
+                <circle cx="55" cy="55" r={r} fill="none" stroke="#9B51E0" strokeWidth="14" strokeDasharray={`${seg3} ${circ}`} strokeDashoffset={-(seg1 + seg2)} />
+              </>
+            )}
+          </svg>
+          <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
+            <span className="text-lg font-black text-[#0D2447] leading-none">{total}</span>
+            <span className="text-[10px] font-bold text-[#64748B]">{isAr ? 'رحلة' : 'trips'}</span>
+          </div>
+        </div>
+
+        <div className="flex-1 space-y-2 text-xs">
+          {[
+            { color: 'bg-[#0099FF]', ar: 'سيارات سيدان', en: 'Sedan', val: sedan },
+            { color: 'bg-[#00C8A8]', ar: 'ميني فان', en: 'Minivan', val: van },
+            { color: 'bg-[#9B51E0]', ar: 'باص سياحي', en: 'Tourist Bus', val: bus },
+          ].map((row) => (
+            <div key={row.ar} className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-1.5">
+                <span className={`h-2.5 w-2.5 rounded-full ${row.color}`} />
+                <span className="font-bold text-[#475569]">{isAr ? row.ar : row.en}</span>
+              </div>
+              <span className="font-black text-[#0D2447]">{row.val}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export function TransportDashboardScreen() {
   const { user } = useAuth();
+  const { isAr } = useLanguage();
   const [data, setData] = useState(null);
+  const [subtype, setSubtype] = useState('transport_company');
   const [loading, setLoading] = useState(true);
-  const [selectedSubtype, setSelectedSubtype] = useState(
-    user?.transportSubtype || 'transport_company'
-  );
-  const [activeTab, setActiveTab] = useState('fleet');
-  const [submitting, setSubmitting] = useState(false);
-  const [busyId, setBusyId] = useState(null);
-  const [bannerMsg, setBannerMsg] = useState('');
-  const [editingServiceId, setEditingServiceId] = useState(null);
-  const [editPriceEgp, setEditPriceEgp] = useState(2200);
+  const [activeTab, setActiveTab] = useState('overview');
+  const [banner, setBanner] = useState({ msg: '', isErr: false });
 
-  const [vehicleForm, setVehicleForm] = useState({
-    nameAr: '',
-    serviceType: 'airport_transfer',
-    seats: 4,
-    luggageCapacity: 4,
-    priceEgp: 2200,
-    plateReference: 'م ص ر 742',
-    citySlug: 'cairo',
-  });
+  useEffect(() => {
+    let active = true;
+    transportProviderApi
+      .getDashboard({ providerId: user?.providerId, userId: user?.id, subtype })
+      .then((res) => {
+        if (active) setData(res);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [user, subtype]);
 
-  const refreshDashboard = useCallback(async () => {
+  const refreshDashboard = async () => {
+    setLoading(true);
     try {
       const res = await transportProviderApi.getDashboard({
         providerId: user?.providerId,
         userId: user?.id,
-        subtype: selectedSubtype,
+        subtype,
       });
       setData(res);
     } catch {
@@ -42,564 +121,330 @@ export function TransportDashboardScreen() {
     } finally {
       setLoading(false);
     }
-  }, [user?.id, user?.providerId, selectedSubtype]);
-
-  useEffect(() => {
-    refreshDashboard();
-  }, [refreshDashboard]);
-
-  const handleAddVehicle = async (e) => {
-    e.preventDefault();
-    if (!vehicleForm.nameAr.trim()) return;
-    setSubmitting(true);
-    setBannerMsg('');
-    try {
-      await transportProviderApi.addVehicleService({
-        providerId: data?.provider?.id || user?.providerId,
-        ...vehicleForm,
-      });
-      setVehicleForm({
-        nameAr: '',
-        serviceType: 'airport_transfer',
-        seats: 4,
-        luggageCapacity: 4,
-        priceEgp: 2200,
-        plateReference: `م ص ر ${Math.floor(100 + Math.random() * 899)}`,
-        citySlug: 'cairo',
-      });
-      setBannerMsg('تمت إضافة الخدمة والمركبة في جدولي transport_services و provider_vehicles بنجاح!');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر إضافة المركبة');
-    } finally {
-      setSubmitting(false);
-    }
   };
 
-  const handleSaveServicePrice = async (serviceId) => {
-    setBusyId(serviceId);
-    try {
-      await transportProviderApi.updateVehicleOrService(serviceId, {
-        priceEgp: Number(editPriceEgp),
-      });
-      setEditingServiceId(null);
-      setBannerMsg('تم تحديث تسعيرة خط النقل في قاعدة البيانات.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث السعر');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleArchiveService = async (serviceId) => {
-    setBusyId(serviceId);
-    try {
-      await transportProviderApi.updateVehicleOrService(serviceId, { status: 'archived' });
-      setBannerMsg('تم أرشفة خط النقل من الكتالوج.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر أرشفة خط النقل');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleToggleVehicleMaintenance = async (v) => {
-    setBusyId(v.id);
-    const nextStatus = v.status === 'active' ? 'maintenance' : 'active';
-    try {
-      await transportProviderApi.updateVehicleOrService(v.id, {
-        vehicleStatus: nextStatus,
-      });
-      setBannerMsg(
-        nextStatus === 'active'
-          ? 'تم إعادة تفعيل المركبة في الأسطول الجاهز للتشغيل.'
-          : 'تم تحويل المركبة إلى وضع الصيانة الدورية.'
-      );
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث حالة المركبة');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleUpdateBookingStatus = async (bookingId, status) => {
-    setBusyId(bookingId);
-    try {
-      await transportProviderApi.updateBookingStatus(bookingId, status);
-      setBannerMsg(
-        status === 'completed'
-          ? 'تم تسجيل إتمام توصيل المسافر بنجاح!'
-          : status === 'cancelled'
-            ? 'تم إلغاء حجز التوصيل.'
-            : 'تم تأكيد رحلة النقل.'
-      );
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث حالة الحجز');
-    } finally {
-      setBusyId(null);
-    }
+  const notify = (msg, isErr = false) => {
+    setBanner({ msg, isErr });
+    setTimeout(() => setBanner((b) => (b.msg === msg ? { msg: '', isErr: false } : b)), 4500);
   };
 
   const providerName =
-    data?.provider?.name_ar || user?.providerName || 'أسطول ترافورا للنقل الفاخر VIP';
+    data?.provider?.name_ar || user?.providerName || (isAr ? 'شركة النقل السياحي' : 'Tourism Transport Partner');
+  const providerCtx = { providerId: data?.provider?.id || user?.providerId, userId: user?.id };
   const stats = data?.stats || {};
-  const services = data?.services || [];
-  const vehicles = data?.vehicles || [];
+  const fleet = data?.fleet || [];
   const bookings = data?.bookings || [];
+  const routes = data?.routes || [];
+  const reels = data?.reels || [];
+  const payouts = data?.payouts || [];
+  const supportTickets = data?.supportTickets || [];
+  const settings = data?.settings || {};
 
-  const subtypeMeta =
-    TRANSPORT_SUBTYPES.find((s) => s.id === selectedSubtype) || TRANSPORT_SUBTYPES[0];
+  const navItems = [
+    { id: 'overview', icon: '⊞', labelAr: 'لوحة التحكم', labelEn: 'Dashboard' },
+    { id: 'bookings', icon: '📅', labelAr: 'إدارة الحجوزات', labelEn: 'Bookings', badge: bookings.length },
+    { id: 'fleet', icon: '🚐', labelAr: 'أسطول المركبات', labelEn: 'Vehicle Fleet', badge: fleet.length },
+    { id: 'routes', icon: '📍', labelAr: 'الرحلات والجولات', labelEn: 'Routes & Trips', badge: routes.length },
+    { id: 'reels', icon: '🎬', labelAr: 'الريلز', labelEn: 'Reels', badge: reels.length },
+    { id: 'customers', icon: '👥', labelAr: 'العملاء', labelEn: 'Customers' },
+    { id: 'reports', icon: '📊', labelAr: 'التقارير والإحصائيات', labelEn: 'Reports & Analytics' },
+    { id: 'payouts', icon: '💳', labelAr: 'المدفوعات', labelEn: 'Payouts' },
+    { id: 'settings', icon: '⚙️', labelAr: 'الإعدادات', labelEn: 'Settings' },
+    { id: 'support', icon: '🎧', labelAr: 'الدعم والمساعدة', labelEn: 'Help & Support', badge: stats.openSupportCount || 0 },
+  ];
 
   return (
-    <div
-      dir="rtl"
-      className="min-h-screen bg-gradient-to-b from-[#E6F4FF] via-[#F2F7FD] to-[#F8FAFC] text-[#0D2447] pt-24 pb-10 px-3 sm:px-6 font-['Cairo']"
+    <ProviderDashboardShell
+      providerName={providerName}
+      roleSubtitleAr="شركة النقل السياحي"
+      roleSubtitleEn="Tourism Transport Partner"
+      navItems={navItems}
+      activeTab={activeTab}
+      onSelectTab={setActiveTab}
+      onRefresh={refreshDashboard}
+      loading={loading}
+      notificationsCount={bookings.filter((b) => b.status === 'pending').length + (stats.openSupportCount || 0)}
     >
-      <div className="mx-auto max-w-6xl">
-        <ProviderWorkspaceBar
-          badgeLabel={`🚘 لوحة تحكم شريك النقل السياحي — ${subtypeMeta.label}`}
-          title={`مركز عمليات «${providerName}»`}
-          subtitle="إدارة حقيقية لخطوط النقل (transport_services)، مركبات الأسطول (provider_vehicles)، ومهام استقبال المطارات."
-          applicationStatus={data?.application?.status || user?.applicationStatus || 'approved'}
-          registrationReference={data?.application?.registration_reference || 'CR-EG-300891'}
+      {/* Scenic Transport Banner matching the uploaded mockup */}
+      <div className="relative overflow-hidden rounded-3xl border border-white/80 bg-white shadow-[0_12px_32px_rgba(13,36,71,0.06)] min-h-[144px]">
+        <img src={transportImg} alt="" className="absolute inset-0 h-full w-full object-cover object-center" />
+        <div
+          className={`absolute inset-0 ${
+            isAr
+              ? 'bg-gradient-to-l from-[#EAF4FD]/95 via-[#EAF4FD]/85 to-transparent'
+              : 'bg-gradient-to-r from-[#EAF4FD]/95 via-[#EAF4FD]/85 to-transparent'
+          }`}
         />
-
-        {/* Subtype Switcher */}
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-[#DCEBFA] bg-white p-2.5 shadow-2xs">
-          <span className="px-2 text-xs font-black text-[#0D2447]">
-            نمط تشغيل قطاع النقل والسيارات:
-          </span>
-          <div className="flex flex-wrap gap-1.5">
-            {TRANSPORT_SUBTYPES.map((sub) => {
-              const active = selectedSubtype === sub.id;
-              return (
+        <div className="relative z-10 flex h-full flex-col justify-center px-5 py-4 sm:px-7">
+          <div className="mb-1.5 flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-white/95 px-3 py-0.5 text-[10.5px] font-black text-emerald-700 shadow-2xs">
+              <span>✓</span>
+              <span>{isAr ? 'شريك نقل سياحي معتمد' : 'Verified Transport Partner'}</span>
+            </span>
+            <div className="flex flex-wrap gap-1">
+              {SUBTYPES.map((s) => (
                 <button
-                  key={sub.id}
+                  key={s.id}
                   type="button"
-                  onClick={() => setSelectedSubtype(sub.id)}
-                  className={`rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
-                    active
-                      ? 'bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-white shadow-2xs'
-                      : 'bg-[#F8FAFC] text-[#475569] hover:bg-[#EEF8FF]'
+                  onClick={() => setSubtype(s.id)}
+                  className={`rounded-full px-2.5 py-0.5 text-[10px] font-extrabold transition cursor-pointer ${
+                    subtype === s.id
+                      ? 'bg-[#0099FF] text-white'
+                      : 'bg-white/80 text-[#475569] hover:bg-white'
                   }`}
                 >
-                  {sub.icon} {sub.label}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* KPI Bar */}
-        <div className="mb-4 grid grid-cols-2 gap-2.5 sm:grid-cols-5">
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">المركبات المسجلة بالأسطول</div>
-            <div className="mt-1 text-base font-black text-[#0099FF]">
-              {vehicles.length} مركبات ({stats.activeVehiclesCount || vehicles.length} نشطة)
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">خطوط وخدمات النقل</div>
-            <div className="mt-1 text-base font-black text-[#0D2447]">
-              {services.length} خدمات مفعلة
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">نطاق التغطية الجغرافية</div>
-            <div className="mt-1 text-xs font-black text-[#FF8A00] truncate">
-              {(stats.coverageAreas || ['القاهرة', 'الجيزة']).join(' • ')}
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">حجوزات النقل الفعلية</div>
-            <div className="mt-1 text-base font-black text-[#00806B]">
-              {bookings.length} حجوزات
-            </div>
-          </div>
-          <div className="col-span-2 sm:col-span-1 rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">إجمالي عوائد النقل</div>
-            <div className="mt-1 text-base font-black text-[#0D2447]">
-              {(stats.totalRevenueEgp || 0).toLocaleString('ar-EG')} ج.م
-            </div>
-          </div>
-        </div>
-
-        {bannerMsg && (
-          <div className="mb-4 flex items-center justify-between rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-extrabold text-emerald-800">
-            <span>✓ {bannerMsg}</span>
-            <button type="button" onClick={() => setBannerMsg('')} className="text-emerald-700">
-              ✕
-            </button>
-          </div>
-        )}
-
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 items-start">
-          {/* Right Column */}
-          <aside className="lg:col-span-5 flex flex-col gap-4">
-            <div className="rounded-3xl border border-[#DCEBFA] bg-white p-4 shadow-[0_12px_32px_rgba(0,153,255,0.06)]">
-              <div className="mb-2 flex items-center justify-between">
-                <span className="text-xs font-black text-[#0D2447]">
-                  حركة الأسطول وخطوط النقل الذكية
-                </span>
-                <span className="rounded-full bg-[#EEF8FF] px-2.5 py-0.5 text-[10px] font-extrabold text-[#0077CC]">
-                  متصل بـ transport_services و provider_vehicles
-                </span>
-              </div>
-              <TransportSvgAnimation transportSubtype={selectedSubtype} />
-            </div>
-
-            <form
-              onSubmit={handleAddVehicle}
-              className="rounded-3xl border border-[#DCEBFA] bg-white p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,153,255,0.06)] space-y-3"
-            >
-              <div className="flex items-center justify-between">
-                <h2 className="text-sm font-black text-[#0D2447]">
-                  + إضافة سيارة وخط نقل للأسطول
-                </h2>
-                <span className="text-[10px] font-bold text-[#0099FF]">تسجيل مزدوج بالقاعدة</span>
-              </div>
-
-              <div>
-                <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                  اسم المركبة أو خط النقل بالعربية *
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={vehicleForm.nameAr}
-                  onChange={(e) => setVehicleForm((p) => ({ ...p, nameAr: e.target.value }))}
-                  placeholder="مثال: فان مرسيدس V-Class VIP استقبال مطار"
-                  className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                />
-              </div>
-
-              <div className="grid grid-cols-2 gap-2.5">
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    نوع الخدمة
-                  </label>
-                  <select
-                    value={vehicleForm.serviceType}
-                    onChange={(e) =>
-                      setVehicleForm((p) => ({ ...p, serviceType: e.target.value }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-2.5 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  >
-                    <option value="airport_transfer">استقبال مطار VIP</option>
-                    <option value="private_car">سيارة خاصة / إيجار يومي</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    السعر (ج.م)
-                  </label>
-                  <input
-                    type="number"
-                    min={200}
-                    value={vehicleForm.priceEgp}
-                    onChange={(e) =>
-                      setVehicleForm((p) => ({ ...p, priceEgp: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-3 gap-2">
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    المقاعد
-                  </label>
-                  <input
-                    type="number"
-                    min={1}
-                    max={50}
-                    value={vehicleForm.seats}
-                    onChange={(e) =>
-                      setVehicleForm((p) => ({ ...p, seats: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-2.5 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    الحقائب
-                  </label>
-                  <input
-                    type="number"
-                    min={0}
-                    max={30}
-                    value={vehicleForm.luggageCapacity}
-                    onChange={(e) =>
-                      setVehicleForm((p) => ({
-                        ...p,
-                        luggageCapacity: Number(e.target.value),
-                      }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-2.5 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    رقم اللوحة
-                  </label>
-                  <input
-                    type="text"
-                    value={vehicleForm.plateReference}
-                    onChange={(e) =>
-                      setVehicleForm((p) => ({ ...p, plateReference: e.target.value }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-2.5 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-              </div>
-
-              <button
-                type="submit"
-                disabled={submitting}
-                className="flex h-9 w-full items-center justify-center rounded-xl bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-xs font-extrabold text-white shadow-xs transition hover:-translate-y-0.5 disabled:opacity-60"
-              >
-                {submitting ? 'جارٍ الإضافة...' : '+ حفظ المركبة وإضافتها للأسطول'}
-              </button>
-            </form>
-          </aside>
-
-          {/* Left Column */}
-          <section className="lg:col-span-7 rounded-3xl border border-[#DCEBFA] bg-white p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,153,255,0.06)]">
-            <div className="flex flex-wrap items-center gap-2 border-b border-[#DCEBFA] pb-3">
-              {[
-                { id: 'fleet', label: `🚘 خدمات وخطوط النقل (${services.length})` },
-                { id: 'vehicles', label: `🚐 سجل المركبات (${vehicles.length})` },
-                { id: 'bookings', label: `✈️ حجوزات الاستقبال (${bookings.length})` },
-              ].map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`rounded-xl px-3.5 py-1.5 text-xs font-extrabold transition ${
-                    activeTab === tab.id
-                      ? 'bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-white shadow-2xs'
-                      : 'bg-[#F8FAFC] text-[#475569] hover:bg-[#EEF8FF]'
-                  }`}
-                >
-                  {tab.label}
+                  {isAr ? s.ar : s.en}
                 </button>
               ))}
             </div>
-
-            {loading ? (
-              <div className="py-12 text-center text-xs font-bold text-[#64748B]">
-                جارٍ تحميل بيانات الأسطول وحجوزات النقل من قاعدة البيانات...
-              </div>
-            ) : activeTab === 'fleet' ? (
-              <div className="mt-4 space-y-3">
-                {services.map((s) => {
-                  const priceEgp = Math.round((Number(s.price_minor) || 250000) / 100);
-                  const isBusy = busyId === s.id;
-                  const isEditing = editingServiceId === s.id;
-                  return (
-                    <div
-                      key={s.id}
-                      className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5 space-y-2.5"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                          <div className="flex items-center gap-2 flex-wrap">
-                            <span className="text-sm font-black text-[#0D2447]">{s.name_ar}</span>
-                            <span className="rounded-full bg-[#EEF8FF] border border-[#BCE3FF] px-2 py-0.5 text-[10px] font-extrabold text-[#0077CC]">
-                              {s.service_type === 'airport_transfer'
-                                ? 'استقبال مطار VIP'
-                                : 'سيارة خاصة / إيجار'}
-                            </span>
-                          </div>
-                          <div className="mt-1 text-[11px] text-[#64748B]">
-                            📍 {s.destination_name || 'القاهرة'} • {s.seats} مقاعد ركاب •{' '}
-                            {s.luggage_capacity} حقائب سفر
-                          </div>
-                        </div>
-                        <div className="text-left">
-                          <div className="text-sm font-black text-[#0099FF]">
-                            {priceEgp.toLocaleString('ar-EG')} ج.م
-                          </div>
-                        </div>
-                      </div>
-
-                      {isEditing ? (
-                        <div className="flex items-center gap-2 border-t border-[#DCEBFA] pt-2">
-                          <span className="text-[11px] font-bold">السعر الجديد (ج.م):</span>
-                          <input
-                            type="number"
-                            min={200}
-                            value={editPriceEgp}
-                            onChange={(e) => setEditPriceEgp(e.target.value)}
-                            className="h-8 w-24 rounded-lg border border-[#0099FF] bg-white px-2 text-xs font-bold"
-                          />
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleSaveServicePrice(s.id)}
-                            className="rounded-lg bg-[#0099FF] px-3 py-1 text-[11px] font-extrabold text-white"
-                          >
-                            حفظ
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => setEditingServiceId(null)}
-                            className="rounded-lg border border-[#DCEBFA] bg-white px-2.5 py-1 text-[11px] font-bold text-[#64748B]"
-                          >
-                            إلغاء
-                          </button>
-                        </div>
-                      ) : (
-                        <div className="flex flex-wrap items-center justify-end gap-2 border-t border-[#DCEBFA]/70 pt-2">
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => {
-                              setEditingServiceId(s.id);
-                              setEditPriceEgp(priceEgp);
-                            }}
-                            className="rounded-lg border border-[#BCE3FF] bg-white px-2.5 py-1 text-[11px] font-extrabold text-[#0077CC] hover:bg-[#EEF8FF]"
-                          >
-                            ✎ تعديل السعر
-                          </button>
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleArchiveService(s.id)}
-                            className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-bold text-red-700 hover:bg-red-100"
-                          >
-                            حذف الخط
-                          </button>
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            ) : activeTab === 'vehicles' ? (
-              <div className="mt-4 space-y-2.5">
-                {vehicles.map((v) => (
-                  <div
-                    key={v.id}
-                    className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5"
-                  >
-                    <div>
-                      <div className="flex items-center gap-2">
-                        <span className="text-sm font-black text-[#0D2447]">
-                          {v.make} {v.model}
-                        </span>
-                        <span className="rounded-full bg-white border border-[#DCEBFA] px-2.5 py-0.5 font-mono text-[11px] font-extrabold text-[#0077CC]">
-                          لوحة: {v.plate_reference || v.code}
-                        </span>
-                      </div>
-                      <div className="mt-1 text-[11px] text-[#64748B]">
-                        الفئة: {v.vehicle_type === 'van' ? 'فان عائلي VIP' : 'سيارة سيدان / SUV'} •{' '}
-                        {v.seats} مقاعد • {v.luggage_capacity} حقائب
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <span
-                        className={`rounded-full px-2.5 py-1 text-[10px] font-extrabold ${
-                          v.status === 'active'
-                            ? 'bg-[#E8FFFB] text-[#00806B]'
-                            : 'bg-amber-100 text-amber-800'
-                        }`}
-                      >
-                        {v.status === 'active' ? 'جاهزة بالخدمة' : 'في الصيانة'}
-                      </span>
-                      <button
-                        type="button"
-                        disabled={busyId === v.id}
-                        onClick={() => handleToggleVehicleMaintenance(v)}
-                        className="rounded-xl border border-[#BCE3FF] bg-white px-3 py-1 text-[11px] font-extrabold text-[#0077CC] hover:bg-[#EEF8FF]"
-                      >
-                        {v.status === 'active' ? 'تحويل للصيانة' : 'إعادة للخدمة'}
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            ) : (
-              <div className="mt-4 space-y-3">
-                {bookings.map((b) => {
-                  const isBusy = busyId === b.id;
-                  return (
-                    <div
-                      key={b.id}
-                      className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5 space-y-2.5"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                          <div className="flex items-center gap-2 flex-wrap">
-                            <span className="font-mono text-xs font-extrabold text-[#0099FF]">
-                              {b.reference}
-                            </span>
-                            <span className="text-xs font-black text-[#0D2447]">
-                              المسافر: {b.contact_name} ({b.passenger_count} ركاب)
-                            </span>
-                            <span
-                              className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
-                                b.status === 'completed'
-                                  ? 'bg-blue-100 text-blue-800'
-                                  : b.status === 'confirmed'
-                                    ? 'bg-[#E8FFFB] text-[#00806B]'
-                                    : 'bg-red-100 text-red-700'
-                              }`}
-                            >
-                              {b.status === 'completed'
-                                ? '✓ تم التوصيل'
-                                : b.status === 'confirmed'
-                                  ? 'رحلة مؤكدة'
-                                  : 'ملغاة'}
-                            </span>
-                          </div>
-                          <div className="mt-1 text-[11px] text-[#64748B]">
-                            🚘 من: {b.pickup_label} ← إلى: {b.dropoff_label}
-                          </div>
-                        </div>
-                        <div className="text-left">
-                          <div className="text-sm font-black text-[#0D2447]">
-                            {Math.round((Number(b.total_minor) || 0) / 100).toLocaleString('ar-EG')}{' '}
-                            ج.م
-                          </div>
-                        </div>
-                      </div>
-
-                      <div className="flex flex-wrap items-center justify-end gap-2 border-t border-[#DCEBFA]/70 pt-2">
-                        {b.status !== 'completed' && b.status !== 'cancelled' && (
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleUpdateBookingStatus(b.id, 'completed')}
-                            className="rounded-lg bg-[#00806B] px-3 py-1 text-[11px] font-extrabold text-white hover:bg-emerald-800"
-                          >
-                            ✓ تأكيد إتمام التوصيل
-                          </button>
-                        )}
-                        {b.status !== 'cancelled' && (
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleUpdateBookingStatus(b.id, 'cancelled')}
-                            className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-bold text-red-700 hover:bg-red-100"
-                          >
-                            إلغاء الرحلة
-                          </button>
-                        )}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            )}
-          </section>
+          </div>
+          <h1 className="text-lg sm:text-2xl font-black text-[#0D2447]">
+            {isAr ? 'مرحباً بك في لوحة تحكم النقل السياحي' : 'Welcome to Tourism Transport Dashboard'}
+          </h1>
+          <p className="mt-0.5 text-xs sm:text-sm font-semibold text-[#4A6B94]">
+            {isAr
+              ? 'إدارة أسطولك وخدمات النقل السياحي والحجوزات والمدفوعات بكل سهولة واحترافية'
+              : 'Manage your vehicle fleet, transfers, bookings, and payouts effortlessly'}
+          </p>
         </div>
       </div>
-    </div>
+
+      {banner.msg && (
+        <div
+          className={`rounded-2xl border px-4 py-2.5 text-xs font-extrabold ${
+            banner.isErr
+              ? 'border-rose-200 bg-rose-50 text-rose-700'
+              : 'border-emerald-200 bg-emerald-50 text-emerald-800'
+          }`}
+        >
+          {banner.isErr ? '✕ ' : '✓ '}
+          {banner.msg}
+        </div>
+      )}
+
+      {activeTab === 'overview' && (
+        <>
+          {/* 4 Pastel KPI Cards matching the mockup */}
+          <DashboardStatsStrip
+            items={[
+              {
+                label: isAr ? 'إجمالي الإيرادات' : 'Total Revenue',
+                value: Number(stats.totalRevenueEgp || 0).toLocaleString(isAr ? 'ar-EG' : 'en-US'),
+                unit: 'EGP',
+                icon: '💰',
+                bg: 'bg-[#FFF4E5]',
+              },
+              {
+                label: isAr ? 'حجوزات نشطة' : 'Active Bookings',
+                value: stats.activeBookingsCount || 0,
+                icon: '📅',
+                bg: 'bg-[#E8F4FF]',
+              },
+              {
+                label: isAr ? 'رحلة مكتملة' : 'Completed Trips',
+                value: stats.completedTripsCount || 0,
+                icon: '🚐',
+                bg: 'bg-[#E6FBF6]',
+              },
+              {
+                label: isAr ? 'طلبات دعم جديدة' : 'Support Requests',
+                value: stats.openSupportCount || 0,
+                icon: '🎧',
+                bg: 'bg-[#F1ECFF]',
+              },
+            ]}
+          />
+
+          {/* Middle Row: Latest Bookings List + Business Performance Area Chart */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div className="lg:col-span-5 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+              <div>
+                <div className="mb-3 flex items-center justify-between">
+                  <h2 className="text-sm font-black text-[#0D2447]">
+                    🛡️ {isAr ? 'أحدث الحجوزات' : 'Latest Bookings'}
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={() => setActiveTab('bookings')}
+                    className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
+                  >
+                    {isAr ? 'عرض الكل ←' : 'View All →'}
+                  </button>
+                </div>
+
+                {bookings.length === 0 ? (
+                  <div className="rounded-2xl border border-dashed border-[#DCEBFA] bg-[#F8FBFF] p-6 text-center text-xs font-bold text-[#64748B]">
+                    {isAr ? 'لا توجد حجوزات نقل حالياً.' : 'No bookings yet.'}
+                  </div>
+                ) : (
+                  <div className="space-y-2">
+                    {bookings.slice(0, 4).map((b) => (
+                      <div
+                        key={b.id}
+                        onClick={() => setActiveTab('bookings')}
+                        className="flex items-center justify-between gap-2 rounded-2xl border border-[#EEF4FA] bg-[#F8FBFF] px-3 py-2.5 hover:border-[#0099FF] transition cursor-pointer"
+                      >
+                        <div className="min-w-0">
+                          <div className="truncate text-xs font-black text-[#0D2447]">{b.vehicleName}</div>
+                          <div className="truncate text-[10.5px] text-[#64748B]">{b.tripDate} • {b.customerName}</div>
+                        </div>
+                        <span
+                          className={`shrink-0 rounded-full border px-2.5 py-0.5 text-[10px] font-extrabold ${
+                            b.status === 'pending'
+                              ? 'bg-sky-50 border-sky-200 text-sky-700'
+                              : b.status === 'cancelled'
+                                ? 'bg-amber-50 border-amber-200 text-amber-700'
+                                : 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                          }`}
+                        >
+                          {b.status === 'pending' ? (isAr ? 'قيد الانتظار' : 'Pending') : b.status === 'cancelled' ? (isAr ? 'معلقة' : 'Paused') : (isAr ? 'مؤكدة' : 'Confirmed')}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <button
+                type="button"
+                onClick={() => setActiveTab('bookings')}
+                className="mt-4 flex h-9 w-full items-center justify-center rounded-xl border border-[#DCEBFA] bg-[#F8FBFF] text-xs font-extrabold text-[#0077CC] hover:bg-[#EEF8FF] cursor-pointer"
+              >
+                {isAr ? '+ إدارة وتسجيل حجوزات النقل ←' : '+ Manage Transport Bookings →'}
+              </button>
+            </div>
+
+            <div className="lg:col-span-7">
+              <ProviderAreaChart
+                titleAr="أداء الأعمال"
+                titleEn="Business Performance"
+                metricLabelAr="ج.م إجمالي الإيرادات"
+                metricLabelEn="EGP Revenue"
+                totalValue={stats.totalRevenueEgp || 0}
+              />
+            </div>
+          </div>
+
+          {/* Bottom Row (3 cards matching the uploaded Transport mockup!) */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            {/* 1. Expand Services Promo Card */}
+            <div className="relative overflow-hidden rounded-3xl border border-[#DCEBFA] bg-gradient-to-br from-[#DDF1FF] via-[#EAF6FF] to-[#CBE9FF] p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+              <div>
+                <h3 className="text-base font-black text-[#0D2447]">
+                  📍 {isAr ? 'وسّع نطاق خدماتك' : 'Expand Your Reach'}
+                </h3>
+                <p className="mt-1 text-xs font-semibold text-[#4A6B94] leading-relaxed">
+                  {isAr
+                    ? 'أضف خطوط توصيل جديدة وفيديوهات ريلز لأسطولك لاستقبال المزيد من حجوزات المسافرين.'
+                    : 'Add new transfer routes and fleet reels to receive more bookings.'}
+                </p>
+              </div>
+              <div className="mt-4 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('routes')}
+                  className="rounded-full bg-[#0D2447] px-4 py-2 text-xs font-black text-white shadow-sm hover:bg-[#133463] cursor-pointer"
+                >
+                  {isAr ? 'عرض الفرص المتاحة ←' : 'Explore Routes →'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('reels')}
+                  className="rounded-full bg-white border border-[#BCE3FF] px-3.5 py-2 text-xs font-black text-[#0077CC] cursor-pointer"
+                >
+                  {isAr ? '🎬 نشر ريل' : '🎬 Reel'}
+                </button>
+              </div>
+            </div>
+
+            {/* 2. Vehicle Fleet Card */}
+            <div className="rounded-3xl border border-[#E3EEF8] bg-white p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+              <div className="flex items-center justify-between">
+                <h3 className="text-sm font-black text-[#0D2447]">{isAr ? 'أسطول المركبات' : 'Vehicle Fleet'}</h3>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('fleet')}
+                  className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
+                >
+                  {isAr ? 'إدارة الأسطول ←' : 'Manage Fleet →'}
+                </button>
+              </div>
+              <div className="mt-3 flex items-center justify-between gap-3">
+                <div>
+                  <div className="text-3xl font-black text-[#0D2447]">{stats.availableVehiclesCount || 0}</div>
+                  <div className="mt-1 inline-flex items-center gap-1 text-xs font-extrabold text-emerald-700">
+                    <span>●</span>
+                    <span>{isAr ? 'مركبة متاحة' : 'Vehicles Ready'}</span>
+                  </div>
+                </div>
+                <img
+                  src={transportImg}
+                  alt="Fleet"
+                  className="h-20 w-32 rounded-2xl object-cover shadow-xs"
+                />
+              </div>
+            </div>
+
+            {/* 3. Bookings Distribution Donut Chart */}
+            <VehicleDistributionDonut
+              isAr={isAr}
+              counts={stats.categoryCounts}
+              total={bookings.filter((b) => b.status !== 'cancelled').length}
+            />
+          </div>
+        </>
+      )}
+
+      {activeTab === 'bookings' && (
+        <TransportBookingsTab isAr={isAr} providerCtx={providerCtx} bookings={bookings} fleet={fleet} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'fleet' && (
+        <TransportFleetTab isAr={isAr} providerCtx={providerCtx} fleet={fleet} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'routes' && (
+        <TransportRoutesTab isAr={isAr} providerCtx={providerCtx} routes={routes} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'reels' && (
+        <ProviderReelsTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          providerName={providerName}
+          reels={reels}
+          onUpdated={refreshDashboard}
+          notify={notify}
+          api={transportProviderApi}
+          defaults={{
+            citySlug: 'cairo',
+            cityNameAr: 'القاهرة',
+            categoryAr: 'نقل وسيارات',
+            mediaKey: 'cairo',
+            tagsAr: 'نقل سياحي • ليموزين • مطار • سيارات VIP',
+            estimatedBudgetEgp: 1800,
+            bestTimeAr: 'متاح 24/7',
+          }}
+        />
+      )}
+
+      {activeTab === 'customers' && <TransportCustomersTab isAr={isAr} bookings={bookings} />}
+
+      {activeTab === 'reports' && (
+        <TransportReportsTab isAr={isAr} stats={stats} bookings={bookings} fleet={fleet} routes={routes} />
+      )}
+
+      {activeTab === 'payouts' && (
+        <TransportPayoutsTab isAr={isAr} providerCtx={providerCtx} payouts={payouts} stats={stats} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'settings' && (
+        <TransportSettingsTab key={data?.provider?.id || 'ts'} isAr={isAr} providerCtx={providerCtx} settings={settings} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'support' && (
+        <ProviderSupportTab isAr={isAr} providerCtx={providerCtx} supportTickets={supportTickets} onUpdated={refreshDashboard} notify={notify} api={transportProviderApi} />
+      )}
+    </ProviderDashboardShell>
   );
 }

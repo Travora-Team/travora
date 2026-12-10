@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
+import { useLanguage } from '../../../shared/context/LanguageContext';
 import { adminApi } from '../api/adminScreenApi';
 import {
   INITIAL_DESTINATION_FORM,
@@ -35,7 +36,9 @@ import {
 } from '../components/AdminModals';
 
 export default function AdminScreen() {
+  const { dir } = useLanguage();
   const [searchParams, setSearchParams] = useSearchParams();
+  const [mobileSidebarOpen, setMobileSidebarOpen] = useState(false);
   const activeTab = searchParams.get('tab') || 'overview';
 
   const setActiveTab = useCallback(
@@ -526,49 +529,75 @@ export default function AdminScreen() {
 
   const catalogTabsMeta = buildCatalogTabsMeta(catalog, allDestinations.length, featuredCount);
 
+  const pendingApplicationsList = (applications || []).filter((a) =>
+    ['submitted', 'in_review'].includes(a.status)
+  );
+  const openDisputesList = (disputes || []).filter((d) => d.status !== 'RESOLVED');
+
   return (
     <div
-      dir="rtl"
-      className="min-h-screen bg-gradient-to-b from-[#E6F4FF] via-[#F2F7FD] to-[#F8FAFC] text-[#0F172A] pb-12 font-['Cairo']"
+      dir={dir}
+      className="flex min-h-screen w-full bg-[#EEF5FC] text-[#0D2447] font-['Cairo']"
     >
-      <AdminHeader
-        currentMeta={currentMeta}
-        loading={loading}
-        onOpenNewDestination={openNewDestinationModal}
-        onOpenAllScreens={() => setShowAllScreensModal(true)}
-        onOpenHelp={() => setShowHelpModal(true)}
+      {/* الشريط الجانبي الأبيض بهوية Travora */}
+      <AdminSidebar
+        activeTab={activeTab}
+        onSelectTab={setActiveTab}
+        kpis={kpis}
+        destinationsCount={allDestinations.length}
+        mobileOpen={mobileSidebarOpen}
+        onCloseMobile={() => setMobileSidebarOpen(false)}
       />
 
-      {toast && (
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-3">
-          <div
-            className={`rounded-2xl px-4 py-2.5 text-xs font-extrabold flex items-center justify-between shadow-sm border ${
-              toast.type === 'error'
-                ? 'bg-[#FEE2E2] text-[#B91C1C] border-[#FCA5A5]'
-                : 'bg-[#DCFCE7] text-[#15803D] border-[#86EFAC]'
-            }`}
-          >
-            <span>{toast.text}</span>
-            <button
-              type="button"
-              onClick={() => setToast(null)}
-              className="text-current opacity-70 hover:opacity-100 cursor-pointer"
-            >
-              ✕
-            </button>
-          </div>
-        </div>
-      )}
-
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-4 flex flex-col lg:flex-row items-start gap-4">
-        <AdminSidebar
-          activeTab={activeTab}
+      {/* مساحة العمل الرئيسية (الهيدر العلوي + محتوى القسم النشط) */}
+      <div className="flex min-w-0 flex-1 flex-col">
+        <AdminHeader
+          currentMeta={currentMeta}
+          loading={loading}
+          pendingApplications={pendingApplicationsList}
+          openDisputes={openDisputesList}
           onSelectTab={setActiveTab}
-          kpis={kpis}
-          destinationsCount={allDestinations.length}
+          onOpenNewDestination={openNewDestinationModal}
+          onOpenApplications={() => setActiveTab('applications')}
+          onOpenDisputes={() => setActiveTab('disputes')}
+          onSelectApplication={(app) => {
+            setActiveTab('applications');
+            setSelectedApp(app);
+            setReviewNotes(app.decision_notes || '');
+          }}
+          onSelectDispute={(d) => {
+            setActiveTab('disputes');
+            setSelectedDispute(d);
+            setDisputeStatusNext(d.status);
+            setDisputePriorityNext(d.priority);
+            setDisputeReply('');
+          }}
+          onRefresh={loadAllAdminData}
+          onToggleMobileSidebar={() => setMobileSidebarOpen((v) => !v)}
         />
 
-        <main className="flex-1 w-full min-w-0 space-y-4">
+        {toast && (
+          <div className="mx-auto w-full max-w-[1380px] px-4 sm:px-6 pt-3">
+            <div
+              className={`rounded-xl px-4 py-2.5 text-xs font-extrabold flex items-center justify-between shadow-xs border ${
+                toast.type === 'error'
+                  ? 'bg-rose-50 text-rose-700 border-rose-200'
+                  : 'bg-emerald-50 text-emerald-700 border-emerald-200'
+              }`}
+            >
+              <span>{toast.text}</span>
+              <button
+                type="button"
+                onClick={() => setToast(null)}
+                className="text-current opacity-70 hover:opacity-100 cursor-pointer"
+              >
+                ✕
+              </button>
+            </div>
+          </div>
+        )}
+
+        <main className="mx-auto w-full max-w-[1380px] flex-1 px-4 sm:px-6 py-5 space-y-4">
           {activeTab === 'overview' && (
             <AdminOverviewTab
               overview={overview}

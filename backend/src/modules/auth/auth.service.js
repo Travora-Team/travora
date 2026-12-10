@@ -8,16 +8,7 @@ const { issueOTP, verifyOTP } = require('../../shared/services/otpService');
 const { parsePhoneNumberFromString } = require('libphonenumber-js');
 const createAdminSeedService = require('../admin/services/adminSeed.service');
 
-const DEMO_LOGIN_EMAILS = new Set([
-  'admin@travora.eg',
-  'eng.yousif.fares@gmail.com',
-  'nile.palace@travora.eg',
-  'elgouna.dining@travora.eg',
-  'luxor.guides@travora.eg',
-  'cairo.vip.fleet@travora.eg',
-  'siwa.oasis.resort@travora.eg',
-  'ahmed.mansour@example.com',
-]);
+const DEMO_LOGIN_EMAILS = new Set(['admin@travora.eg']);
 
 function normalizePhone(phone) {
   if (!phone) return null;
@@ -39,6 +30,7 @@ function formatUser(row) {
     email: row.email,
     phoneNumber: row.phone_e164 || row.phone_number || null,
     phone: row.phone_e164 || row.phone_number || null,
+    avatarUrl: row.avatar_url || null,
     role: row.role || 'traveler',
     status: row.status || 'active',
     account_status: row.status === 'active' ? (isEmailVerified || isPhoneVerified ? 'ACTIVE' : 'PENDING_VERIFICATION') : (row.status || '').toUpperCase(),
@@ -50,9 +42,9 @@ function formatUser(row) {
   };
 }
 
-const userColumns = `id, display_name, email, phone_e164, role, status,
+const userColumns = `id, display_name, email, phone_e164, avatar_url, role, status,
   email_verified_at, phone_verified_at, created_at`;
-const publicFields = `u.id, u.display_name, u.email, u.phone_e164, u.role, u.status,
+const publicFields = `u.id, u.display_name, u.email, u.phone_e164, u.avatar_url, u.role, u.status,
   u.email_verified_at, u.phone_verified_at, u.created_at`;
 const invalidCredentials = () => new ApiError(401, 'INVALID_CREDENTIALS', 'البريد الإلكتروني أو كلمة المرور غير صحيحة.');
 
@@ -75,7 +67,9 @@ function createAuthService(pool = defaultDb, config = loadConfig()) {
                 (SELECT pca.category_code FROM travora.provider_category_assignments pca WHERE pca.provider_id = p.id LIMIT 1) AS category_code,
                 pa.partner_type,
                 pa.transport_subtype,
-                pa.status AS application_status
+                pa.status AS application_status,
+                pa.decision_notes,
+                pa.registration_reference
          FROM travora.providers p
          LEFT JOIN travora.provider_applications pa ON pa.provider_id = p.id
          WHERE p.owner_user_id = $1
@@ -111,6 +105,8 @@ function createAuthService(pool = defaultDb, config = loadConfig()) {
         providerType: normalizedType,
         transportSubtype: prov.transport_subtype || (normalizedType === 'transport' ? 'transport_company' : null),
         applicationStatus: prov.application_status || (prov.provider_status === 'active' ? 'approved' : 'submitted'),
+        decisionNotes: prov.decision_notes || null,
+        registrationReference: prov.registration_reference || null,
       };
     } catch {
       return {
@@ -363,7 +359,9 @@ function createAuthService(pool = defaultDb, config = loadConfig()) {
       );
       if (!result.rowCount) throw invalidCredentials();
       await client.query('UPDATE travora.users SET last_login_at = now() WHERE id = $1', [identity.id]);
-      const user = await enrichUser(client, formatUser(result.rows[0]));
+      // Use pool (not the transaction client) for optional read-only enrichment so any
+      // schema fallback never aborts the active PostgreSQL transaction (25P02).
+      const user = await enrichUser(pool, formatUser(result.rows[0]));
       return { user, session: await createSession(client, identity.id, deviceLabel, previousToken) };
     });
   }
@@ -390,6 +388,237 @@ function createAuthService(pool = defaultDb, config = loadConfig()) {
     );
   }
 
+  async function forgotPassword({ email, ipAddress = null } = {}) {
+    const cleanEmail = String(email || '').trim().toLowerCase();
+    if (!cleanEmail || !cleanEmail.includes('@')) {
+      throw new ApiError(400, 'VALIDATION_ERROR', 'يرجى إدخال بريد إلكتروني صحيح.');
+    }
+
+    const userRes = await pool.query(
+      `SELECT id, email, display_name FROM travora.users WHERE lower(email) = $1 LIMIT 1`,
+      [cleanEmail]
+    );
+    const userRow = userRes.rows[0];
+    if (!userRow) {
+      return {
+        sent: true,
+        message: 'إذا كان البريد مسجلاً لدينا فقد تم إرسال رمز استعادة كلمة المرور.',
+      };
+    }
+
+    const otpInfo = await issueOTP({
+      userId: userRow.id,
+      channel: 'EMAIL',
+      purpose: 'PASSWORD_RESET',
+      target: userRow.email,
+      ipAddress,
+      pool,
+      config,
+    });
+
+    return {
+      sent: true,
+      message: 'تم إرسال رمز استعادة كلمة المرور إلى بريدك الإلكتروني بنجاح.',
+      ...(otpInfo?.devCode ? { devCode: otpInfo.devCode } : {}),
+    };
+  }
+
+  async function resetPassword({ email, code, newPassword } = {}) {
+    const cleanEmail = String(email || '').trim().toLowerCase();
+    if (!cleanEmail || !code || String(code).trim().length < 4) {
+      throw new ApiError(400, 'VALIDATION_ERROR', 'يرجى إدخال البريد الإلكتروني ورمز التحقق.');
+    }
+    if (!newPassword || String(newPassword).length < 8) {
+      throw new ApiError(400, 'VALIDATION_ERROR', 'يجب أن تكون كلمة المرور الجديدة 8 أحرف على الأقل.');
+    }
+
+    const userRes = await pool.query(
+      `SELECT id, email FROM travora.users WHERE lower(email) = $1 LIMIT 1`,
+      [cleanEmail]
+    );
+    const userRow = userRes.rows[0];
+    if (!userRow) {
+      throw new ApiError(400, 'INVALID_OTP', 'رمز التحقق غير صحيح أو منتهي الصلاحية.');
+    }
+
+    await verifyOTP(pool, {
+      userId: userRow.id,
+      channel: 'EMAIL',
+      purpose: 'PASSWORD_RESET',
+      code: String(code).trim(),
+    });
+
+    const newHash = await hashPassword(String(newPassword));
+    await pool.query(
+      `UPDATE travora.auth_identities
+       SET password_hash = $2, updated_at = now()
+       WHERE user_id = $1 AND provider = 'password'`,
+      [userRow.id, newHash]
+    );
+    await pool.query(
+      `UPDATE travora.sessions SET revoked_at = COALESCE(revoked_at, now()) WHERE user_id = $1`,
+      [userRow.id]
+    );
+
+    return {
+      reset: true,
+      message: 'تم تغيير كلمة المرور بنجاح! يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة.',
+    };
+  }
+
+  function parseDeviceSummary(uaRaw) {
+    const ua = String(uaRaw || '');
+    if (!ua) return { deviceName: 'جهاز غير معروف', browser: 'متصفح', os: 'غير محدد', icon: '💻' };
+    let browser = 'متصفح ويب';
+    if (/Edg\//i.test(ua)) browser = 'Microsoft Edge';
+    else if (/OPR\/|Opera/i.test(ua)) browser = 'Opera';
+    else if (/Chrome\//i.test(ua) && !/Chromium/i.test(ua)) browser = 'Google Chrome';
+    else if (/Firefox\//i.test(ua)) browser = 'Firefox';
+    else if (/Safari\//i.test(ua) && !/Chrome/i.test(ua)) browser = 'Safari';
+
+    let os = 'نظام غير محدد';
+    let icon = '💻';
+    if (/iPhone/i.test(ua)) {
+      os = 'iPhone';
+      icon = '📱';
+    } else if (/iPad/i.test(ua)) {
+      os = 'iPad';
+      icon = '📱';
+    } else if (/Android/i.test(ua)) {
+      os = 'Android';
+      icon = '📱';
+    } else if (/Mac OS X|Macintosh/i.test(ua)) {
+      os = 'macOS';
+      icon = '💻';
+    } else if (/Windows/i.test(ua)) {
+      os = 'Windows';
+      icon = '🖥️';
+    } else if (/Linux/i.test(ua)) {
+      os = 'Linux';
+      icon = '💻';
+    }
+
+    return {
+      deviceName: `${browser} على ${os}`,
+      browser,
+      os,
+      icon,
+    };
+  }
+
+  async function changePassword(auth, { currentPassword, newPassword, revokeOtherSessions: shouldRevokeOthers = true } = {}) {
+    if (!auth?.user?.id) {
+      throw new ApiError(401, 'AUTH_REQUIRED', 'يرجى تسجيل الدخول أولاً.');
+    }
+    if (!currentPassword || typeof currentPassword !== 'string') {
+      throw new ApiError(400, 'VALIDATION_ERROR', 'يرجى إدخال كلمة المرور الحالية.');
+    }
+    if (!newPassword || typeof newPassword !== 'string' || newPassword.length < 8 || newPassword.length > 128) {
+      throw new ApiError(400, 'VALIDATION_ERROR', 'يجب أن تتكون كلمة المرور الجديدة من 8 أحرف على الأقل.');
+    }
+    if (currentPassword === newPassword) {
+      throw new ApiError(400, 'SAME_PASSWORD', 'يجب أن تختلف كلمة المرور الجديدة عن كلمة المرور الحالية.');
+    }
+
+    const { rows } = await pool.query(
+      `SELECT password_hash FROM travora.auth_identities WHERE user_id = $1 AND provider = 'password' LIMIT 1`,
+      [auth.user.id]
+    );
+    const identity = rows[0];
+    const isMatch = await verifyPassword(identity?.password_hash, currentPassword);
+    if (!identity || !isMatch) {
+      throw new ApiError(401, 'INVALID_CURRENT_PASSWORD', 'كلمة المرور الحالية غير صحيحة.');
+    }
+
+    const newHash = await hashPassword(newPassword);
+    await pool.query(
+      `UPDATE travora.auth_identities
+       SET password_hash = $2, updated_at = now()
+       WHERE user_id = $1 AND provider = 'password'`,
+      [auth.user.id, newHash]
+    );
+
+    let revokedCount = 0;
+    if (shouldRevokeOthers && auth.sessionId) {
+      const rev = await pool.query(
+        `UPDATE travora.sessions
+         SET revoked_at = COALESCE(revoked_at, now())
+         WHERE user_id = $1 AND id <> $2 AND revoked_at IS NULL`,
+        [auth.user.id, auth.sessionId]
+      );
+      revokedCount = rev.rowCount || 0;
+    }
+
+    return {
+      changed: true,
+      revokedOtherSessions: revokedCount,
+      message:
+        revokedCount > 0
+          ? `تم تغيير كلمة المرور بنجاح وتسجيل الخروج من ${revokedCount} جهاز آخر.`
+          : 'تم تغيير كلمة المرور بنجاح بأمان.',
+    };
+  }
+
+  async function listSessions(auth) {
+    if (!auth?.user?.id) {
+      throw new ApiError(401, 'AUTH_REQUIRED', 'يرجى تسجيل الدخول أولاً.');
+    }
+    const { rows } = await pool.query(
+      `SELECT id, device_label, created_at, last_seen_at, expires_at
+       FROM travora.sessions
+       WHERE user_id = $1 AND revoked_at IS NULL AND expires_at > now()
+       ORDER BY (id = $2) DESC, last_seen_at DESC`,
+      [auth.user.id, auth.sessionId]
+    );
+    return rows.map((row) => {
+      const parsed = parseDeviceSummary(row.device_label);
+      return {
+        id: row.id,
+        ...parsed,
+        rawAgent: row.device_label || '',
+        createdAt: row.created_at,
+        lastSeenAt: row.last_seen_at,
+        expiresAt: row.expires_at,
+        isCurrent: row.id === auth.sessionId,
+      };
+    });
+  }
+
+  async function revokeSession(auth, sessionId) {
+    if (!auth?.user?.id) {
+      throw new ApiError(401, 'AUTH_REQUIRED', 'يرجى تسجيل الدخول أولاً.');
+    }
+    if (!sessionId) {
+      throw new ApiError(400, 'VALIDATION_ERROR', 'معرّف الجلسة مطلوب.');
+    }
+    if (sessionId === auth.sessionId) {
+      throw new ApiError(400, 'CANNOT_REVOKE_CURRENT', 'استخدم زر تسجيل الخروج لإنهاء جلستك الحالية.');
+    }
+    const res = await pool.query(
+      `UPDATE travora.sessions
+       SET revoked_at = COALESCE(revoked_at, now())
+       WHERE id = $1 AND user_id = $2 AND revoked_at IS NULL`,
+      [sessionId, auth.user.id]
+    );
+    if (!res.rowCount) {
+      throw new ApiError(404, 'SESSION_NOT_FOUND', 'الجلسة غير موجودة أو تم إنهاؤها بالفعل.');
+    }
+    return { revoked: true };
+  }
+
+  async function revokeOtherSessions(auth) {
+    if (!auth?.user?.id) {
+      throw new ApiError(401, 'AUTH_REQUIRED', 'يرجى تسجيل الدخول أولاً.');
+    }
+    const res = await pool.query(
+      `UPDATE travora.sessions
+       SET revoked_at = COALESCE(revoked_at, now())
+       WHERE user_id = $1 AND id <> $2 AND revoked_at IS NULL`,
+      [auth.user.id, auth.sessionId]
+    );
+    return { revokedCount: res.rowCount || 0 };
+  }
+
   return {
     register,
     registerUser: register,
@@ -397,6 +626,12 @@ function createAuthService(pool = defaultDb, config = loadConfig()) {
     initiateLoginWithOTP,
     completeLoginWithOTP,
     resendOTP,
+    forgotPassword,
+    resetPassword,
+    changePassword,
+    listSessions,
+    revokeSession,
+    revokeOtherSessions,
     login,
     authenticate,
     logout,

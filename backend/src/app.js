@@ -5,6 +5,8 @@ const cookieParser = require('cookie-parser');
 const createAuthRoutes = require('./modules/auth/auth.routes');
 const createAdminRoutes = require('./modules/admin/admin.routes');
 const createPartnerRegisterRoutes = require('./modules/partner-register/partnerRegister.routes');
+const createReelsRoutes = require('./modules/reels/reels.routes');
+const createTravelerRoutes = require('./modules/traveler/traveler.routes');
 const createHotelProviderRoutes = require('./providers/hotels/hotel.routes');
 const createRestaurantProviderRoutes = require('./providers/restaurants/restaurant.routes');
 const createGuideProviderRoutes = require('./providers/guides/guide.routes');
@@ -37,7 +39,14 @@ function createApp({ pool, config }) {
       maxAge: 600,
     })
   );
-  app.use(express.json({ limit: '16kb' }));
+  const profileJsonParser = express.json({ limit: '512kb' });
+  const defaultJsonParser = express.json({ limit: '16kb' });
+  app.use((req, res, next) => {
+    if (req.path === '/api/traveler/profile' && req.method === 'PATCH') {
+      return profileJsonParser(req, res, next);
+    }
+    return defaultJsonParser(req, res, next);
+  });
   app.use(cookieParser());
 
   app.get('/api/health', async (req, res) => {
@@ -54,6 +63,8 @@ function createApp({ pool, config }) {
   app.use('/api/auth', createAuthRoutes(pool, config));
   app.use('/api/admin', createAdminRoutes(pool, config));
   app.use('/api/partner-register', createPartnerRegisterRoutes(pool));
+  app.use('/api/reels', createReelsRoutes(pool, config));
+  app.use('/api/traveler', createTravelerRoutes(pool, config));
 
   // Service Provider Modules
   app.use('/api/providers/hotels', createHotelProviderRoutes(pool));

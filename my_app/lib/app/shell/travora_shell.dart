@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 import 'package:my_app/core/core.dart';
@@ -9,59 +8,64 @@ import 'package:my_app/features/account/account_screen.dart';
 import 'package:my_app/features/auth/login_screen.dart';
 import 'package:my_app/features/home/home_screen.dart';
 import 'package:my_app/features/notifications/notifications_screen.dart';
+import 'package:my_app/features/reels/reels_screen.dart';
 import 'package:my_app/features/search/search_screen.dart';
 import 'package:my_app/features/trips/my_trips_screen.dart';
-import 'package:my_app/features/trips/trip_planner_screen.dart';
 import 'package:my_app/features/trips/trip_services_screen.dart';
 
 class TravoraShell extends StatefulWidget {
-  const TravoraShell({super.key});
+  final int initialTab;
+
+  const TravoraShell({super.key, this.initialTab = 4});
 
   @override
   State<TravoraShell> createState() => _TravoraShellState();
 }
 
 class _TravoraShellState extends State<TravoraShell> {
-  static const int _initialTab = 4;
-  static const Duration _tabAnimationDuration =
-      Duration(milliseconds: 480);
+  static const Duration _tabAnimationDuration = Duration(milliseconds: 480);
 
-  final GlobalKey<NavigatorState> _navigatorKey =
-      GlobalKey<NavigatorState>();
+  final GlobalKey<NavigatorState> _navigatorKey = GlobalKey<NavigatorState>();
 
   late final _ShellNavigatorObserver _navigatorObserver;
 
-  int _selectedIndex = _initialTab;
+  late int _selectedIndex;
 
   bool _canGoBack = false;
+  bool _isCustomHeaderRoute = false;
   bool _isChangingTab = false;
 
   @override
   void initState() {
     super.initState();
+    _selectedIndex = widget.initialTab;
 
     _navigatorObserver = _ShellNavigatorObserver(
       _refreshBackState,
     );
   }
 
-  // تحديث حالة زر الرجوع عند فتح أو إغلاق صفحة.
-  void _refreshBackState() {
+  // تحديث حالة زر الرجوع وهوية الرأس عند فتح أو إغلاق صفحة.
+  void _refreshBackState(String? topRouteName) {
     if (!mounted) return;
 
-    final canPop =
-        _navigatorKey.currentState?.canPop() ?? false;
+    final canPop = _navigatorKey.currentState?.canPop() ?? false;
+    final isCustomHeader = topRouteName == NotificationsScreen.routeName ||
+        topRouteName == AccountScreen.routeName ||
+        topRouteName == TravoraSearchScreen.routeName;
 
-    if (canPop != _canGoBack) {
+    if (canPop != _canGoBack || isCustomHeader != _isCustomHeaderRoute) {
       setState(() {
         _canGoBack = canPop;
+        _isCustomHeaderRoute = isCustomHeader;
       });
     }
   }
 
   // إنشاء انتقال موحد لجميع الصفحات.
-  Route<void> _createRoute(Widget page) {
+  Route<void> _createRoute(Widget page, {String? routeName}) {
     return PageRouteBuilder<void>(
+      settings: routeName != null ? RouteSettings(name: routeName) : null,
       pageBuilder: (_, animation, secondaryAnimation) => page,
       transitionDuration: const Duration(milliseconds: 220),
       reverseTransitionDuration: const Duration(milliseconds: 180),
@@ -102,7 +106,7 @@ class _TravoraShellState extends State<TravoraShell> {
         return const MyTripsScreen();
 
       case 2:
-        return const TripPlannerScreen();
+        return const ReelsScreen();
 
       case 3:
         return const TripServicesScreen();
@@ -114,17 +118,26 @@ class _TravoraShellState extends State<TravoraShell> {
   }
 
   // فتح شاشة فرعية داخل Navigator الداخلي.
-  void _pushPage(Widget page) {
+  void _pushPage(Widget page, {String? routeName}) {
     final navigator = _navigatorKey.currentState;
 
     if (navigator == null) return;
 
-    navigator.push<void>(_createRoute(page));
+    navigator.push<void>(_createRoute(page, routeName: routeName));
   }
 
   // الانتقال إلى صفحة تبويب جديدة.
   void _selectTab(int index) {
     if (index < 0 || index > 4 || _isChangingTab) return;
+
+    // إذا لم يكن المستخدم مسجلاً، نفتح شاشة تسجيل الدخول بكامل الشاشة
+    // لإخفاء الشريط العلوي وشريط التنقل السفلي.
+    if (index == 0 && !TravoraUser.isLoggedIn) {
+      Navigator.of(context, rootNavigator: true).push(
+        _createRoute(const LoginScreen()),
+      );
+      return;
+    }
 
     final navigator = _navigatorKey.currentState;
 
@@ -179,28 +192,49 @@ class _TravoraShellState extends State<TravoraShell> {
 
   @override
   Widget build(BuildContext context) {
+    // الرئيسية والريلز وحسابي والإشعارات والبحث تعرض هيدراً مدمجاً بدون تكرار
+    final bool isRootHome = _selectedIndex == 4 && !_canGoBack;
+    final bool isRootReels = _selectedIndex == 2 && !_canGoBack;
+    final bool isRootAccount =
+        _selectedIndex == 0 && !_canGoBack && TravoraUser.isLoggedIn;
+    final bool showGlobalTopBar =
+        !isRootHome && !isRootReels && !isRootAccount && !_isCustomHeaderRoute;
+
     return Scaffold(
       backgroundColor: backgroundColor,
 
-      // الشريط العلوي ثابت على مستوى التطبيق.
-      appBar: TravoraTopBar(
-        canGoBack: _canGoBack,
-        onBack: _handleBack,
-        onHome: _goHome,
-        onSearch: () {
-          _pushPage(const TravoraSearchScreen());
-        },
-        onNotifications: () {
-          _pushPage(const NotificationsScreen());
-        },
-        onAccount: () {
-          _pushPage(
-            TravoraUser.isLoggedIn
-                ? const AccountScreen()
-                : const LoginScreen(),
-          );
-        },
-      ),
+      // الشريط العلوي يظهر في الصفحات الفرعية ويُخفى على الرئيسية المدمجة.
+      appBar: showGlobalTopBar
+          ? TravoraTopBar(
+              canGoBack: _canGoBack,
+              onBack: _handleBack,
+              onHome: _goHome,
+              onSearch: () {
+                _pushPage(
+                  const TravoraSearchScreen(),
+                  routeName: TravoraSearchScreen.routeName,
+                );
+              },
+              onNotifications: () {
+                _pushPage(
+                  const NotificationsScreen(),
+                  routeName: NotificationsScreen.routeName,
+                );
+              },
+              onAccount: () {
+                if (!TravoraUser.isLoggedIn) {
+                  Navigator.of(context, rootNavigator: true).push(
+                    _createRoute(const LoginScreen()),
+                  );
+                  return;
+                }
+                _pushPage(
+                  const AccountScreen(),
+                  routeName: AccountScreen.routeName,
+                );
+              },
+            )
+          : null,
 
       // الشاشات تتغير هنا فقط.
       body: NavigatorPopHandler<dynamic>(
@@ -211,7 +245,7 @@ class _TravoraShellState extends State<TravoraShell> {
           key: _navigatorKey,
           observers: [_navigatorObserver],
           onGenerateRoute: (_) {
-            return _createRoute(const HomeScreen());
+            return _createRoute(_pageForTab(_selectedIndex));
           },
         ),
       ),
@@ -231,11 +265,11 @@ class _TravoraShellState extends State<TravoraShell> {
 class _ShellNavigatorObserver extends NavigatorObserver {
   _ShellNavigatorObserver(this.onChanged);
 
-  final VoidCallback onChanged;
+  final ValueChanged<String?> onChanged;
 
-  void _notify() {
+  void _notify(Route<dynamic>? activeRoute) {
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      onChanged();
+      onChanged(activeRoute?.settings.name);
     });
   }
 
@@ -245,7 +279,7 @@ class _ShellNavigatorObserver extends NavigatorObserver {
     Route<dynamic>? previousRoute,
   ) {
     super.didPush(route, previousRoute);
-    _notify();
+    _notify(route);
   }
 
   @override
@@ -254,7 +288,7 @@ class _ShellNavigatorObserver extends NavigatorObserver {
     Route<dynamic>? previousRoute,
   ) {
     super.didPop(route, previousRoute);
-    _notify();
+    _notify(previousRoute);
   }
 
   @override
@@ -263,7 +297,7 @@ class _ShellNavigatorObserver extends NavigatorObserver {
     Route<dynamic>? previousRoute,
   ) {
     super.didRemove(route, previousRoute);
-    _notify();
+    _notify(previousRoute);
   }
 
   @override
@@ -272,6 +306,6 @@ class _ShellNavigatorObserver extends NavigatorObserver {
     Route<dynamic>? oldRoute,
   }) {
     super.didReplace(newRoute: newRoute, oldRoute: oldRoute);
-    _notify();
+    _notify(newRoute);
   }
 }

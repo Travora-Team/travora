@@ -10,7 +10,7 @@ function errorHandler(error, req, res, next) {
     error = new ApiError(503, 'DATABASE_UNAVAILABLE', 'الاتصال بقاعدة البيانات غير متاح مؤقتًا.');
   }
   if (!(error instanceof ApiError)) {
-    console.error('Unexpected request error', { name: error.name, code: error.code });
+    console.error('Unexpected request error', { name: error.name, code: error.code, message: error.message });
     error = new ApiError(500, 'INTERNAL_ERROR', 'حدث خطأ داخلي.');
   }
   const result = { code: error.code, message: error.message };

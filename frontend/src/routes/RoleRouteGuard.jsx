@@ -55,9 +55,36 @@ export function ProviderRouteGuard({ expectedType, children }) {
     return <Navigate to="/login?required=provider" replace />;
   }
 
+  // Block unapproved or rejected partners from entering the active dashboard
+  const isApproved = user.applicationStatus === 'approved' || user.providerStatus === 'active';
+  if (!isApproved) {
+    return <Navigate to="/partner-status" replace />;
+  }
+
   const userProviderType = user.providerType || 'hotel';
   if (expectedType && userProviderType !== expectedType) {
     return <Navigate to={`/provider/${userProviderType}`} replace />;
+  }
+
+  return children;
+}
+
+export function TravelerRouteGuard({ children }) {
+  const { user, loading } = useAuth();
+
+  if (loading) {
+    return (
+      <div
+        dir="rtl"
+        className="flex min-h-screen items-center justify-center bg-[#EDF4FB] font-['Cairo'] text-sm font-bold text-[#0D2447]"
+      >
+        جارٍ تحميل لوحة المسافر...
+      </div>
+    );
+  }
+
+  if (!user) {
+    return <Navigate to="/login" replace />;
   }
 
   return children;

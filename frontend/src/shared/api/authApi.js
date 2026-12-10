@@ -126,4 +126,57 @@ export const authApi = {
       body: {},
     });
   },
+
+  /**
+   * طلب رمز استعادة كلمة المرور عبر البريد الإلكتروني
+   */
+  forgotPassword({ email }) {
+    return apiRequest("/api/auth/forgot-password", {
+      method: "POST",
+      body: { email },
+    });
+  },
+
+  /**
+   * تعيين كلمة مرور جديدة باستخدام رمز التحقق
+   */
+  resetPassword({ email, code, newPassword }) {
+    return apiRequest("/api/auth/reset-password", {
+      method: "POST",
+      body: { email, code, newPassword },
+    });
+  },
+
+  /**
+   * تغيير كلمة المرور بأمان (مع التحقق من كلمة المرور الحالية)
+   */
+  changePassword({ currentPassword, newPassword, revokeOtherSessions = true }) {
+    return apiRequest("/api/auth/change-password", {
+      method: "POST",
+      body: { currentPassword, newPassword, revokeOtherSessions },
+    });
+  },
+
+  /**
+   * جلب قائمة الأجهزة والجلسات النشطة للحساب
+   */
+  listSessions() {
+    return apiRequest("/api/auth/sessions", { method: "GET" });
+  },
+
+  /**
+   * إنهاء جلسة جهاز محدد
+   */
+  revokeSession(sessionId) {
+    return apiRequest(`/api/auth/sessions/${encodeURIComponent(sessionId)}`, {
+      method: "DELETE",
+    });
+  },
+
+  /**
+   * تسجيل الخروج من جميع الأجهزة الأخرى
+   */
+  revokeOtherSessions() {
+    return apiRequest("/api/auth/sessions", { method: "DELETE" });
+  },
 };

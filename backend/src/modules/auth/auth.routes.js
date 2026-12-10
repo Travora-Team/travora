@@ -87,6 +87,10 @@ function createAuthRoutes(pool, config) {
     controller.verifyLogin
   );
 
+  // استعادة كلمة المرور عبر رمز التحقق OTP
+  router.post('/forgot-password', otpSendIpLimiter, controller.forgotPassword);
+  router.post('/reset-password', otpVerifyIpLimiter, controller.resetPassword);
+
   // إعادة إرسال الرمز
   router.post(
     '/otp/resend',
@@ -95,9 +99,13 @@ function createAuthRoutes(pool, config) {
     controller.resendOTP
   );
 
-  // الحساب الحالي وتسجيل الخروج
+  // الحساب الحالي وتسجيل الخروج والأمان والأجهزة
   router.get('/me', authenticated, controller.me);
   router.post('/logout', authenticated, controller.logout);
+  router.post('/change-password', authenticated, otpVerifyIpLimiter, controller.changePassword);
+  router.get('/sessions', authenticated, controller.listSessions);
+  router.delete('/sessions/:sessionId', authenticated, controller.revokeSession);
+  router.delete('/sessions', authenticated, controller.revokeOtherSessions);
 
   return router;
 }
