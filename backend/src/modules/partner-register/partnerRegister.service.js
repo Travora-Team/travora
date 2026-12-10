@@ -2,6 +2,7 @@ const crypto = require('crypto');
 const ApiError = require('../../shared/utils/ApiError');
 const { hashPassword } = require('../../shared/utils/password');
 const { slugify } = require('../../shared/utils/slugify');
+const { sendPartnerLifecycleEmail } = require('../../shared/services/notificationService');
 const createHotelProviderService = require('../../providers/hotels/hotel.service');
 const createRestaurantProviderService = require('../../providers/restaurants/restaurant.service');
 const createGuideProviderService = require('../../providers/guides/guide.service');
@@ -97,6 +98,7 @@ function createPartnerRegisterService(pool, { ensureSeedData } = {}) {
         );
       } else {
         let userInsertRes;
+        await client.query('SAVEPOINT sp_user_insert');
         try {
           userInsertRes = await client.query(
             `INSERT INTO travora.users (email, email_verified_at, phone_e164, phone_verified_at, display_name, country_code, role, status)
@@ -104,7 +106,9 @@ function createPartnerRegisterService(pool, { ensureSeedData } = {}) {
              RETURNING id`,
             [cleanEmail, cleanPhone, cleanApplicantName]
           );
+          await client.query('RELEASE SAVEPOINT sp_user_insert');
         } catch {
+          await client.query('ROLLBACK TO SAVEPOINT sp_user_insert');
           const fallbackPhone = `+2010${Math.floor(10000000 + Math.random() * 89999999)}`;
           userInsertRes = await client.query(
             `INSERT INTO travora.users (email, email_verified_at, phone_e164, phone_verified_at, display_name, country_code, role, status)
@@ -112,6 +116,7 @@ function createPartnerRegisterService(pool, { ensureSeedData } = {}) {
              RETURNING id`,
             [cleanEmail, fallbackPhone, cleanApplicantName]
           );
+          await client.query('RELEASE SAVEPOINT sp_user_insert');
         }
         applicantUserId = userInsertRes.rows[0].id;
       }
@@ -128,17 +133,17 @@ function createPartnerRegisterService(pool, { ensureSeedData } = {}) {
       if (existingIdentity.rows[0]) {
         await client.query(
           `UPDATE travora.auth_identities
-           SET password_hash = $2, password_updated_at = now(), last_used_at = now()
+           SET password_hash = $2, updated_at = now()
            WHERE id = $1`,
           [existingIdentity.rows[0].id, pwHash]
         );
       } else {
         await client.query(
-          `INSERT INTO travora.auth_identities (user_id, provider, provider_subject, password_hash, password_updated_at, last_used_at)
-           VALUES ($1, 'password', $2, $3, now(), now())
+          `INSERT INTO travora.auth_identities (user_id, provider, provider_subject, password_hash)
+           VALUES ($1, 'password', $2, $3)
            ON CONFLICT (provider, provider_subject) DO UPDATE
-           SET password_hash = EXCLUDED.password_hash, password_updated_at = now()`,
-          [applicantUserId, applicantUserId, pwHash]
+           SET password_hash = EXCLUDED.password_hash, updated_at = now()`,
+          [applicantUserId, String(applicantUserId), pwHash]
         );
       }
 
@@ -284,6 +289,33 @@ function createPartnerRegisterService(pool, { ensureSeedData } = {}) {
       );
 
       await client.query('COMMIT');
+
+      // Send real lifecycle emails (Partner confirmation + Admin alert)
+      const adminEmailRes = await pool
+        .query(`SELECT email FROM travora.users WHERE role = 'admin' AND status = 'active' ORDER BY created_at ASC LIMIT 1`)
+        .catch(() => ({ rows: [] }));
+      const adminEmail =
+        process.env.ADMIN_NOTIFY_EMAIL || adminEmailRes.rows[0]?.email || 'admin@travora.eg';
+
+      const [partnerEmailResult, adminEmailResult] = await Promise.all([
+        sendPartnerLifecycleEmail('PARTNER_SUBMITTED_TO_PARTNER', {
+          toEmail: cleanEmail,
+          partnerName: cleanNameAr,
+          applicantName: cleanApplicantName,
+          partnerTypeLabel: typeLabelMap[partnerType] || partnerType,
+          registrationReference: regRef,
+        }),
+        sendPartnerLifecycleEmail('PARTNER_SUBMITTED_TO_ADMIN', {
+          toEmail: adminEmail,
+          partnerName: cleanNameAr,
+          applicantName: cleanApplicantName,
+          partnerTypeLabel: typeLabelMap[partnerType] || partnerType,
+          registrationReference: regRef,
+          contactEmail: cleanEmail,
+          contactPhone: cleanPhone,
+        }),
+      ]);
+
       return {
         application: {
           ...appRes.rows[0],
@@ -295,6 +327,10 @@ function createPartnerRegisterService(pool, { ensureSeedData } = {}) {
           requested_categories: [partnerType],
         },
         provider,
+        notifications: {
+          partnerEmail: partnerEmailResult,
+          adminEmail: adminEmailResult,
+        },
       };
     } catch (err) {
       await client.query('ROLLBACK');

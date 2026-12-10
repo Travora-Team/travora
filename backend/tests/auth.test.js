@@ -2,10 +2,10 @@ const { describe, it, before, after } = require('node:test');
 const assert = require('node:assert/strict');
 const { randomUUID, randomBytes, createHash } = require('node:crypto');
 const { Pool } = require('pg');
-const { loadConfig } = require('../src/config/env');
-const { createPool } = require('../src/config/db');
+const { loadConfig } = require('../src/shared/config/env');
+const { createPool } = require('../src/shared/config/db');
 const { installSchema } = require('../scripts/setup-db');
-const { passwordReady } = require('../src/utils/password');
+const { passwordReady } = require('../src/shared/utils/password');
 const createApp = require('../src/app');
 
 const password = 'Travel@2026Safe!';

@@ -1,6 +1,6 @@
-const { loadConfig } = require('./config/env');
-const { createPool, assertAuthSchema } = require('./config/db');
-const { passwordReady } = require('./utils/password');
+const { loadConfig } = require('./shared/config/env');
+const { createPool, assertAuthSchema } = require('./shared/config/db');
+const { passwordReady } = require('./shared/utils/password');
 const createApp = require('./app');
 
 async function start() {

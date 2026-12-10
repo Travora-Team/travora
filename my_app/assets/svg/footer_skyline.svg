@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" preserveAspectRatio="xMidYMax meet" fill="none">
+  <defs>
+    <linearGradient id="skylineGrad" x1="215" y1="12" x2="215" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#96CCF7" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#CBE7FD" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#skylineGrad)">
+    <!-- Distant Pyramids (Left of center) -->
+    <polygon points="74,116 116,56 158,116"/>
+    <polygon points="122,116 154,72 186,116"/>
+    <polygon points="56,116 82,82 108,116"/>
+
+    <!-- Minarets & Mosques (Center) -->
+    <rect x="166" y="54" width="6" height="62" rx="3"/>
+    <polygon points="169,44 165,55 173,55"/>
+
+    <rect x="184" y="34" width="7" height="82" rx="3.5"/>
+    <polygon points="187.5,22 183,35 192,35"/>
+
+    <path d="M196 92 C196 66, 212 52, 228 52 C244 52, 260 66, 260 92 Z"/>
+    <rect x="192" y="88" width="72" height="28"/>
+    <circle cx="228" cy="49" r="3.5"/>
+
+    <!-- Secondary Dome & Minaret -->
+    <path d="M262 98 C262 80, 274 70, 286 70 C298 70, 310 80, 310 98 Z"/>
+    <rect x="260" y="96" width="52" height="20"/>
+
+    <rect x="294" y="42" width="6.5" height="74" rx="3"/>
+    <polygon points="297.2,30 293,43 301.5,43"/>
+
+    <!-- Subtle Cairo Skyline Buildings (Right) -->
+    <rect x="318" y="76" width="14" height="40" rx="2"/>
+    <rect x="336" y="84" width="12" height="32" rx="2"/>
+    <rect x="352" y="90" width="10" height="26" rx="2"/>
+  </g>
+</svg>

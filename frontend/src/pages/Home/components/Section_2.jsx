@@ -499,8 +499,8 @@ function DestinationCard({ destination, onSelect }) {
 ========================================================= */
 
 export default function Section_2() {
-  const [featuredDestinations, setFeaturedDestinations] = useState(defaultDestinations);
-  const [allDestinations, setAllDestinations] = useState(defaultDestinations);
+  const [featuredDestinations, setFeaturedDestinations] = useState([]);
+  const [allDestinations, setAllDestinations] = useState([]);
   const [showAll, setShowAll] = useState(false);
   const [selectedDestination, setSelectedDestination] = useState(null);
 
@@ -512,17 +512,13 @@ export default function Section_2() {
         if (!active) return;
         const featured = (res?.data?.featuredDestinations || []).map(mapDbDestination);
         const all = (res?.data?.destinations || []).map(mapDbDestination);
-        if (featured.length > 0) {
-          setFeaturedDestinations(featured);
-        } else if (all.length > 0) {
-          setFeaturedDestinations(all.slice(0, 4));
-        }
-        if (all.length > 0) {
-          setAllDestinations(all);
-        }
+        setFeaturedDestinations(featured.length > 0 ? featured : all.slice(0, 4));
+        setAllDestinations(all);
       })
       .catch(() => {
-        // Fallback to defaultDestinations if offline
+        if (!active) return;
+        setFeaturedDestinations([]);
+        setAllDestinations([]);
       });
     return () => {
       active = false;
@@ -686,27 +682,38 @@ export default function Section_2() {
           </div>
 
           {/* cards */}
-          <div
-            dir="ltr"
-            className="
-              mx-auto
-              mt-[22px]
-              grid
-              max-w-[1275px]
-              grid-cols-1
-              gap-[20px]
-              sm:grid-cols-2
-              xl:grid-cols-4
-            "
-          >
-            {visibleDestinations.map((destination) => (
-              <DestinationCard
-                key={destination.id}
-                destination={destination}
-                onSelect={setSelectedDestination}
-              />
-            ))}
-          </div>
+          {visibleDestinations.length === 0 ? (
+            <div className="mx-auto mt-8 max-w-xl rounded-3xl border border-[#DCEBFA] bg-white p-8 text-center shadow-2xs">
+              <p className="text-sm font-black text-[#0D2447]">
+                لا توجد وجهات سياحية مضافة حالياً في قاعدة البيانات
+              </p>
+              <p className="mt-1 text-xs text-[#64748B]">
+                ابدأ بإضافة الوجهات السياحية من لوحة تحكم الأدمن لتظهر هنا تلقائياً.
+              </p>
+            </div>
+          ) : (
+            <div
+              dir="ltr"
+              className="
+                mx-auto
+                mt-[22px]
+                grid
+                max-w-[1275px]
+                grid-cols-1
+                gap-[20px]
+                sm:grid-cols-2
+                xl:grid-cols-4
+              "
+            >
+              {visibleDestinations.map((destination) => (
+                <DestinationCard
+                  key={destination.id}
+                  destination={destination}
+                  onSelect={setSelectedDestination}
+                />
+              ))}
+            </div>
+          )}
 
           {/* CTA */}
           <div className="mt-[17px] flex flex-col items-center">

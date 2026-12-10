@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="qaPin" x1="12" y1="6" x2="36" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08C6E9"/>
+      <stop offset="100%" stop-color="#0868D7"/>
+    </linearGradient>
+  </defs>
+  <path d="M24 6C16.8 6 11 11.8 11 19C11 28.5 24 41 24 41C24 41 37 28.5 37 19C37 11.8 31.2 6 24 6Z" fill="url(#qaPin)"/>
+  <circle cx="24" cy="19" r="5.5" fill="#FFFFFF"/>
+  <path d="M12 41C16 38.5 32 38.5 36 41" stroke="#00AEEB" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

@@ -40,3 +40,6 @@ venv/
 # IDE
 .idea/
 .vscode/
+
+# Local uploaded reels & HLS segments
+backend/storage/

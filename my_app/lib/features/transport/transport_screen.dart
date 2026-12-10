@@ -97,51 +97,54 @@ class _TransportScreenState extends State<TransportScreen> {
       context: context,
       shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(22))),
-      builder: (_) => Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              children: [
-                InkWell(
-                    onTap: () => Navigator.pop(context),
-                    child: Container(
-                        padding: const EdgeInsets.all(6),
-                        decoration: BoxDecoration(
-                            color: bg, borderRadius: BorderRadius.circular(20)),
-                        child: Icon(Icons.close, size: 18, color: txt))),
-                const Spacer(),
-                Text(title,
-                    style: TextStyle(
-                        fontSize: 17, fontWeight: FontWeight.bold, color: txt)),
-              ],
-            ),
-            const SizedBox(height: 6),
-            Text('اختر المدينة التي تبدأ منها رحلتك',
-                style: TextStyle(fontSize: 13, color: grey)),
-            const SizedBox(height: 14),
-            ...cities.map((c) => Container(
-                  width: double.infinity,
-                  margin: const EdgeInsets.only(bottom: 10),
-                  child: ElevatedButton(
-                    onPressed: () {
-                      onPick(c);
-                      Navigator.pop(context);
-                    },
-                    style: ElevatedButton.styleFrom(
-                        backgroundColor: current == c ? navy : lightBg,
-                        foregroundColor: current == c ? Colors.white : txt,
-                        elevation: 0,
-                        shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(12)),
-                        padding: const EdgeInsets.symmetric(vertical: 14)),
-                    child: Text(c,
-                        style: const TextStyle(fontWeight: FontWeight.bold)),
-                  ),
-                )),
-          ],
+      builder: (_) => SafeArea(
+        top: false,
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Row(
+                children: [
+                  InkWell(
+                      onTap: () => Navigator.pop(context),
+                      child: Container(
+                          padding: const EdgeInsets.all(6),
+                          decoration: BoxDecoration(
+                              color: bg, borderRadius: BorderRadius.circular(20)),
+                          child: Icon(Icons.close, size: 18, color: txt))),
+                  const Spacer(),
+                  Text(title,
+                      style: TextStyle(
+                          fontSize: 17, fontWeight: FontWeight.bold, color: txt)),
+                ],
+              ),
+              const SizedBox(height: 6),
+              Text('اختر المدينة التي تبدأ منها رحلتك',
+                  style: TextStyle(fontSize: 13, color: grey)),
+              const SizedBox(height: 14),
+              ...cities.map((c) => Container(
+                    width: double.infinity,
+                    margin: const EdgeInsets.only(bottom: 10),
+                    child: ElevatedButton(
+                      onPressed: () {
+                        onPick(c);
+                        Navigator.pop(context);
+                      },
+                      style: ElevatedButton.styleFrom(
+                          backgroundColor: current == c ? navy : lightBg,
+                          foregroundColor: current == c ? Colors.white : txt,
+                          elevation: 0,
+                          shape: RoundedRectangleBorder(
+                              borderRadius: BorderRadius.circular(12)),
+                          padding: const EdgeInsets.symmetric(vertical: 14)),
+                      child: Text(c,
+                          style: const TextStyle(fontWeight: FontWeight.bold)),
+                    ),
+                  )),
+            ],
+          ),
         ),
       ),
     );

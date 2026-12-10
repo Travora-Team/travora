@@ -1,6 +1,8 @@
 import { Fragment, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
+import { TravoraBrandLogo } from '../../../shared/components/TravoraBrandLogo';
+import { useLanguage } from '../../../shared/context/LanguageContext';
 import { partnerRegisterApi } from '../api/partnerRegisterApi';
 import { DEFAULT_CITIES, buildPartnerDetailsPayload } from '../models/partnerRegisterModel';
 import { PartnerLegalStep } from '../components/PartnerLegalStep';
@@ -138,6 +140,7 @@ const inputClass =
 const labelClass = 'mb-2 block text-sm font-bold text-[#284A7C]';
 
 export default function PartnerRegisterScreen() {
+  const { isAr, dir, toggleLang } = useLanguage();
   const [step, setStep] = useState(1);
   const [cities, setCities] = useState(DEFAULT_CITIES);
 
@@ -410,115 +413,112 @@ export default function PartnerRegisterScreen() {
     );
   }
 
+  const stepLabelsEn = { 1: 'Service Type', 2: 'Details', 3: 'Account & License' };
+  const partnerLabelsEn = {
+    hotel: 'Hotel /\nResort',
+    restaurant: 'Restaurant /\nDining',
+    guide: 'Licensed\nTour Guide',
+    transport: 'Tourism\nTransport',
+  };
+  const transportLabelsEn = {
+    transport_company: 'Transport Co.',
+    car_owner: 'Private Driver',
+    car_rental: 'Car Rental',
+  };
+
   return (
     <main
-      dir="rtl"
-      className="relative flex min-h-screen flex-col overflow-hidden bg-[#D8ECFB] font-['Cairo'] text-[#0B2B61]"
+      dir={dir}
+      className="relative flex min-h-screen w-full flex-col overflow-x-hidden bg-[#D8ECFB] font-['Cairo'] text-[#0B2B61] lg:h-screen lg:overflow-hidden"
     >
-      {/* ===== Full-screen background ===== */}
-      <div className="absolute inset-0 z-0" aria-hidden="true">
+      {/* Full-viewport fixed hero background — never stretches or crops */}
+      <div className="pointer-events-none fixed inset-0 z-0 h-screen w-screen" aria-hidden="true">
         <img
           src="/images/travora-login-hero.png"
           alt=""
+          decoding="async"
+          fetchPriority="high"
           className="h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#EAF6FF]/50 via-transparent to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-white/30 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#EAF6FF]/35 via-transparent to-[#0B2B61]/10" />
       </div>
 
-      {/* ===== Header: logo left / mode pills right ===== */}
-      <header
+      {/* Ultra-slim top bar: Clickable Logo -> Home + Login/Register + Language Toggle */}
+      <div
         dir="ltr"
-        className="relative z-30 flex flex-wrap items-center justify-between gap-3 px-5 py-5 sm:px-10 lg:px-16"
+        className="relative z-30 flex shrink-0 flex-wrap items-center justify-between gap-2 px-4 pt-2.5 pb-1 sm:px-8 lg:px-12"
       >
-        <Link to="/" className="inline-flex items-center">
-          <img
-            src="/images/travora-logo.png"
-            alt="Travora - More Than a Destination"
-            className="h-14 w-auto object-contain sm:h-20"
-          />
+        <Link
+          to="/"
+          aria-label={isAr ? 'العودة إلى الصفحة الرئيسية' : 'Back to Home'}
+          className="inline-flex items-center rounded-xl border border-white/80 bg-white/75 px-3 py-1 shadow-xs backdrop-blur-md transition hover:bg-white hover:shadow-md"
+        >
+          <TravoraBrandLogo compact />
         </Link>
 
-        {/* RTL order: login rightmost, provider (active) leftmost — like the design */}
-        <nav dir="rtl" className="flex flex-wrap items-center justify-end gap-2">
+        <nav dir={dir} className="flex flex-wrap items-center justify-end gap-1.5">
           <Link
             to="/login"
-            className="flex items-center gap-2 rounded-full border border-white/80 bg-white/90 px-4 py-2.5 text-[11px] font-bold text-[#123A6E] shadow-sm backdrop-blur-md transition hover:bg-white sm:text-sm"
+            className="flex items-center gap-1 rounded-full border border-white/80 bg-white/85 px-3 py-1 text-[11px] font-bold text-[#123A6E] shadow-xs backdrop-blur-md transition hover:bg-white"
           >
-            <svg
-              className="h-4 w-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4" />
-              <path d="m10 17 5-5-5-5M15 12H3" />
-            </svg>
-            تسجيل الدخول
+            <span>{isAr ? 'تسجيل الدخول' : 'Sign In'}</span>
           </Link>
 
           <Link
             to="/register"
-            className="flex items-center gap-2 rounded-full border border-white/80 bg-white/90 px-4 py-2.5 text-[11px] font-bold text-[#123A6E] shadow-sm backdrop-blur-md transition hover:bg-white sm:text-sm"
+            className="hidden sm:flex items-center gap-1 rounded-full border border-white/80 bg-white/85 px-3 py-1 text-[11px] font-bold text-[#123A6E] shadow-xs backdrop-blur-md transition hover:bg-white"
           >
-            <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">
-              <path d="M21.5 3.5c-1-.5-3 0-4.5 1.5L13.5 8.5 5 6.5l-1.5 1.5 7 3.5-3 3H4l-1.5 1.5 3.5 1.5 1.5 3.5L9 19.5v-3.5l3-3 3.5 7L17 18.5l-2-8.5 3.5-3.5c1.5-1.5 2-3.5 1.5-4.5Z" />
-            </svg>
-            تسجيل مسافر عادي (تفعيل فوري)
+            <span>✈️ {isAr ? 'تسجيل مسافر' : 'Traveler'}</span>
           </Link>
 
-          <span className="flex items-center gap-2 rounded-full bg-gradient-to-r from-[#0B5AD2] to-[#0843A6] px-4 py-2.5 text-[11px] font-extrabold text-white shadow-md shadow-blue-600/25 sm:text-sm">
-            <svg
-              className="h-4 w-4"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M3 21h18" />
-              <path d="M5 21V7l7-4 7 4v14" />
-              <path d="M9 9h1m4 0h1M9 13h1m4 0h1M9 17h1m4 0h1" />
-            </svg>
-            تسجيل مزود خدمة (بموافقة الأدمن)
-          </span>
+          <button
+            type="button"
+            onClick={toggleLang}
+            className="inline-flex items-center gap-1 rounded-full border border-white/80 bg-white/90 px-3 py-1 text-[11px] font-extrabold text-[#0B3B7E] shadow-xs backdrop-blur-md transition hover:bg-white"
+          >
+            <span>🌐</span>
+            <span>{isAr ? 'English' : 'العربية'}</span>
+          </button>
         </nav>
-      </header>
+      </div>
 
-      {/* ===== Content: hero text left / wizard card right ===== */}
+      {/* Main Content Grid — engineered for 13-inch screens */}
       <div
         dir="ltr"
-        className="relative z-20 mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 items-start gap-10 px-5 pb-8 sm:px-10 lg:grid-cols-[0.9fr_1.1fr] lg:gap-12 lg:px-16 lg:pb-36"
+        className="relative z-20 mx-auto grid w-full max-w-[1260px] flex-1 grid-cols-1 items-center gap-5 px-4 pb-4 sm:px-8 lg:grid-cols-[0.95fr_1.05fr] lg:gap-8 lg:px-12"
       >
-        {/* LEFT: headline over the background */}
-        <section
-          dir="rtl"
-          className="order-2 pt-2 text-center lg:order-1 lg:pt-20 lg:pr-10"
-        >
-          <h1 className="text-[32px] font-extrabold leading-[1.55] text-[#0B3B7E] sm:text-[40px] lg:text-[44px]">
-            انضم إلى شبكة
-            <br />
-            شركاء ترافورا السياحية
+        {/* LEFT: compact headline over the background */}
+        <section dir={dir} className="order-2 hidden text-center lg:order-1 lg:block">
+          <h1 className="text-[28px] font-black leading-[1.4] text-[#0B3B7E] drop-shadow-[0_2px_10px_rgba(255,255,255,0.75)] xl:text-[34px]">
+            {isAr ? (
+              <>
+                انضم إلى شبكة
+                <br />
+                شركاء ترافورا السياحية
+              </>
+            ) : (
+              <>
+                Join Travora&apos;s
+                <br />
+                Verified Partner Network
+              </>
+            )}
           </h1>
 
-          <p className="mx-auto mt-5 max-w-md text-base font-semibold leading-8 text-[#46689C] sm:text-lg sm:leading-9">
-            كن جزءاً من رحلتنا في تقديم تجارب سياحية استثنائية
-            <br className="hidden sm:block" />
-            من خلال شراكتك معنا
+          <p className="mx-auto mt-2.5 max-w-sm rounded-2xl bg-white/50 px-3.5 py-1.5 text-xs font-bold leading-6 text-[#1B427A] backdrop-blur-xs">
+            {isAr
+              ? 'كن جزءاً من رحلتنا في تقديم تجارب سياحية استثنائية من خلال شراكتك معنا'
+              : 'List your hotel, fine dining, guided tours, or VIP transport and reach travelers worldwide.'}
           </p>
         </section>
 
-        {/* RIGHT: wizard card (no logo — starts with the stepper) */}
+        {/* RIGHT: ultra-compact wizard card for 13-inch screens */}
         <section
-          dir="rtl"
-          className="order-1 w-full max-w-[720px] justify-self-center rounded-[30px] border border-white/80 bg-white/95 p-6 shadow-[0_30px_90px_rgba(10,55,120,0.18)] backdrop-blur-xl sm:p-8 lg:order-2 lg:mt-1 lg:justify-self-end lg:p-10"
+          dir={dir}
+          className="order-1 w-full max-w-[465px] justify-self-center rounded-[22px] border border-white/85 bg-white/95 p-4 shadow-[0_18px_50px_rgba(10,55,120,0.16)] backdrop-blur-xl sm:p-5 lg:order-2 lg:justify-self-end lg:max-h-[calc(100vh-76px)] lg:overflow-y-auto"
         >
-          {/* Stepper */}
-          <div className="mb-9 flex items-start justify-center gap-2 sm:gap-3">
+          {/* Compact Stepper */}
+          <div className="mb-4 flex items-center justify-center gap-1.5">
             {STEPS.map((s, i) => {
               const active = step === s.num;
               const done = step > s.num;
@@ -526,60 +526,32 @@ export default function PartnerRegisterScreen() {
               return (
                 <Fragment key={s.num}>
                   {i > 0 && (
-                    <div className="mt-3.5 h-[2px] max-w-[110px] flex-1 rounded bg-[#D5DEEB]" />
+                    <div className="h-[2px] max-w-[54px] flex-1 rounded bg-[#D5DEEB]" />
                   )}
 
                   <button
                     type="button"
                     onClick={() => setStep(s.num)}
-                    className="flex w-24 shrink-0 flex-col items-center gap-1.5 sm:w-28"
+                    className="flex shrink-0 flex-col items-center gap-1"
                   >
-                    <svg
-                      className={`h-7 w-7 ${
-                        active || done ? 'text-[#0C56CE]' : 'text-[#9AA7BD]'
-                      }`}
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.8"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      {s.icon}
-                    </svg>
-
                     <span
-                      className={`flex items-center justify-center rounded-full font-black ${
+                      className={`flex items-center justify-center rounded-full font-black transition ${
                         active
-                          ? 'h-9 w-9 bg-[#0C56CE] text-base text-white shadow-lg shadow-blue-500/30'
+                          ? 'h-7 w-7 bg-[#0C56CE] text-xs text-white shadow-sm shadow-blue-500/30'
                           : done
-                            ? 'h-7 w-7 bg-[#0C56CE]/15 text-sm text-[#0C56CE]'
-                            : 'h-7 w-7 bg-[#E3E9F2] text-sm text-[#8A97AC]'
+                            ? 'h-6 w-6 bg-[#0C56CE]/15 text-[11px] text-[#0C56CE]'
+                            : 'h-6 w-6 bg-[#E3E9F2] text-[11px] text-[#8A97AC]'
                       }`}
                     >
                       {done ? '✓' : s.num}
                     </span>
 
-                    {active && (
-                      <svg
-                        className="-mt-1.5 h-4 w-4 text-[#0C56CE]"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        strokeWidth="3"
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                      >
-                        <path d="m6 9 6 6 6-6" />
-                      </svg>
-                    )}
-
                     <span
-                      className={`text-xs font-bold sm:text-sm ${
+                      className={`text-[10.5px] font-bold ${
                         active ? 'text-[#0C56CE]' : 'text-[#8A97AC]'
                       }`}
                     >
-                      {s.label}
+                      {isAr ? s.label : stepLabelsEn[s.num]}
                     </span>
                   </button>
                 </Fragment>
@@ -591,25 +563,27 @@ export default function PartnerRegisterScreen() {
           {errorMsg && (
             <div
               role="alert"
-              className="mb-5 rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-bold leading-7 text-red-700"
+              className="mb-3 rounded-xl border border-red-200 bg-red-50 px-3 py-2 text-xs font-bold text-red-700"
             >
               {errorMsg}
             </div>
           )}
 
           <form onSubmit={handleSubmit}>
-            {/* ================= STEP 1 — matches the design ================= */}
+            {/* ================= STEP 1 — compact for 13-inch ================= */}
             {step === 1 && (
               <div>
-                <h2 className="text-center text-2xl font-extrabold text-[#10366E] sm:text-[26px]">
-                  اختر نوع الشريك
+                <h2 className="text-center text-base font-black text-[#10366E] sm:text-lg">
+                  {isAr ? 'اختر نوع الشريك' : 'Select Partner Category'}
                 </h2>
-                <p className="mt-2 text-center text-sm font-semibold text-[#7185A8]">
-                  حدد القطاع الذي تنتمي إليه للمتابعة في عملية التسجيل
+                <p className="mt-0.5 text-center text-[11px] font-semibold text-[#7185A8]">
+                  {isAr
+                    ? 'حدد القطاع الذي تنتمي إليه للمتابعة في التسجيل'
+                    : 'Choose your tourism service sector to continue'}
                 </p>
 
-                {/* Category cards */}
-                <div className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {/* Compact Category cards */}
+                <div className="mt-3.5 grid grid-cols-2 gap-2 sm:grid-cols-4">
                   {PARTNER_TYPES.map((t) => {
                     const active = partnerType === t.id;
 
@@ -618,30 +592,20 @@ export default function PartnerRegisterScreen() {
                         key={t.id}
                         type="button"
                         onClick={() => setPartnerType(t.id)}
-                        className={`relative flex flex-col items-center gap-3 rounded-2xl border-2 px-3 py-6 transition ${
+                        className={`relative flex flex-col items-center gap-1.5 rounded-xl border-2 px-2 py-3 transition ${
                           active
-                            ? 'border-[#0C56CE] bg-[#F0F7FF] shadow-md shadow-blue-500/10'
+                            ? 'border-[#0C56CE] bg-[#F0F7FF] shadow-xs'
                             : 'border-[#E1E8F3] bg-white hover:border-[#B9CDF0]'
                         }`}
                       >
                         {active && (
-                          <span className="absolute right-2.5 top-2.5 flex h-6 w-6 items-center justify-center rounded-full bg-[#0C56CE] text-white">
-                            <svg
-                              className="h-3.5 w-3.5"
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              strokeWidth="3"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                            >
-                              <path d="m5 12 5 5 9-10" />
-                            </svg>
+                          <span className="absolute right-1.5 top-1.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#0C56CE] text-[9px] text-white">
+                            ✓
                           </span>
                         )}
 
                         <svg
-                          className="h-10 w-10 text-[#0C56CE]"
+                          className="h-6 w-6 text-[#0C56CE]"
                           viewBox="0 0 24 24"
                           fill="none"
                           stroke="currentColor"
@@ -652,30 +616,32 @@ export default function PartnerRegisterScreen() {
                           {t.icon}
                         </svg>
 
-                        <span className="whitespace-pre-line text-center text-sm font-extrabold leading-6 text-[#123A6E]">
-                          {t.label}
+                        <span className="whitespace-pre-line text-center text-[11px] font-extrabold leading-4 text-[#123A6E]">
+                          {isAr ? t.label : partnerLabelsEn[t.id]}
                         </span>
                       </button>
                     );
                   })}
                 </div>
 
-                {/* Transport subtype — always visible, as in the design */}
-                <div className="mt-6 rounded-[22px] bg-[#EEF3FB] p-5">
-                  <p className="text-center text-sm font-extrabold text-[#123A6E]">
-                    نوع النقل (في حالة اختيار النقل السياحي)
+                {/* Compact Transport subtype */}
+                <div className="mt-3 rounded-2xl bg-[#EEF3FB] p-3">
+                  <p className="text-center text-[11px] font-extrabold text-[#123A6E]">
+                    {isAr
+                      ? 'نوع النقل (في حالة اختيار النقل السياحي)'
+                      : 'Transport Subtype (for Transport Partners)'}
                   </p>
 
-                  <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                  <div className="mt-2 grid grid-cols-1 gap-1.5 sm:grid-cols-3">
                     {TRANSPORT_SUBTYPES.map((st) => {
                       const active = transportSubtype === st.id;
 
                       return (
                         <label
                           key={st.id}
-                          className={`flex cursor-pointer items-center gap-2.5 rounded-full border bg-white px-4 py-3 text-sm font-bold text-[#123A6E] transition ${
+                          className={`flex cursor-pointer items-center justify-center gap-1.5 rounded-full border bg-white px-2.5 py-1.5 text-[11px] font-bold text-[#123A6E] transition ${
                             active
-                              ? 'border-[#0C56CE]/40'
+                              ? 'border-[#0C56CE] text-[#0C56CE]'
                               : 'border-transparent hover:border-[#D5DEEB]'
                           }`}
                         >
@@ -687,39 +653,30 @@ export default function PartnerRegisterScreen() {
                             onChange={() => setTransportSubtype(st.id)}
                           />
                           <span
-                            className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${
+                            className={`flex h-3.5 w-3.5 shrink-0 items-center justify-center rounded-full border-2 ${
                               active ? 'border-[#0C56CE]' : 'border-[#C4D2E8]'
                             }`}
                           >
                             {active && (
-                              <span className="h-2.5 w-2.5 rounded-full bg-[#0C56CE]" />
+                              <span className="h-1.5 w-1.5 rounded-full bg-[#0C56CE]" />
                             )}
                           </span>
-                          {st.label}
+                          <span>{isAr ? st.label : transportLabelsEn[st.id]}</span>
                         </label>
                       );
                     })}
                   </div>
                 </div>
 
-                {/* Continue */}
+                {/* Compact Continue Button */}
                 <button
                   type="button"
                   onClick={handleNextStep}
-                  className="mt-7 flex h-[60px] w-full items-center justify-center gap-3 rounded-full bg-gradient-to-r from-[#2AA9E8] to-[#0C56CE] text-[17px] font-extrabold text-white shadow-[0_14px_30px_rgba(8,70,170,0.30)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_rgba(8,70,170,0.38)]"
+                  className="mt-4 flex h-[40px] w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#2AA9E8] to-[#0C56CE] text-xs font-extrabold text-white shadow-[0_8px_18px_rgba(8,70,170,0.24)] transition hover:-translate-y-0.5"
                 >
-                  <span>المتابعة للبيانات التفصيلية</span>
-                  <svg
-                    className="h-6 w-6"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M19 12H5m7-7-7 7 7 7" />
-                  </svg>
+                  <span>
+                    {isAr ? 'المتابعة للبيانات التفصيلية ←' : 'Continue to Details →'}
+                  </span>
                 </button>
               </div>
             )}

@@ -38,6 +38,7 @@ CREATE TABLE users (
     display_name        text NOT NULL,
     phone_e164          text,
     avatar_media_id     uuid,
+    avatar_url          text,
     country_code        char(2) REFERENCES countries(code) ON DELETE RESTRICT,
     role                text NOT NULL DEFAULT 'traveler',
     status              text NOT NULL DEFAULT 'active',

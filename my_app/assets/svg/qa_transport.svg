@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="qaCar" x1="8" y1="12" x2="40" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#08C6E9"/>
+      <stop offset="100%" stop-color="#0868D7"/>
+    </linearGradient>
+  </defs>
+  <path d="M11 22L15 13C15.8 11.4 17.4 10.5 19.2 10.5H28.8C30.6 10.5 32.2 11.4 33 13L37 22H11Z" fill="#00AEEB"/>
+  <rect x="7" y="21" width="34" height="13" rx="5" fill="url(#qaCar)"/>
+  <circle cx="15" cy="27.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="33" cy="27.5" r="2.6" fill="#FFFFFF"/>
+  <rect x="11" y="34" width="5.5" height="4.5" rx="2" fill="#082F70"/>
+  <rect x="31.5" y="34" width="5.5" height="4.5" rx="2" fill="#082F70"/>
+</svg>

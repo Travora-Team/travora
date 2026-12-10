@@ -1,30 +1,109 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
+import hotelsImg from '../../../assets/section4/hotels.webp';
 import { useAuth } from '../../../shared/context/AuthContext';
-import { ProviderWorkspaceBar } from '../../../shared/components/ProviderWorkspaceBar';
+import { useLanguage } from '../../../shared/context/LanguageContext';
+import {
+  ProviderAreaChart,
+  ProviderDashboardShell,
+} from '../../../shared/components/ProviderDashboardShell';
+import { DashboardStatsStrip } from '../../../shared/components/DashboardModal';
+import {
+  ProviderReelsTab,
+  ProviderSupportTab,
+} from '../../../shared/components/ProviderSharedTabs';
 import { hotelProviderApi } from '../api/hotelApi';
-import { HotelSvgAnimation } from '../components/HotelSvgAnimation';
+import {
+  HotelAmenitiesTab,
+  HotelBookingsTab,
+  HotelCustomersTab,
+  HotelManagementTab,
+  HotelOffersTab,
+  HotelReportsTab,
+  HotelReviewsTab,
+  HotelRoomsTab,
+  HotelSettingsTab,
+} from '../components/HotelTabs';
+
+function RoomDistributionDonut({ isAr, counts = {}, total = 0 }) {
+  const deluxe = Number(counts.deluxe) || 0;
+  const suite = Number(counts.suite) || 0;
+  const standard = Number(counts.standard) || 0;
+  const sum = deluxe + suite + standard || 1;
+  const r = 42;
+  const circ = 2 * Math.PI * r;
+  const seg1 = (deluxe / sum) * circ;
+  const seg2 = (suite / sum) * circ;
+  const seg3 = (standard / sum) * circ;
+
+  return (
+    <div className="rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+      <h3 className="text-sm font-black text-[#0D2447]">
+        {isAr ? 'توزيع الحجوزات حسب نوع الغرفة' : 'Bookings by Room Type'}
+      </h3>
+      <div className="mt-3 flex items-center justify-between gap-3">
+        <div className="relative h-28 w-28 shrink-0">
+          <svg viewBox="0 0 110 110" className="h-full w-full -rotate-90">
+            <circle cx="55" cy="55" r={r} fill="none" stroke="#EEF4FA" strokeWidth="14" />
+            {total > 0 && (
+              <>
+                <circle cx="55" cy="55" r={r} fill="none" stroke="#0099FF" strokeWidth="14" strokeDasharray={`${seg1} ${circ}`} strokeDashoffset="0" />
+                <circle cx="55" cy="55" r={r} fill="none" stroke="#00C8A8" strokeWidth="14" strokeDasharray={`${seg2} ${circ}`} strokeDashoffset={-seg1} />
+                <circle cx="55" cy="55" r={r} fill="none" stroke="#9B51E0" strokeWidth="14" strokeDasharray={`${seg3} ${circ}`} strokeDashoffset={-(seg1 + seg2)} />
+              </>
+            )}
+          </svg>
+          <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
+            <span className="text-lg font-black text-[#0D2447] leading-none">{total}</span>
+            <span className="text-[10px] font-bold text-[#64748B]">{isAr ? 'حجز' : 'stays'}</span>
+          </div>
+        </div>
+
+        <div className="flex-1 space-y-2 text-xs">
+          {[
+            { color: 'bg-[#0099FF]', ar: 'غرفة ديلوكس', en: 'Deluxe', val: deluxe },
+            { color: 'bg-[#00C8A8]', ar: 'جناح فاخر', en: 'Suite', val: suite },
+            { color: 'bg-[#9B51E0]', ar: 'غرفة عادية', en: 'Standard', val: standard },
+          ].map((row) => (
+            <div key={row.ar} className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-1.5">
+                <span className={`h-2.5 w-2.5 rounded-full ${row.color}`} />
+                <span className="font-bold text-[#475569]">{isAr ? row.ar : row.en}</span>
+              </div>
+              <span className="font-black text-[#0D2447]">{row.val}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export function HotelDashboardScreen() {
   const { user } = useAuth();
+  const { isAr } = useLanguage();
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState('rooms');
-  const [submitting, setSubmitting] = useState(false);
-  const [busyId, setBusyId] = useState(null);
-  const [bannerMsg, setBannerMsg] = useState('');
-  const [editingRoomId, setEditingRoomId] = useState(null);
-  const [editRoomValues, setEditRoomValues] = useState({ nightlyPriceEgp: 0, totalUnits: 1 });
+  const [activeTab, setActiveTab] = useState('overview');
+  const [banner, setBanner] = useState({ msg: '', isErr: false });
 
-  const [roomForm, setRoomForm] = useState({
-    nameAr: '',
-    bedDescriptionAr: 'سرير كينج ملكي + إطلالة بانورامية',
-    areaSqm: 65,
-    maxOccupancy: 3,
-    nightlyPriceEgp: 8500,
-    totalUnits: 6,
-  });
+  useEffect(() => {
+    let active = true;
+    hotelProviderApi
+      .getDashboard({ providerId: user?.providerId, userId: user?.id })
+      .then((res) => {
+        if (active) setData(res);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [user]);
 
-  const refreshDashboard = useCallback(async () => {
+  const refreshDashboard = async () => {
+    setLoading(true);
     try {
       const res = await hotelProviderApi.getDashboard({
         providerId: user?.providerId,
@@ -36,604 +115,371 @@ export function HotelDashboardScreen() {
     } finally {
       setLoading(false);
     }
-  }, [user?.id, user?.providerId]);
-
-  useEffect(() => {
-    refreshDashboard();
-  }, [refreshDashboard]);
-
-  const handleAddRoom = async (e) => {
-    e.preventDefault();
-    if (!roomForm.nameAr.trim()) return;
-    setSubmitting(true);
-    setBannerMsg('');
-    try {
-      await hotelProviderApi.createRoomType({
-        providerId: data?.provider?.id || user?.providerId,
-        hotelId: data?.hotels?.[0]?.id,
-        ...roomForm,
-      });
-      setRoomForm({
-        nameAr: '',
-        bedDescriptionAr: 'سرير كينج ملكي + إطلالة بانورامية',
-        areaSqm: 65,
-        maxOccupancy: 3,
-        nightlyPriceEgp: 8500,
-        totalUnits: 6,
-      });
-      setBannerMsg('تمت إضافة الغرفة / الجناح الجديد وتحديث مخزون الليالي الفندقية في قاعدة البيانات!');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر إضافة الغرفة');
-    } finally {
-      setSubmitting(false);
-    }
   };
 
-  const handleStartEditRoom = (rt) => {
-    setEditingRoomId(rt.id);
-    setEditRoomValues({
-      nightlyPriceEgp: Math.round((Number(rt.nightly_price_minor) || 650000) / 100),
-      totalUnits: Number(rt.total_units) || 6,
-    });
-  };
-
-  const handleSaveRoomEdit = async (roomId) => {
-    setBusyId(roomId);
-    try {
-      await hotelProviderApi.updateRoomType(roomId, {
-        nightlyPriceEgp: Number(editRoomValues.nightlyPriceEgp),
-        totalUnits: Number(editRoomValues.totalUnits),
-      });
-      setEditingRoomId(null);
-      setBannerMsg('تم تحديث سعر الليلة وعدد الوحدات المتاحة في جدول room_inventory بنجاح.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث بيانات الغرفة');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleToggleRoomClosed = async (rt) => {
-    setBusyId(rt.id);
-    try {
-      await hotelProviderApi.updateRoomType(rt.id, {
-        isClosed: !rt.is_closed,
-      });
-      setBannerMsg(rt.is_closed ? 'تم إعادة فتح الحجز اليومي للغرفة.' : 'تم إيقاف الحجز المؤقت لهذه الغرفة.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تغيير حالة التوافر');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleArchiveRoom = async (roomId) => {
-    setBusyId(roomId);
-    try {
-      await hotelProviderApi.updateRoomType(roomId, { status: 'archived' });
-      setBannerMsg('تم أرشفة فئة الغرفة بنجاح.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر أرشفة الغرفة');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleUpdateBookingStatus = async (bookingId, status) => {
-    setBusyId(bookingId);
-    try {
-      await hotelProviderApi.updateBookingStatus(bookingId, status);
-      const msgMap = {
-        confirmed: 'تم تأكيد حجز الضيف بنجاح.',
-        completed: 'تم تسجيل الوصول وإتمام إقامة الضيف (Check-in / Completed).',
-        cancelled: 'تم إلغاء الحجز وتحديث الرصيد.',
-      };
-      setBannerMsg(msgMap[status] || 'تم تحديث حالة الحجز.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث حالة الحجز');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleToggleHotelStatus = async (hotel) => {
-    setBusyId(hotel.id);
-    const nextStatus = hotel.status === 'active' ? 'draft' : 'active';
-    try {
-      await hotelProviderApi.updateHotelStatus(hotel.id, nextStatus);
-      setBannerMsg(
-        nextStatus === 'active'
-          ? 'تم نشر المنشأة الفندقية وتفعيلها للحجز العام.'
-          : 'تم تحويل المنشأة الفندقية إلى وضع المسودة.'
-      );
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث حالة الفندق');
-    } finally {
-      setBusyId(null);
-    }
+  const notify = (msg, isErr = false) => {
+    setBanner({ msg, isErr });
+    setTimeout(() => setBanner((b) => (b.msg === msg ? { msg: '', isErr: false } : b)), 4500);
   };
 
   const providerName =
-    data?.provider?.name_ar || user?.providerName || 'فنادق ومنتجعات قصر النيل الملكي';
+    data?.provider?.name_ar || user?.providerName || (isAr ? 'فندق شريك ترافورا' : 'Travora Hotel Partner');
+  const providerCtx = { providerId: data?.provider?.id || user?.providerId, userId: user?.id };
   const stats = data?.stats || {};
-  const roomTypes = (data?.roomTypes || []).filter((r) => r.status !== 'archived');
+  const rooms = data?.rooms || [];
   const bookings = data?.bookings || [];
-  const hotels = data?.hotels || [];
+  const amenities = data?.amenities || [];
+  const reels = data?.reels || [];
+  const reviews = data?.reviews || [];
+  const offers = data?.offers || [];
+  const supportTickets = data?.supportTickets || [];
+  const settings = data?.settings || {};
+  const profile = data?.profile || {};
+
+  const navItems = [
+    { id: 'overview', icon: '⊞', labelAr: 'لوحة التحكم', labelEn: 'Dashboard' },
+    { id: 'hotel', icon: '🏨', labelAr: 'إدارة الفندق', labelEn: 'Hotel Management' },
+    { id: 'bookings', icon: '📅', labelAr: 'الحجوزات', labelEn: 'Bookings', badge: bookings.length },
+    { id: 'rooms', icon: '🛏️', labelAr: 'الغرف والأسعار', labelEn: 'Rooms & Pricing', badge: rooms.length },
+    { id: 'amenities', icon: '🏊', labelAr: 'الخدمات والمرافق', labelEn: 'Amenities', badge: amenities.length },
+    { id: 'reels', icon: '🎬', labelAr: 'الريلز', labelEn: 'Reels', badge: reels.length },
+    { id: 'customers', icon: '👥', labelAr: 'العملاء', labelEn: 'Guests' },
+    { id: 'reviews', icon: '⭐', labelAr: 'التقييمات والمراجعات', labelEn: 'Reviews', badge: reviews.length },
+    { id: 'reports', icon: '📊', labelAr: 'التقارير والإحصائيات', labelEn: 'Reports & Analytics' },
+    { id: 'offers', icon: '🏷️', labelAr: 'العروض والخصومات', labelEn: 'Offers', badge: stats.activeOffersCount || 0 },
+    { id: 'settings', icon: '⚙️', labelAr: 'الإعدادات', labelEn: 'Settings' },
+    { id: 'support', icon: '🎧', labelAr: 'الدعم والمساعدة', labelEn: 'Help & Support', badge: stats.openSupportCount || 0 },
+  ];
+
+  // Important live alerts derived from real data
+  const importantAlerts = [
+    ...bookings
+      .filter((b) => b.status === 'pending')
+      .slice(0, 2)
+      .map((b) => ({
+        id: b.id,
+        color: 'bg-[#0099FF]',
+        text: isAr ? `طلب حجز جديد من ${b.guestName}` : `New booking from ${b.guestName}`,
+        sub: b.checkIn,
+        tab: 'bookings',
+      })),
+    ...reviews.slice(0, 1).map((rv) => ({
+      id: rv.id,
+      color: 'bg-emerald-500',
+      text: isAr ? `تقييم جديد من ${rv.guestName}` : `New review from ${rv.guestName}`,
+      sub: `${rv.rating || 5} ★`,
+      tab: 'reviews',
+    })),
+    ...supportTickets
+      .filter((t) => t.status === 'open')
+      .slice(0, 1)
+      .map((t) => ({
+        id: t.id,
+        color: 'bg-amber-500',
+        text: isAr ? `تذكرة دعم مفتوحة: ${t.subject}` : `Open ticket: ${t.subject}`,
+        sub: t.reference,
+        tab: 'support',
+      })),
+  ];
 
   return (
-    <div
-      dir="rtl"
-      className="min-h-screen bg-gradient-to-b from-[#E6F4FF] via-[#F2F7FD] to-[#F8FAFC] text-[#0D2447] pt-24 pb-10 px-3 sm:px-6 font-['Cairo']"
+    <ProviderDashboardShell
+      providerName={providerName}
+      roleSubtitleAr="شريك فندقي معتمد"
+      roleSubtitleEn="Verified Hotel Partner"
+      navItems={navItems}
+      activeTab={activeTab}
+      onSelectTab={setActiveTab}
+      onRefresh={refreshDashboard}
+      loading={loading}
+      notificationsCount={bookings.filter((b) => b.status === 'pending').length + (stats.openSupportCount || 0)}
     >
-      <div className="mx-auto max-w-6xl">
-        <ProviderWorkspaceBar
-          badgeLabel="🏨 لوحة تحكم شريك الفنادق والمنتجعات السياحية"
-          title={`مركز إدارة «${providerName}»`}
-          subtitle="إدارة حقيقية للغرف والأجنحة، تسعير الليالي الفندقية ومخزون الوحدات (room_inventory)، وتسجيل وصول حجوزات الضيوف."
-          applicationStatus={data?.application?.status || user?.applicationStatus || 'approved'}
-          registrationReference={data?.application?.registration_reference || 'CR-EG-100291'}
+      {/* Scenic Hotel Banner matching the uploaded mockup */}
+      <div className="relative overflow-hidden rounded-3xl border border-white/80 bg-white shadow-[0_12px_32px_rgba(13,36,71,0.06)] h-[136px] sm:h-[148px]">
+        <img src={hotelsImg} alt="" className="h-full w-full object-cover object-center" />
+        <div
+          className={`absolute inset-0 ${
+            isAr
+              ? 'bg-gradient-to-l from-[#EAF4FD]/95 via-[#EAF4FD]/80 to-transparent'
+              : 'bg-gradient-to-r from-[#EAF4FD]/95 via-[#EAF4FD]/80 to-transparent'
+          }`}
         />
-
-        {/* KPI Bar */}
-        <div className="mb-4 grid grid-cols-2 gap-2.5 sm:grid-cols-5">
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">تصنيف المنشأة الفندقية</div>
-            <div className="mt-1 text-base font-black text-[#FF8A00]">
-              {'★'.repeat(stats.starRating || 5)} ({stats.starRating || 5} نجوم)
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">فئات الغرف النشطة</div>
-            <div className="mt-1 text-base font-black text-[#0099FF]">
-              {roomTypes.length} فئات
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">إجمالي الوحدات الفندقية</div>
-            <div className="mt-1 text-base font-black text-[#0D2447]">
-              {stats.totalUnits || 0} غرفة وجناح
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">حجوزات الإقامة الفعلية</div>
-            <div className="mt-1 text-base font-black text-[#00806B]">
-              {bookings.length} حجوزات
-            </div>
-          </div>
-          <div className="col-span-2 sm:col-span-1 rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">إيرادات الحجوزات المؤكدة</div>
-            <div className="mt-1 text-base font-black text-[#0D2447]">
-              {(stats.totalRevenueEgp || 0).toLocaleString('ar-EG')} ج.م
-            </div>
-          </div>
+        <div className="relative z-10 flex h-full flex-col justify-center px-5 sm:px-7">
+          <span className="mb-1.5 inline-flex w-fit items-center gap-1.5 rounded-full border border-emerald-200 bg-white/95 px-3 py-0.5 text-[10.5px] font-black text-emerald-700 shadow-2xs">
+            <span>✓</span>
+            <span>{isAr ? `شريك فندقي معتمد • ${stats.starRating || 5} نجوم` : `Verified ${stats.starRating || 5}★ Hotel`}</span>
+          </span>
+          <h1 className="text-lg sm:text-2xl font-black text-[#0D2447]">
+            {isAr ? 'مرحباً بك في لوحة تحكم الفندق' : 'Welcome to Hotel Dashboard'}
+          </h1>
+          <p className="mt-0.5 text-xs sm:text-sm font-semibold text-[#4A6B94]">
+            {isAr
+              ? 'إدارة فندقك وغرفك وحجوزات النزلاء والعروض بكل سهولة واحترافية مع Travora'
+              : 'Manage your rooms, guest reservations, amenities, and offers with Travora'}
+          </p>
         </div>
+      </div>
 
-        {bannerMsg && (
-          <div className="mb-4 flex items-center justify-between rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-extrabold text-emerald-800">
-            <span>✓ {bannerMsg}</span>
-            <button
-              type="button"
-              onClick={() => setBannerMsg('')}
-              className="text-emerald-700 hover:text-emerald-950"
-            >
-              ✕
-            </button>
-          </div>
-        )}
+      {banner.msg && (
+        <div
+          className={`rounded-2xl border px-4 py-2.5 text-xs font-extrabold ${
+            banner.isErr
+              ? 'border-rose-200 bg-rose-50 text-rose-700'
+              : 'border-emerald-200 bg-emerald-50 text-emerald-800'
+          }`}
+        >
+          {banner.isErr ? '✕ ' : '✓ '}
+          {banner.msg}
+        </div>
+      )}
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 items-start">
-          {/* Right Column */}
-          <aside className="lg:col-span-5 flex flex-col gap-4">
-            <div className="rounded-3xl border border-[#DCEBFA] bg-white p-4 shadow-[0_12px_32px_rgba(0,153,255,0.06)]">
-              <div className="mb-2 flex items-center justify-between">
-                <span className="text-xs font-black text-[#0D2447]">
-                  معاينة حالة المنشأة الفندقية
-                </span>
-                <span className="rounded-full bg-[#EEF8FF] px-2.5 py-0.5 text-[10px] font-extrabold text-[#0077CC]">
-                  متصل بجدولي room_types و room_inventory
-                </span>
-              </div>
-              <HotelSvgAnimation starRating={stats.starRating || 5} />
-            </div>
+      {activeTab === 'overview' && (
+        <>
+          {/* 4 Pastel KPI Cards matching the mockup */}
+          <DashboardStatsStrip
+            items={[
+              {
+                label: isAr ? 'متوسط التقييم' : 'Average Rating',
+                value: stats.avgRating || '—',
+                icon: '⭐',
+                bg: 'bg-[#FFF4E5]',
+              },
+              {
+                label: isAr ? 'إجمالي الإيرادات' : 'Total Revenue',
+                value: Number(stats.totalRevenueEgp || 0).toLocaleString(isAr ? 'ar-EG' : 'en-US'),
+                unit: 'EGP',
+                icon: '📈',
+                bg: 'bg-[#E8F4FF]',
+              },
+              {
+                label: isAr ? 'العملاء النشطين' : 'Active Guests',
+                value: stats.activeGuestsCount || 0,
+                icon: '👥',
+                bg: 'bg-[#E6FBF6]',
+              },
+              {
+                label: isAr ? 'إجمالي الحجوزات' : 'Total Bookings',
+                value: bookings.length,
+                icon: '🛏️',
+                bg: 'bg-[#F1ECFF]',
+              },
+            ]}
+          />
 
-            <form
-              onSubmit={handleAddRoom}
-              className="rounded-3xl border border-[#DCEBFA] bg-white p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,153,255,0.06)] space-y-3"
-            >
-              <div className="flex items-center justify-between">
-                <h2 className="text-sm font-black text-[#0D2447]">
-                  + إضافة غرفة أو جناح فندقي جديد
-                </h2>
-                <span className="text-[10px] font-bold text-[#0099FF]">حفظ مباشر بقاعدة البيانات</span>
-              </div>
-
+          {/* Middle Row: Latest Bookings Card + 30d Bookings Area Chart */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div className="lg:col-span-5 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
               <div>
-                <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                  اسم الغرفة أو الجناح بالعربية *
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={roomForm.nameAr}
-                  onChange={(e) => setRoomForm((p) => ({ ...p, nameAr: e.target.value }))}
-                  placeholder="مثال: جناح أميري مطل على النيل مباشرة"
-                  className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                />
-              </div>
+                <div className="mb-3 flex items-center justify-between">
+                  <h2 className="text-sm font-black text-[#0D2447]">
+                    📅 {isAr ? 'أحدث الحجوزات' : 'Latest Reservations'}
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={() => setActiveTab('bookings')}
+                    className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
+                  >
+                    {isAr ? 'عرض جميع الحجوزات ←' : 'View All →'}
+                  </button>
+                </div>
 
-              <div className="grid grid-cols-2 gap-2.5">
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    سعر الليلة (ج.م)
-                  </label>
-                  <input
-                    type="number"
-                    min={500}
-                    value={roomForm.nightlyPriceEgp}
-                    onChange={(e) =>
-                      setRoomForm((p) => ({ ...p, nightlyPriceEgp: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    عدد الغرف المتاحة يومياً
-                  </label>
-                  <input
-                    type="number"
-                    min={1}
-                    value={roomForm.totalUnits}
-                    onChange={(e) =>
-                      setRoomForm((p) => ({ ...p, totalUnits: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-2.5">
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    المساحة (م²)
-                  </label>
-                  <input
-                    type="number"
-                    min={15}
-                    value={roomForm.areaSqm}
-                    onChange={(e) =>
-                      setRoomForm((p) => ({ ...p, areaSqm: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    أقصى عدد للضيوف
-                  </label>
-                  <input
-                    type="number"
-                    min={1}
-                    max={10}
-                    value={roomForm.maxOccupancy}
-                    onChange={(e) =>
-                      setRoomForm((p) => ({ ...p, maxOccupancy: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
-              </div>
-
-              <div>
-                <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                  تجهيز الأسرّة والمرافق
-                </label>
-                <input
-                  type="text"
-                  value={roomForm.bedDescriptionAr}
-                  onChange={(e) =>
-                    setRoomForm((p) => ({ ...p, bedDescriptionAr: e.target.value }))
-                  }
-                  className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                />
+                {bookings.length === 0 ? (
+                  <div className="rounded-2xl border border-dashed border-[#DCEBFA] bg-[#F8FBFF] p-6 text-center text-xs font-bold text-[#64748B]">
+                    {isAr ? 'لا توجد حجوزات فندقية حالياً.' : 'No reservations yet.'}
+                  </div>
+                ) : (
+                  <div className="space-y-2.5">
+                    {bookings.slice(0, 3).map((b) => (
+                      <div
+                        key={b.id}
+                        onClick={() => setActiveTab('bookings')}
+                        className="flex items-center justify-between gap-2.5 rounded-2xl border border-[#EEF4FA] bg-[#F8FBFF] p-2.5 hover:border-[#0099FF] transition cursor-pointer"
+                      >
+                        <div className="flex items-center gap-2.5 min-w-0">
+                          <img src={hotelsImg} alt="" className="h-12 w-16 shrink-0 rounded-xl object-cover" />
+                          <div className="min-w-0">
+                            <div className="truncate text-xs font-black text-[#0D2447]">{b.guestName}</div>
+                            <div className="mt-0.5 truncate text-[10.5px] text-[#64748B]">
+                              {b.checkIn} • {b.nights} {isAr ? 'ليالي' : 'nights'}
+                            </div>
+                          </div>
+                        </div>
+                        <span
+                          className={`shrink-0 rounded-full border px-2.5 py-0.5 text-[10px] font-extrabold ${
+                            b.status === 'pending'
+                              ? 'bg-sky-50 border-sky-200 text-sky-700'
+                              : 'bg-emerald-50 border-emerald-200 text-emerald-700'
+                          }`}
+                        >
+                          {b.status === 'pending' ? (isAr ? 'قيد الانتظار' : 'Pending') : (isAr ? 'مؤكدة' : 'Confirmed')}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
 
               <button
-                type="submit"
-                disabled={submitting}
-                className="flex h-9 w-full items-center justify-center rounded-xl bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-xs font-extrabold text-white shadow-xs transition hover:-translate-y-0.5 disabled:opacity-60"
+                type="button"
+                onClick={() => setActiveTab('rooms')}
+                className="mt-4 flex h-9 w-full items-center justify-center rounded-xl border border-[#DCEBFA] bg-[#F8FBFF] text-xs font-extrabold text-[#0077CC] hover:bg-[#EEF8FF] cursor-pointer"
               >
-                {submitting ? 'جارٍ الحفظ...' : '+ حفظ الغرفة وإضافتها لكتالوج الفندق'}
+                {isAr ? '+ إدارة الغرف والأسعار ←' : '+ Manage Rooms & Rates →'}
               </button>
-            </form>
-          </aside>
-
-          {/* Left Column */}
-          <section className="lg:col-span-7 rounded-3xl border border-[#DCEBFA] bg-white p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,153,255,0.06)]">
-            <div className="flex flex-wrap items-center gap-2 border-b border-[#DCEBFA] pb-3">
-              {[
-                { id: 'rooms', label: `🛏️ الغرف والمخزون (${roomTypes.length})` },
-                { id: 'bookings', label: `📅 حجوزات الضيوف (${bookings.length})` },
-                { id: 'hotels', label: `🏨 حالة المنشأة (${hotels.length})` },
-              ].map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`rounded-xl px-3.5 py-1.5 text-xs font-extrabold transition ${
-                    activeTab === tab.id
-                      ? 'bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-white shadow-2xs'
-                      : 'bg-[#F8FAFC] text-[#475569] hover:bg-[#EEF8FF]'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
             </div>
 
-            {loading ? (
-              <div className="py-12 text-center text-xs font-bold text-[#64748B]">
-                جارٍ تحميل بيانات الفندق والغرف من قاعدة البيانات...
+            <div className="lg:col-span-7">
+              <ProviderAreaChart
+                titleAr="أداء الحجوزات خلال آخر 30 يوم"
+                titleEn="Bookings Performance (30 Days)"
+                metricLabelAr="ج.م إجمالي الإيرادات"
+                metricLabelEn="EGP Revenue"
+                totalValue={stats.totalRevenueEgp || 0}
+              />
+            </div>
+          </div>
+
+          {/* Bottom Row (3 cards matching the uploaded Hotel mockup!) */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            {/* 1. Elevate Hospitality Promo Card */}
+            <div className="relative overflow-hidden rounded-3xl border border-[#DCEBFA] bg-gradient-to-br from-[#DDF1FF] via-[#EAF6FF] to-[#CBE9FF] p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+              <div>
+                <h3 className="text-base font-black text-[#0D2447]">
+                  ✨ {isAr ? 'ارفع من مستوى ضيافتك' : 'Elevate Your Hospitality'}
+                </h3>
+                <p className="mt-1 text-xs font-semibold text-[#4A6B94] leading-relaxed">
+                  {isAr
+                    ? 'اعرض أجنحتك ومرافق فندقك عبر فيديوهات الريلز والعروض الموسمية مع خدمات Travora.'
+                    : 'Showcase your suites and resort amenities with Reels and seasonal offers.'}
+                </p>
               </div>
-            ) : activeTab === 'rooms' ? (
-              <div className="mt-4 space-y-3">
-                {roomTypes.map((rt) => {
-                  const priceEgp = Math.round((Number(rt.nightly_price_minor) || 650000) / 100);
-                  const isEditing = editingRoomId === rt.id;
-                  const isBusy = busyId === rt.id;
-
-                  return (
-                    <div
-                      key={rt.id}
-                      className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5 space-y-2.5"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                          <div className="flex items-center gap-2 flex-wrap">
-                            <span className="text-sm font-black text-[#0D2447]">{rt.name_ar}</span>
-                            <span
-                              className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold border ${
-                                rt.is_closed
-                                  ? 'bg-amber-50 border-amber-200 text-amber-800'
-                                  : 'bg-[#E8FFFB] border-[#99F6E4] text-[#00806B]'
-                              }`}
-                            >
-                              {rt.is_closed ? 'مغلق مؤقتاً' : 'متاح للحجز الفوري'}
-                            </span>
-                          </div>
-                          <div className="mt-1 text-[11px] text-[#64748B]">
-                            {rt.bed_description_ar} • مساحة {Number(rt.area_sqm) || 60} م² • يتسع حتى{' '}
-                            {rt.max_occupancy} ضيوف
-                          </div>
-                        </div>
-
-                        <div className="text-left">
-                          <div className="text-sm font-black text-[#0099FF]">
-                            {priceEgp.toLocaleString('ar-EG')} ج.م{' '}
-                            <span className="text-[10px] font-bold text-[#64748B]">/ الليلة</span>
-                          </div>
-                          <div className="text-[10px] font-bold text-[#475569]">
-                            المخزون اليومي: {rt.total_units || 6} غرف (محجوز: {rt.booked_units || 0})
-                          </div>
-                        </div>
-                      </div>
-
-                      {isEditing ? (
-                        <div className="flex flex-wrap items-center gap-2 border-t border-[#DCEBFA] pt-2.5">
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-[11px] font-bold text-[#0D2447]">السعر (ج.م):</span>
-                            <input
-                              type="number"
-                              min={300}
-                              value={editRoomValues.nightlyPriceEgp}
-                              onChange={(e) =>
-                                setEditRoomValues((p) => ({ ...p, nightlyPriceEgp: e.target.value }))
-                              }
-                              className="h-8 w-24 rounded-lg border border-[#0099FF] bg-white px-2 text-xs font-bold"
-                            />
-                          </div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-[11px] font-bold text-[#0D2447]">الوحدات:</span>
-                            <input
-                              type="number"
-                              min={1}
-                              value={editRoomValues.totalUnits}
-                              onChange={(e) =>
-                                setEditRoomValues((p) => ({ ...p, totalUnits: e.target.value }))
-                              }
-                              className="h-8 w-16 rounded-lg border border-[#0099FF] bg-white px-2 text-xs font-bold"
-                            />
-                          </div>
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleSaveRoomEdit(rt.id)}
-                            className="rounded-lg bg-[#0099FF] px-3 py-1.5 text-[11px] font-extrabold text-white hover:bg-[#0077CC]"
-                          >
-                            حفظ التعديلات
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => setEditingRoomId(null)}
-                            className="rounded-lg bg-white border border-[#DCEBFA] px-2.5 py-1.5 text-[11px] font-bold text-[#64748B]"
-                          >
-                            إلغاء
-                          </button>
-                        </div>
-                      ) : (
-                        <div className="flex flex-wrap items-center justify-end gap-2 border-t border-[#DCEBFA]/70 pt-2">
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleStartEditRoom(rt)}
-                            className="rounded-lg border border-[#BCE3FF] bg-white px-2.5 py-1 text-[11px] font-extrabold text-[#0077CC] hover:bg-[#EEF8FF]"
-                          >
-                            ✎ تعديل السعر والمخزون
-                          </button>
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleToggleRoomClosed(rt)}
-                            className="rounded-lg border border-[#DCEBFA] bg-white px-2.5 py-1 text-[11px] font-bold text-[#475569] hover:bg-slate-100"
-                          >
-                            {rt.is_closed ? '🔓 فتح الحجز' : '🔒 إيقاف مؤقت'}
-                          </button>
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleArchiveRoom(rt.id)}
-                            className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-bold text-red-700 hover:bg-red-100"
-                          >
-                            أرشفة
-                          </button>
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
+              <div className="mt-4 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('offers')}
+                  className="rounded-full bg-[#0D2447] px-4 py-2 text-xs font-black text-white shadow-sm hover:bg-[#133463] cursor-pointer"
+                >
+                  {isAr ? 'اكتشف المزيد ←' : 'Explore Offers →'}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('reels')}
+                  className="rounded-full bg-white border border-[#BCE3FF] px-3.5 py-2 text-xs font-black text-[#0077CC] cursor-pointer"
+                >
+                  {isAr ? '🎬 نشر ريل' : '🎬 Reel'}
+                </button>
               </div>
-            ) : activeTab === 'bookings' ? (
-              <div className="mt-4 space-y-3">
-                {bookings.length === 0 ? (
-                  <div className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-6 text-center text-xs text-[#64748B]">
-                    لا توجد حجوزات إقامة مسجلة حالياً لهذا الفندق.
+            </div>
+
+            {/* 2. Important Notifications Card */}
+            <div className="rounded-3xl border border-[#E3EEF8] bg-white p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+              <div>
+                <div className="mb-3 flex items-center justify-between">
+                  <h3 className="text-sm font-black text-[#0D2447]">
+                    📢 {isAr ? 'إشعارات مهمة' : 'Important Alerts'}
+                  </h3>
+                  <button
+                    type="button"
+                    onClick={() => setActiveTab('bookings')}
+                    className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
+                  >
+                    {isAr ? 'عرض الكل ←' : 'View All →'}
+                  </button>
+                </div>
+
+                {importantAlerts.length === 0 ? (
+                  <div className="rounded-2xl border border-dashed border-[#DCEBFA] bg-[#F8FBFF] p-5 text-center text-xs font-bold text-[#64748B]">
+                    {isAr ? 'لا توجد تنبيهات عاجلة حالياً — كل شيء يعمل بسلاسة ✓' : 'No urgent alerts right now ✓'}
                   </div>
                 ) : (
-                  bookings.map((b) => {
-                    const isBusy = busyId === b.id;
-                    return (
-                      <div
-                        key={b.id}
-                        className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5 space-y-2.5"
+                  <div className="space-y-2.5">
+                    {importantAlerts.map((al) => (
+                      <button
+                        key={al.id}
+                        type="button"
+                        onClick={() => setActiveTab(al.tab)}
+                        className="flex w-full items-center justify-between gap-2 rounded-xl bg-[#F8FBFF] border border-[#EEF4FA] px-3 py-2 text-start hover:border-[#0099FF] cursor-pointer"
                       >
-                        <div className="flex flex-wrap items-center justify-between gap-3">
-                          <div>
-                            <div className="flex items-center gap-2 flex-wrap">
-                              <span className="font-mono text-xs font-extrabold text-[#0099FF]">
-                                {b.reference}
-                              </span>
-                              <span className="text-xs font-black text-[#0D2447]">
-                                الضيف: {b.contact_name}
-                              </span>
-                              <span
-                                className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
-                                  b.status === 'completed'
-                                    ? 'bg-blue-100 text-blue-800'
-                                    : b.status === 'confirmed'
-                                      ? 'bg-[#E8FFFB] text-[#00806B]'
-                                      : b.status === 'cancelled'
-                                        ? 'bg-red-100 text-red-700'
-                                        : 'bg-amber-100 text-amber-800'
-                                }`}
-                              >
-                                {b.status === 'completed'
-                                  ? '✓ تمت الإقامة وتسجيل الدخول'
-                                  : b.status === 'confirmed'
-                                    ? 'حجز مؤكد'
-                                    : b.status === 'cancelled'
-                                      ? 'حجز ملغى'
-                                      : b.status}
-                              </span>
-                            </div>
-                            <div className="mt-1 text-[11px] text-[#64748B]">
-                              {b.room_name_snapshot} • {b.meal_plan_snapshot || 'شامل الإفطار'} •{' '}
-                              {b.adult_count} بالغين • هاتف: {b.contact_phone || 'غير مسجل'}
-                            </div>
-                          </div>
-                          <div className="text-left">
-                            <div className="text-sm font-black text-[#0D2447]">
-                              {Math.round((Number(b.total_minor) || 0) / 100).toLocaleString('ar-EG')}{' '}
-                              ج.م
-                            </div>
-                            <div className="text-[10px] text-[#64748B]">
-                              من {String(b.check_in || '').slice(0, 10)} إلى{' '}
-                              {String(b.check_out || '').slice(0, 10)}
-                            </div>
-                          </div>
+                        <div className="flex items-center gap-2 min-w-0">
+                          <span className={`h-2.5 w-2.5 shrink-0 rounded-full ${al.color}`} />
+                          <span className="truncate text-xs font-bold text-[#0D2447]">{al.text}</span>
                         </div>
-
-                        <div className="flex flex-wrap items-center justify-end gap-2 border-t border-[#DCEBFA]/70 pt-2">
-                          {b.status !== 'completed' && b.status !== 'cancelled' && (
-                            <button
-                              type="button"
-                              disabled={isBusy}
-                              onClick={() => handleUpdateBookingStatus(b.id, 'completed')}
-                              className="rounded-lg bg-[#00806B] px-3 py-1 text-[11px] font-extrabold text-white hover:bg-emerald-800"
-                            >
-                              ✓ تسجيل وصول الضيف (Check-in)
-                            </button>
-                          )}
-                          {b.status !== 'confirmed' && b.status !== 'completed' && (
-                            <button
-                              type="button"
-                              disabled={isBusy}
-                              onClick={() => handleUpdateBookingStatus(b.id, 'confirmed')}
-                              className="rounded-lg bg-[#0099FF] px-3 py-1 text-[11px] font-extrabold text-white hover:bg-[#0077CC]"
-                            >
-                              تأكيد الحجز
-                            </button>
-                          )}
-                          {b.status !== 'cancelled' && (
-                            <button
-                              type="button"
-                              disabled={isBusy}
-                              onClick={() => handleUpdateBookingStatus(b.id, 'cancelled')}
-                              className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-bold text-red-700 hover:bg-red-100"
-                            >
-                              إلغاء الحجز
-                            </button>
-                          )}
-                        </div>
-                      </div>
-                    );
-                  })
+                        <span className="shrink-0 text-[10px] font-semibold text-[#64748B]">{al.sub}</span>
+                      </button>
+                    ))}
+                  </div>
                 )}
               </div>
-            ) : (
-              <div className="mt-4 space-y-2.5">
-                {hotels.map((h) => (
-                  <div
-                    key={h.id}
-                    className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5"
-                  >
-                    <div>
-                      <div className="text-sm font-black text-[#0D2447]">{h.name_ar}</div>
-                      <div className="mt-0.5 text-[11px] text-[#64748B]">
-                        📍 {h.destination_name} — {h.address_ar} • تصنيف {h.star_rating} نجوم
-                      </div>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <span
-                        className={`rounded-full px-2.5 py-1 text-[10px] font-extrabold ${
-                          h.status === 'active'
-                            ? 'bg-[#E8FFFB] text-[#00806B]'
-                            : 'bg-[#FFF5EB] text-[#CC6D00]'
-                        }`}
-                      >
-                        {h.status === 'active' ? 'منشور بالمنصة' : 'مسودة مراجعة'}
-                      </span>
-                      <button
-                        type="button"
-                        disabled={busyId === h.id}
-                        onClick={() => handleToggleHotelStatus(h)}
-                        className="rounded-xl border border-[#BCE3FF] bg-white px-3 py-1 text-[11px] font-extrabold text-[#0077CC] hover:bg-[#EEF8FF]"
-                      >
-                        {h.status === 'active' ? 'إيقاف النشر مؤقتاً' : 'نشر الفندق الآن'}
-                      </button>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            )}
-          </section>
-        </div>
-      </div>
-    </div>
+            </div>
+
+            {/* 3. Bookings Distribution by Room Type Donut */}
+            <RoomDistributionDonut
+              isAr={isAr}
+              counts={stats.roomCategoryCounts}
+              total={bookings.filter((b) => b.status !== 'cancelled').length}
+            />
+          </div>
+        </>
+      )}
+
+      {activeTab === 'hotel' && (
+        <HotelManagementTab key={data?.provider?.id || 'hm'} isAr={isAr} providerCtx={providerCtx} profile={profile} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'bookings' && (
+        <HotelBookingsTab isAr={isAr} providerCtx={providerCtx} bookings={bookings} rooms={rooms} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'rooms' && (
+        <HotelRoomsTab isAr={isAr} providerCtx={providerCtx} rooms={rooms} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'amenities' && (
+        <HotelAmenitiesTab isAr={isAr} providerCtx={providerCtx} amenities={amenities} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'reels' && (
+        <ProviderReelsTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          providerName={providerName}
+          reels={reels}
+          onUpdated={refreshDashboard}
+          notify={notify}
+          api={hotelProviderApi}
+          defaults={{
+            citySlug: 'cairo',
+            cityNameAr: 'القاهرة',
+            categoryAr: 'فنادق ومنتجعات',
+            mediaKey: 'cairo',
+            tagsAr: 'فنادق • إقامة فاخرة • منتجع • مسبح',
+            estimatedBudgetEgp: 5500,
+            bestTimeAr: 'طوال العام',
+          }}
+        />
+      )}
+
+      {activeTab === 'customers' && <HotelCustomersTab isAr={isAr} bookings={bookings} />}
+
+      {activeTab === 'reviews' && (
+        <HotelReviewsTab isAr={isAr} providerCtx={providerCtx} reviews={reviews} stats={stats} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'reports' && (
+        <HotelReportsTab isAr={isAr} stats={stats} bookings={bookings} rooms={rooms} />
+      )}
+
+      {activeTab === 'offers' && (
+        <HotelOffersTab isAr={isAr} providerCtx={providerCtx} offers={offers} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'settings' && (
+        <HotelSettingsTab key={data?.provider?.id || 'hs'} isAr={isAr} providerCtx={providerCtx} settings={settings} onUpdated={refreshDashboard} notify={notify} />
+      )}
+
+      {activeTab === 'support' && (
+        <ProviderSupportTab isAr={isAr} providerCtx={providerCtx} supportTickets={supportTickets} onUpdated={refreshDashboard} notify={notify} api={hotelProviderApi} />
+      )}
+    </ProviderDashboardShell>
   );
 }

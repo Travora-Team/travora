@@ -1,33 +1,54 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
+import nileDinnerImg from '../../../assets/section3/nile-dinner.webp';
 import { useAuth } from '../../../shared/context/AuthContext';
-import { ProviderWorkspaceBar } from '../../../shared/components/ProviderWorkspaceBar';
+import { useLanguage } from '../../../shared/context/LanguageContext';
+import {
+  ProviderAreaChart,
+  ProviderDashboardShell,
+} from '../../../shared/components/ProviderDashboardShell';
+import {
+  ProviderReelsTab,
+  ProviderSupportTab,
+} from '../../../shared/components/ProviderSharedTabs';
 import { restaurantProviderApi } from '../api/restaurantApi';
-import { RestaurantSvgAnimation } from '../components/RestaurantSvgAnimation';
+import {
+  RestaurantMenuTab,
+  RestaurantReservationsTab,
+} from '../components/RestaurantOperationsTabs';
+import {
+  RestaurantOffersTab,
+  RestaurantProfileTab,
+  RestaurantReportsTab,
+  RestaurantReviewsTab,
+  RestaurantSettingsTab,
+} from '../components/RestaurantBusinessTabs';
 
 export function RestaurantDashboardScreen() {
   const { user } = useAuth();
+  const { isAr } = useLanguage();
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState('menu');
-  const [submitting, setSubmitting] = useState(false);
-  const [busyId, setBusyId] = useState(null);
-  const [bannerMsg, setBannerMsg] = useState('');
-  const [editingItemId, setEditingItemId] = useState(null);
-  const [editPriceEgp, setEditPriceEgp] = useState(1200);
+  const [activeTab, setActiveTab] = useState('overview');
+  const [banner, setBanner] = useState({ msg: '', isErr: false });
 
-  const [menuForm, setMenuForm] = useState({
-    nameAr: '',
-    categoryAr: 'قائمة عشاء تذوق Fine Dining',
-    priceEgp: 1200,
-    seatingZone: 'تراس البحيرة الفيروزية VIP',
-  });
+  useEffect(() => {
+    let active = true;
+    restaurantProviderApi
+      .getDashboard({ providerId: user?.providerId, userId: user?.id })
+      .then((res) => {
+        if (active) setData(res);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, [user]);
 
-  const [tableForm, setTableForm] = useState({
-    label: '',
-    seats: 4,
-  });
-
-  const refreshDashboard = useCallback(async () => {
+  const refreshDashboard = async () => {
+    setLoading(true);
     try {
       const res = await restaurantProviderApi.getDashboard({
         providerId: user?.providerId,
@@ -39,535 +60,419 @@ export function RestaurantDashboardScreen() {
     } finally {
       setLoading(false);
     }
-  }, [user?.id, user?.providerId]);
-
-  useEffect(() => {
-    refreshDashboard();
-  }, [refreshDashboard]);
-
-  const handleAddMenuItem = async (e) => {
-    e.preventDefault();
-    if (!menuForm.nameAr.trim()) return;
-    setSubmitting(true);
-    setBannerMsg('');
-    try {
-      await restaurantProviderApi.addMenuItem({
-        providerId: data?.provider?.id || user?.providerId,
-        ...menuForm,
-      });
-      setMenuForm({
-        nameAr: '',
-        categoryAr: 'قائمة عشاء تذوق Fine Dining',
-        priceEgp: 1200,
-        seatingZone: 'تراس البحيرة الفيروزية VIP',
-      });
-      setBannerMsg('تم حفظ الطبق / الباقة الجديدة في جدول menu_items العلائقي بنجاح!');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر إضافة الطبق');
-    } finally {
-      setSubmitting(false);
-    }
   };
 
-  const handleToggleItemAvailability = async (item) => {
-    setBusyId(item.id);
-    try {
-      await restaurantProviderApi.updateMenuItem(item.id, {
-        available: !item.available,
-      });
-      setBannerMsg(item.available ? 'تم تعيين الطبق كـ «غير متوفر اليوم».' : 'تم تفعيل توفر الطبق للحجز.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث حالة الطبق');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleSaveItemPrice = async (itemId) => {
-    setBusyId(itemId);
-    try {
-      await restaurantProviderApi.updateMenuItem(itemId, {
-        priceEgp: Number(editPriceEgp),
-      });
-      setEditingItemId(null);
-      setBannerMsg('تم تحديث سعر الطبق في قاعدة البيانات بنجاح.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث سعر الطبق');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleArchiveMenuItem = async (itemId) => {
-    setBusyId(itemId);
-    try {
-      await restaurantProviderApi.updateMenuItem(itemId, { status: 'archived' });
-      setBannerMsg('تم حذف / أرشفة الطبق من القائمة.');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر أرشفة الطبق');
-    } finally {
-      setBusyId(null);
-    }
-  };
-
-  const handleAddTable = async (e) => {
-    e.preventDefault();
-    if (!tableForm.label.trim()) return;
-    setSubmitting(true);
-    try {
-      await restaurantProviderApi.addTable({
-        providerId: data?.provider?.id || user?.providerId,
-        label: tableForm.label.trim(),
-        seats: Number(tableForm.seats) || 4,
-      });
-      setTableForm({ label: '', seats: 4 });
-      setBannerMsg('تمت إضافة الطاولة إلى جدول restaurant_tables بنجاح!');
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر إضافة الطاولة');
-    } finally {
-      setSubmitting(false);
-    }
-  };
-
-  const handleUpdateReservationStatus = async (bookingId, status) => {
-    setBusyId(bookingId);
-    try {
-      await restaurantProviderApi.updateReservationStatus(bookingId, status);
-      setBannerMsg(
-        status === 'completed'
-          ? 'تم تسجيل حضور الضيوف وإتمام خدمة الطاولة.'
-          : status === 'cancelled'
-            ? 'تم إلغاء حجز الطاولة.'
-            : 'تم تأكيد حجز الطاولة.'
-      );
-      await refreshDashboard();
-    } catch (err) {
-      setBannerMsg(err.message || 'تعذر تحديث حالة الحجز');
-    } finally {
-      setBusyId(null);
-    }
+  const notify = (msg, isErr = false) => {
+    setBanner({ msg, isErr });
+    setTimeout(() => setBanner((b) => (b.msg === msg ? { msg: '', isErr: false } : b)), 5000);
   };
 
   const providerName =
-    data?.provider?.name_ar || user?.providerName || 'لا ميزون دي لاغون - الجونة';
+    data?.provider?.name_ar || user?.providerName || (isAr ? 'مطعم شريك ترافورا' : 'Travora Dining Partner');
+  const providerCtx = { providerId: data?.provider?.id || user?.providerId, userId: user?.id };
   const stats = data?.stats || {};
   const menuItems = data?.menuItems || [];
-  const tables = data?.tables || [];
   const reservations = data?.reservations || [];
+  const reels = data?.reels || [];
+  const offers = data?.offers || [];
+  const reviews = data?.reviews || [];
+  const supportTickets = data?.supportTickets || [];
+  const settings = data?.settings || {};
+  const profile = data?.profile || {};
+  const restaurant = data?.restaurants?.[0];
+
+  const navItems = [
+    { id: 'overview', icon: '⊞', labelAr: 'لوحة التحكم', labelEn: 'Dashboard' },
+    { id: 'menu', icon: '🍽️', labelAr: 'قائمة الطعام', labelEn: 'Menu', badge: menuItems.length },
+    { id: 'reservations', icon: '📅', labelAr: 'الطلبات والحجوزات', labelEn: 'Reservations', badge: reservations.length },
+    { id: 'reels', icon: '🎬', labelAr: 'الريلز', labelEn: 'Reels Studio', badge: reels.length },
+    { id: 'reviews', icon: '⭐', labelAr: 'العملاء والتقييمات', labelEn: 'Customers & Reviews', badge: reviews.length },
+    { id: 'offers', icon: '🏷️', labelAr: 'العروض والخصومات', labelEn: 'Offers & Discounts', badge: offers.filter((o) => o.active).length },
+    { id: 'reports', icon: '📊', labelAr: 'التقارير والإحصائيات', labelEn: 'Reports & Analytics' },
+    { id: 'profile', icon: '🏪', labelAr: 'الملف التعريفي', labelEn: 'Restaurant Profile' },
+    { id: 'settings', icon: '⚙️', labelAr: 'الإعدادات', labelEn: 'Settings' },
+    { id: 'support', icon: '🎧', labelAr: 'المساعدة والدعم', labelEn: 'Help & Support', badge: supportTickets.length },
+  ];
+
+  const statusMeta =
+    settings.operationalStatus === 'closed'
+      ? { ar: 'مغلق مؤقتاً', en: 'Closed', cls: 'bg-rose-50 border-rose-200 text-rose-700' }
+      : settings.operationalStatus === 'busy'
+        ? { ar: 'مزدحم حالياً', en: 'Busy', cls: 'bg-amber-50 border-amber-200 text-amber-700' }
+        : { ar: 'نشط ومفتوح', en: 'Active & Open', cls: 'bg-emerald-50 border-emerald-200 text-emerald-700' };
 
   return (
-    <div
-      dir="rtl"
-      className="min-h-screen bg-gradient-to-b from-[#E6F4FF] via-[#F2F7FD] to-[#F8FAFC] text-[#0D2447] pt-24 pb-10 px-3 sm:px-6 font-['Cairo']"
+    <ProviderDashboardShell
+      providerName={providerName}
+      roleSubtitleAr="شريك خدمة — مطاعم"
+      roleSubtitleEn="Partner — Commercial Restaurant"
+      navItems={navItems}
+      activeTab={activeTab}
+      onSelectTab={setActiveTab}
+      onRefresh={refreshDashboard}
+      loading={loading}
+      notificationsCount={reservations.filter((r) => r.status === 'pending').length || reservations.length}
     >
-      <div className="mx-auto max-w-6xl">
-        <ProviderWorkspaceBar
-          badgeLabel="🍽️ لوحة تحكم شريك المطاعم والضيافة الفاخرة"
-          title={`مركز إدارة مطعم «${providerName}»`}
-          subtitle="إدارة حقيقية لقوائم الطعام (menu_items)، صالة الطاولات (restaurant_tables)، وحجوزات العشاء المباشرة."
-          applicationStatus={data?.application?.status || user?.applicationStatus || 'approved'}
-          registrationReference={data?.application?.registration_reference || 'CR-EG-400112'}
+      {/* Scenic Nile Restaurant Banner */}
+      <div className="relative overflow-hidden rounded-3xl border border-white/80 bg-white shadow-[0_12px_32px_rgba(13,36,71,0.06)] h-[132px] sm:h-[144px]">
+        <img src={nileDinnerImg} alt="" className="h-full w-full object-cover object-center" />
+        <div
+          className={`absolute inset-0 ${
+            isAr
+              ? 'bg-gradient-to-l from-[#EAF4FD]/95 via-[#EAF4FD]/80 to-transparent'
+              : 'bg-gradient-to-r from-[#EAF4FD]/95 via-[#EAF4FD]/80 to-transparent'
+          }`}
         />
-
-        {/* KPI Bar */}
-        <div className="mb-4 grid grid-cols-2 gap-2.5 sm:grid-cols-5">
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">هوية المطبخ والضيافة</div>
-            <div className="mt-1 text-sm font-black text-[#0099FF] truncate">
-              {stats.cuisineAr || 'فرنسي وبحري فاخر'}
-            </div>
+        <div className="relative z-10 flex h-full flex-col justify-center px-5 sm:px-7">
+          <div className="mb-1.5 flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-white/95 px-3 py-0.5 text-[10.5px] font-black text-emerald-700 shadow-2xs">
+              <span>✓</span>
+              <span>{isAr ? 'شريك خدمة معتمد' : 'Verified Partner'}</span>
+            </span>
+            <span className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[10.5px] font-extrabold ${statusMeta.cls}`}>
+              ● {isAr ? statusMeta.ar : statusMeta.en}
+            </span>
           </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">سعة الطاولات المسجلة</div>
-            <div className="mt-1 text-base font-black text-[#0D2447]">
-              {stats.seatingCapacity || 0} مقعد ({tables.length} طاولات)
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">باقات وأطباق المنيو</div>
-            <div className="mt-1 text-base font-black text-[#FF8A00]">
-              {menuItems.length} أطباق نشطة
-            </div>
-          </div>
-          <div className="rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">حجوزات الطاولات</div>
-            <div className="mt-1 text-base font-black text-[#00806B]">
-              {reservations.length} حجوزات
-            </div>
-          </div>
-          <div className="col-span-2 sm:col-span-1 rounded-2xl border border-[#DCEBFA] bg-white p-3.5 shadow-2xs">
-            <div className="text-[11px] font-bold text-[#64748B]">إيرادات العشاء المؤكدة</div>
-            <div className="mt-1 text-base font-black text-[#0D2447]">
-              {(stats.totalRevenueEgp || 0).toLocaleString('ar-EG')} ج.م
-            </div>
-          </div>
+          <h1 className="text-lg sm:text-2xl font-black text-[#0D2447]">
+            {isAr ? `لوحة تحكم المطاعم — ${providerName}` : `Restaurant Dashboard — ${providerName}`}
+          </h1>
+          <p className="mt-0.5 text-xs sm:text-sm font-semibold text-[#4A6B94]">
+            {isAr
+              ? 'إدارة متكاملة لقائمة الطعام، الحجوزات، الريلز، العروض، التقييمات، والتقارير التجارية'
+              : 'Complete commercial suite for menus, reservations, reels, offers, reviews, and analytics'}
+          </p>
         </div>
+      </div>
 
-        {bannerMsg && (
-          <div className="mb-4 flex items-center justify-between rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-extrabold text-emerald-800">
-            <span>✓ {bannerMsg}</span>
-            <button type="button" onClick={() => setBannerMsg('')} className="text-emerald-700">
-              ✕
-            </button>
-          </div>
-        )}
+      {banner.msg && (
+        <div
+          className={`rounded-2xl border px-4 py-2.5 text-xs font-extrabold ${
+            banner.isErr
+              ? 'border-rose-200 bg-rose-50 text-rose-700'
+              : 'border-emerald-200 bg-emerald-50 text-emerald-800'
+          }`}
+        >
+          {banner.isErr ? '✕ ' : '✓ '}
+          {banner.msg}
+        </div>
+      )}
 
-        <div className="grid grid-cols-1 gap-4 lg:grid-cols-12 items-start">
-          {/* Right Column */}
-          <aside className="lg:col-span-5 flex flex-col gap-4">
-            <div className="rounded-3xl border border-[#DCEBFA] bg-white p-4 shadow-[0_12px_32px_rgba(0,153,255,0.06)]">
-              <div className="mb-2 flex items-center justify-between">
-                <span className="text-xs font-black text-[#0D2447]">
-                  صالة الضيافة وحجوزات الطاولات
-                </span>
-                <span className="rounded-full bg-[#FFF5EB] px-2.5 py-0.5 text-[10px] font-extrabold text-[#CC6D00]">
-                  متصل بـ menu_items و restaurant_tables
-                </span>
+      {activeTab === 'overview' && (
+        <>
+          {/* 4 Pastel-Icon KPI Cards */}
+          <div className="grid grid-cols-2 xl:grid-cols-4 gap-3.5">
+            <div className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 shadow-[0_6px_20px_rgba(13,36,71,0.04)]">
+              <div>
+                <p className="text-xl sm:text-2xl font-black text-[#0D2447]">
+                  {Number(stats.totalRevenueEgp || 0).toLocaleString(isAr ? 'ar-EG' : 'en-US')}{' '}
+                  <span className="text-xs font-bold text-[#64748B]">EGP</span>
+                </p>
+                <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+                  {isAr ? 'إجمالي الإيرادات' : 'Total Revenue'}
+                </p>
               </div>
-              <RestaurantSvgAnimation />
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#FFF4E5] text-xl">
+                💰
+              </div>
             </div>
 
-            <form
-              onSubmit={handleAddMenuItem}
-              className="rounded-3xl border border-[#DCEBFA] bg-white p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,153,255,0.06)] space-y-3"
-            >
-              <div className="flex items-center justify-between">
-                <h2 className="text-sm font-black text-[#0D2447]">
-                  + إضافة طبق أو باقة عشاء للمنيو
-                </h2>
-                <span className="text-[10px] font-bold text-[#00806B]">حفظ في جدول menu_items</span>
-              </div>
-
+            <div className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 shadow-[0_6px_20px_rgba(13,36,71,0.04)]">
               <div>
-                <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                  اسم الطبق أو باقة التذوق *
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={menuForm.nameAr}
-                  onChange={(e) => setMenuForm((p) => ({ ...p, nameAr: e.target.value }))}
-                  placeholder="مثال: سيمفونية ثمار البحر الطازجة لشخصين"
-                  className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                />
+                <p className="text-xl sm:text-2xl font-black text-[#0D2447]">{reservations.length}</p>
+                <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+                  {isAr ? 'حجوزات الطاولات' : 'Table Reservations'}
+                </p>
               </div>
-
-              <div className="grid grid-cols-2 gap-2.5">
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    تصنيف الباقة
-                  </label>
-                  <select
-                    value={menuForm.categoryAr}
-                    onChange={(e) => setMenuForm((p) => ({ ...p, categoryAr: e.target.value }))}
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-2.5 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  >
-                    <option value="قائمة عشاء تذوق Fine Dining">قائمة عشاء تذوق Fine Dining</option>
-                    <option value="الأطباق الرئيسية الفاخرة">الأطباق الرئيسية الفاخرة</option>
-                    <option value="باقات المناسبات الخاصة">باقات المناسبات الخاصة</option>
-                    <option value="إفطار وبرنش بإطلالة بحرية">إفطار وبرنش بإطلالة بحرية</option>
-                  </select>
-                </div>
-                <div>
-                  <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                    السعر (ج.م)
-                  </label>
-                  <input
-                    type="number"
-                    min={100}
-                    value={menuForm.priceEgp}
-                    onChange={(e) =>
-                      setMenuForm((p) => ({ ...p, priceEgp: Number(e.target.value) }))
-                    }
-                    className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
-                  />
-                </div>
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#E8F4FF] text-xl">
+                📅
               </div>
+            </div>
 
+            <div className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 shadow-[0_6px_20px_rgba(13,36,71,0.04)]">
               <div>
-                <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                  منطقة الجلوس المخصصة
-                </label>
-                <input
-                  type="text"
-                  value={menuForm.seatingZone}
-                  onChange={(e) => setMenuForm((p) => ({ ...p, seatingZone: e.target.value }))}
-                  className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-[#F8FAFC] px-3 text-xs outline-none focus:border-[#0099FF] focus:bg-white"
+                <p className="text-xl sm:text-2xl font-black text-[#0D2447]">{reels.length}</p>
+                <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+                  {isAr ? 'الريلز الترويجية' : 'Promo Reels'}
+                </p>
+              </div>
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#E6FBF6] text-xl">
+                🎬
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 shadow-[0_6px_20px_rgba(13,36,71,0.04)]">
+              <div>
+                <p className="text-xl sm:text-2xl font-black text-[#0D2447]">
+                  {stats.avgRating || '—'}
+                </p>
+                <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+                  {isAr ? 'متوسط التقييمات' : 'Average Rating'}
+                </p>
+              </div>
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#F1ECFF] text-xl">
+                ⭐
+              </div>
+            </div>
+          </div>
+
+          {/* Middle Row: Restaurant Profile Card + Area Chart */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div className="lg:col-span-5 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)] flex flex-col justify-between">
+              <div className="flex items-start gap-3.5">
+                <img
+                  src={nileDinnerImg}
+                  alt={providerName}
+                  className="h-24 w-24 shrink-0 rounded-2xl object-cover shadow-sm"
                 />
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-1.5">
+                    <h2 className="truncate text-base font-black text-[#0D2447]">{providerName}</h2>
+                    <span className="text-xs text-[#0099FF]">✔</span>
+                  </div>
+                  <div className="mt-1 flex items-center gap-2">
+                    <span className="text-xs font-black text-[#FF8A00]">
+                      ★ {stats.avgRating || '—'}
+                    </span>
+                    <span className={`rounded-full border px-2 py-0.5 text-[10px] font-extrabold ${statusMeta.cls}`}>
+                      ● {isAr ? statusMeta.ar : statusMeta.en}
+                    </span>
+                  </div>
+                  <p className="mt-2 text-[11px] font-semibold text-[#64748B]">
+                    📍 {profile.addressAr || restaurant?.address_ar || (isAr ? 'مصر' : 'Egypt')}
+                  </p>
+                  <p className="mt-0.5 text-[11px] font-semibold text-[#64748B]">
+                    🕒 {profile.openingHours || stats.openingHours || (isAr ? '12:00 ظهراً - 01:00 صباحاً' : '12:00 PM - 01:00 AM')}
+                  </p>
+                </div>
               </div>
 
               <button
-                type="submit"
-                disabled={submitting}
-                className="flex h-9 w-full items-center justify-center rounded-xl bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-xs font-extrabold text-white shadow-xs transition hover:-translate-y-0.5 disabled:opacity-60"
+                type="button"
+                onClick={() => setActiveTab('profile')}
+                className="mt-4 flex h-9 w-full items-center justify-center rounded-xl border border-[#DCEBFA] bg-[#F8FBFF] text-xs font-extrabold text-[#0077CC] hover:bg-[#EEF8FF] cursor-pointer"
               >
-                {submitting ? 'جارٍ الإضافة...' : '+ نشر الباقة في قائمة المطعم'}
+                {isAr ? 'عرض وتعديل الملف الكامل ←' : 'Edit Full Profile →'}
               </button>
-            </form>
-          </aside>
-
-          {/* Left Column */}
-          <section className="lg:col-span-7 rounded-3xl border border-[#DCEBFA] bg-white p-4 sm:p-5 shadow-[0_12px_32px_rgba(0,153,255,0.06)]">
-            <div className="flex flex-wrap items-center gap-2 border-b border-[#DCEBFA] pb-3">
-              {[
-                { id: 'menu', label: `🍽️ المنيو والباقات (${menuItems.length})` },
-                { id: 'reservations', label: `🕯️ حجوزات الطاولات (${reservations.length})` },
-                { id: 'tables', label: `🪑 صالة الطاولات (${tables.length})` },
-              ].map((tab) => (
-                <button
-                  key={tab.id}
-                  type="button"
-                  onClick={() => setActiveTab(tab.id)}
-                  className={`rounded-xl px-3.5 py-1.5 text-xs font-extrabold transition ${
-                    activeTab === tab.id
-                      ? 'bg-gradient-to-l from-[#149EF7] to-[#0099FF] text-white shadow-2xs'
-                      : 'bg-[#F8FAFC] text-[#475569] hover:bg-[#EEF8FF]'
-                  }`}
-                >
-                  {tab.label}
-                </button>
-              ))}
             </div>
 
-            {loading ? (
-              <div className="py-12 text-center text-xs font-bold text-[#64748B]">
-                جارٍ تحميل قوائم المطعم وحجوزات الطاولات من قاعدة البيانات...
-              </div>
-            ) : activeTab === 'menu' ? (
-              <div className="mt-4 space-y-3">
-                {menuItems.map((item) => {
-                  const isBusy = busyId === item.id;
-                  const isEditing = editingItemId === item.id;
-                  return (
-                    <div
-                      key={item.id}
-                      className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5 space-y-2.5"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                          <div className="flex items-center gap-2 flex-wrap">
-                            <span className="text-sm font-black text-[#0D2447]">{item.nameAr}</span>
-                            <span className="rounded-full bg-[#EEF8FF] border border-[#BCE3FF] px-2 py-0.5 text-[10px] font-extrabold text-[#0077CC]">
-                              {item.categoryAr}
-                            </span>
-                            <span
-                              className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
-                                item.available
-                                  ? 'bg-[#E8FFFB] text-[#00806B]'
-                                  : 'bg-amber-100 text-amber-800'
-                              }`}
-                            >
-                              {item.available ? 'متوفر الآن' : 'نفد اليوم'}
-                            </span>
-                          </div>
-                          <div className="mt-1 text-[11px] text-[#64748B]">
-                            🪑 منطقة الطاولات: {item.seatingZone}
-                          </div>
-                        </div>
-                        <div className="text-left">
-                          <div className="text-sm font-black text-[#00806B]">
-                            {Number(item.priceEgp).toLocaleString('ar-EG')} ج.م
-                          </div>
-                        </div>
-                      </div>
+            <div className="lg:col-span-7">
+              <ProviderAreaChart
+                titleAr="أداء المطعم خلال الفترة"
+                titleEn="Restaurant Performance"
+                metricLabelAr="ج.م إجمالي الإيرادات"
+                metricLabelEn="EGP Total Revenue"
+                totalValue={stats.totalRevenueEgp || 0}
+              />
+            </div>
+          </div>
 
-                      {isEditing ? (
-                        <div className="flex items-center gap-2 border-t border-[#DCEBFA] pt-2">
-                          <span className="text-[11px] font-bold">السعر الجديد (ج.م):</span>
-                          <input
-                            type="number"
-                            min={50}
-                            value={editPriceEgp}
-                            onChange={(e) => setEditPriceEgp(e.target.value)}
-                            className="h-8 w-24 rounded-lg border border-[#0099FF] bg-white px-2 text-xs font-bold"
-                          />
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleSaveItemPrice(item.id)}
-                            className="rounded-lg bg-[#0099FF] px-3 py-1 text-[11px] font-extrabold text-white"
-                          >
-                            حفظ
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => setEditingItemId(null)}
-                            className="rounded-lg border border-[#DCEBFA] bg-white px-2.5 py-1 text-[11px] font-bold text-[#64748B]"
-                          >
-                            إلغاء
-                          </button>
-                        </div>
-                      ) : (
-                        <div className="flex flex-wrap items-center justify-end gap-2 border-t border-[#DCEBFA]/70 pt-2">
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => {
-                              setEditingItemId(item.id);
-                              setEditPriceEgp(item.priceEgp);
-                            }}
-                            className="rounded-lg border border-[#BCE3FF] bg-white px-2.5 py-1 text-[11px] font-extrabold text-[#0077CC] hover:bg-[#EEF8FF]"
-                          >
-                            ✎ تعديل السعر
-                          </button>
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleToggleItemAvailability(item)}
-                            className="rounded-lg border border-[#DCEBFA] bg-white px-2.5 py-1 text-[11px] font-bold text-[#475569] hover:bg-slate-100"
-                          >
-                            {item.available ? '⏸ إيقاف التوفر اليوم' : '▶ تفعيل التوفر'}
-                          </button>
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleArchiveMenuItem(item.id)}
-                            className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-bold text-red-700 hover:bg-red-100"
-                          >
-                            حذف
-                          </button>
-                        </div>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            ) : activeTab === 'reservations' ? (
-              <div className="mt-4 space-y-3">
-                {reservations.map((r) => {
-                  const isBusy = busyId === r.id;
-                  return (
-                    <div
-                      key={r.id}
-                      className="rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5 space-y-2.5"
-                    >
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <div>
-                          <div className="flex items-center gap-2 flex-wrap">
-                            <span className="font-mono text-xs font-extrabold text-[#0099FF]">
-                              {r.reference}
-                            </span>
-                            <span className="text-xs font-black text-[#0D2447]">
-                              الضيف: {r.guestName} ({r.guestsCount} أفراد)
-                            </span>
-                            <span
-                              className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
-                                r.status === 'completed'
-                                  ? 'bg-blue-100 text-blue-800'
-                                  : r.status === 'confirmed'
-                                    ? 'bg-[#E8FFFB] text-[#00806B]'
-                                    : 'bg-red-100 text-red-700'
-                              }`}
-                            >
-                              {r.status === 'completed'
-                                ? '✓ تم الحضور والخدمة'
-                                : r.status === 'confirmed'
-                                  ? 'طاولة مؤكدة'
-                                  : 'ملغى'}
-                            </span>
-                          </div>
-                          <div className="mt-1 text-[11px] text-[#64748B]">
-                            🕒 الموعد: {r.reservationTime} • {r.zone} • {r.packageTitle}
-                          </div>
-                        </div>
-                        <div className="text-left">
-                          <div className="text-sm font-black text-[#0D2447]">
-                            {Number(r.amountEgp).toLocaleString('ar-EG')} ج.م
-                          </div>
-                        </div>
-                      </div>
-
-                      <div className="flex flex-wrap items-center justify-end gap-2 border-t border-[#DCEBFA]/70 pt-2">
-                        {r.status !== 'completed' && r.status !== 'cancelled' && (
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleUpdateReservationStatus(r.id, 'completed')}
-                            className="rounded-lg bg-[#00806B] px-3 py-1 text-[11px] font-extrabold text-white hover:bg-emerald-800"
-                          >
-                            ✓ تسجيل حضور الضيوف
-                          </button>
-                        )}
-                        {r.status !== 'cancelled' && (
-                          <button
-                            type="button"
-                            disabled={isBusy}
-                            onClick={() => handleUpdateReservationStatus(r.id, 'cancelled')}
-                            className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-bold text-red-700 hover:bg-red-100"
-                          >
-                            إلغاء الحجز
-                          </button>
-                        )}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            ) : (
-              <div className="mt-4 space-y-3">
-                <form
-                  onSubmit={handleAddTable}
-                  className="flex flex-wrap items-end gap-2 rounded-2xl border border-[#BCE3FF] bg-[#EEF8FF]/60 p-3"
+          {/* Bottom Row: Latest Reservations Table + Quick Actions */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+            <div className="lg:col-span-7 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)]">
+              <div className="mb-3 flex items-center justify-between">
+                <h3 className="text-sm font-black text-[#0D2447]">
+                  📋 {isAr ? 'أحدث الحجوزات' : 'Latest Reservations'}
+                </h3>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('reservations')}
+                  className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
                 >
-                  <div className="flex-1 min-w-[180px]">
-                    <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                      اسم / رقم الطاولة الجديدة
-                    </label>
-                    <input
-                      type="text"
-                      required
-                      value={tableForm.label}
-                      onChange={(e) => setTableForm((p) => ({ ...p, label: e.target.value }))}
-                      placeholder="مثال: طاولة VIP-05 — تراس الغروب"
-                      className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-white px-3 text-xs"
-                    />
-                  </div>
-                  <div className="w-24">
-                    <label className="block text-[11px] font-bold text-[#0D2447] mb-1">
-                      عدد المقاعد
-                    </label>
-                    <input
-                      type="number"
-                      min={1}
-                      max={20}
-                      value={tableForm.seats}
-                      onChange={(e) => setTableForm((p) => ({ ...p, seats: Number(e.target.value) }))}
-                      className="h-9 w-full rounded-xl border border-[#DCEBFA] bg-white px-2.5 text-xs"
-                    />
-                  </div>
-                  <button
-                    type="submit"
-                    disabled={submitting}
-                    className="h-9 rounded-xl bg-[#0099FF] px-4 text-xs font-extrabold text-white"
-                  >
-                    + إضافة طاولة
-                  </button>
-                </form>
-
-                {tables.map((t) => (
-                  <div
-                    key={t.id}
-                    className="flex items-center justify-between rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3.5"
-                  >
-                    <div>
-                      <div className="text-sm font-black text-[#0D2447]">{t.label}</div>
-                      <div className="text-[11px] text-[#64748B]">سعة الطاولة: {t.seats} ضيوف</div>
-                    </div>
-                    <span className="rounded-full bg-[#E8FFFB] border border-[#99F6E4] px-2.5 py-1 text-[10px] font-extrabold text-[#00806B]">
-                      متاحة للحجز
-                    </span>
-                  </div>
-                ))}
+                  {isAr ? 'عرض الكل ←' : 'View All →'}
+                </button>
               </div>
-            )}
-          </section>
-        </div>
-      </div>
-    </div>
+
+              {reservations.length === 0 ? (
+                <div className="rounded-2xl border border-dashed border-[#DCEBFA] bg-[#F8FBFF] p-6 text-center text-xs font-bold text-[#64748B]">
+                  {isAr
+                    ? 'لا توجد حجوزات طاولات حالياً. يمكنك تسجيل حجز هاتفي أو انتظار حجوزات المسافرين.'
+                    : 'No table reservations yet.'}
+                </div>
+              ) : (
+                <div className="overflow-x-auto">
+                  <table className="w-full text-xs">
+                    <thead>
+                      <tr className="border-b border-[#EEF4FA] text-[11px] font-extrabold text-[#94A3B8]">
+                        <th className="py-2 text-start">#</th>
+                        <th className="py-2 text-start">{isAr ? 'العميل' : 'Guest'}</th>
+                        <th className="py-2 text-start">{isAr ? 'الموعد' : 'Time'}</th>
+                        <th className="py-2 text-start">{isAr ? 'الأشخاص' : 'Guests'}</th>
+                        <th className="py-2 text-start">{isAr ? 'الحالة' : 'Status'}</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#F1F5F9]">
+                      {reservations.slice(0, 5).map((r) => (
+                        <tr key={r.id}>
+                          <td className="py-2.5 font-mono font-bold text-[#0099FF]">{r.reference}</td>
+                          <td className="py-2.5 font-black text-[#0D2447]">{r.guestName}</td>
+                          <td className="py-2.5 text-[#64748B]">{r.reservationTime}</td>
+                          <td className="py-2.5 font-bold">{r.guestsCount}</td>
+                          <td className="py-2.5">
+                            <span className="rounded-full bg-emerald-50 border border-emerald-200 px-2.5 py-0.5 text-[10px] font-extrabold text-emerald-700">
+                              {r.status === 'cancelled'
+                                ? isAr ? 'ملغي' : 'Cancelled'
+                                : r.status === 'pending'
+                                  ? isAr ? 'انتظار' : 'Pending'
+                                  : isAr ? 'مؤكد' : 'Confirmed'}
+                            </span>
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </div>
+
+            <div className="lg:col-span-5 flex flex-col justify-between gap-3 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)]">
+              <div>
+                <h3 className="mb-3 text-sm font-black text-[#0D2447]">
+                  ⚡ {isAr ? 'إجراءات سريعة' : 'Quick Actions'}
+                </h3>
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                  {[
+                    { icon: '🎬', ar: 'نشر ريل', en: 'New Reel', tab: 'reels' },
+                    { icon: '🍽️', ar: 'إدارة القائمة', en: 'Menu', tab: 'menu' },
+                    { icon: '🏷️', ar: 'إضافة عرض', en: 'Add Offer', tab: 'offers' },
+                    { icon: '📊', ar: 'التقارير', en: 'Reports', tab: 'reports' },
+                  ].map((act) => (
+                    <button
+                      key={act.ar}
+                      type="button"
+                      onClick={() => setActiveTab(act.tab)}
+                      className="flex flex-col items-center justify-center gap-1.5 rounded-2xl border border-[#E3EEF8] bg-[#F8FBFF] py-3 px-2 text-center transition hover:border-[#0099FF] hover:bg-[#EEF8FF] cursor-pointer"
+                    >
+                      <span className="text-lg">{act.icon}</span>
+                      <span className="text-[11px] font-extrabold text-[#0D2447]">
+                        {isAr ? act.ar : act.en}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="flex items-center justify-between gap-3 rounded-2xl bg-gradient-to-l from-[#00C4FF] to-[#007BFF] p-3.5 text-white shadow-sm">
+                <div className="text-xs font-extrabold">
+                  {isAr ? 'مع Travora .. ضاعف حجوزاتك بالريلز والعروض ✈️' : 'Boost bookings with Reels & Offers ✈️'}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setActiveTab('reels')}
+                  className="shrink-0 rounded-full bg-white px-3 py-1.5 text-[11px] font-black text-[#007BFF] cursor-pointer"
+                >
+                  {isAr ? '+ نشر ريل' : '+ New Reel'}
+                </button>
+              </div>
+            </div>
+          </div>
+        </>
+      )}
+
+      {activeTab === 'menu' && (
+        <RestaurantMenuTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          menuItems={menuItems}
+          onUpdated={refreshDashboard}
+          notify={notify}
+        />
+      )}
+
+      {activeTab === 'reservations' && (
+        <RestaurantReservationsTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          reservations={reservations}
+          onUpdated={refreshDashboard}
+          notify={notify}
+        />
+      )}
+
+      {activeTab === 'reels' && (
+        <ProviderReelsTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          providerName={providerName}
+          reels={reels}
+          onUpdated={refreshDashboard}
+          notify={notify}
+          api={restaurantProviderApi}
+          defaults={{
+            citySlug: 'cairo',
+            cityNameAr: 'القاهرة',
+            categoryAr: 'فخامة وضيافة',
+            mediaKey: 'nile-dinner',
+            tagsAr: 'مطاعم • عشاء فاخر • ضيافة • النيل',
+            estimatedBudgetEgp: 1200,
+            bestTimeAr: '08:00 مساءً — أجواء العشاء',
+          }}
+        />
+      )}
+
+      {activeTab === 'reviews' && (
+        <RestaurantReviewsTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          reservations={reservations}
+          reviews={reviews}
+          stats={stats}
+          onUpdated={refreshDashboard}
+          notify={notify}
+        />
+      )}
+
+      {activeTab === 'offers' && (
+        <RestaurantOffersTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          offers={offers}
+          onUpdated={refreshDashboard}
+          notify={notify}
+        />
+      )}
+
+      {activeTab === 'reports' && (
+        <RestaurantReportsTab
+          isAr={isAr}
+          stats={stats}
+          reservations={reservations}
+          menuItems={menuItems}
+          reels={reels}
+        />
+      )}
+
+      {activeTab === 'profile' && (
+        <RestaurantProfileTab
+          key={data?.provider?.id || 'profile'}
+          isAr={isAr}
+          providerCtx={providerCtx}
+          profile={profile}
+          onUpdated={refreshDashboard}
+          notify={notify}
+        />
+      )}
+
+      {activeTab === 'settings' && (
+        <RestaurantSettingsTab
+          key={data?.provider?.id || 'settings'}
+          isAr={isAr}
+          providerCtx={providerCtx}
+          settings={settings}
+          onUpdated={refreshDashboard}
+          notify={notify}
+        />
+      )}
+
+      {activeTab === 'support' && (
+        <ProviderSupportTab
+          isAr={isAr}
+          providerCtx={providerCtx}
+          supportTickets={supportTickets}
+          onUpdated={refreshDashboard}
+          notify={notify}
+          api={restaurantProviderApi}
+        />
+      )}
+    </ProviderDashboardShell>
   );
 }

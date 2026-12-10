@@ -1,7 +1,7 @@
 const { readFile } = require('node:fs/promises');
 const path = require('node:path');
-const { loadConfig } = require('../src/config/env');
-const { createPool, assertAuthSchema } = require('../src/config/db');
+const { loadConfig } = require('../src/shared/config/env');
+const { createPool, assertAuthSchema } = require('../src/shared/config/db');
 const schemaPath = path.resolve(__dirname, '../database/schema.sql');
 async function installSchema(pool) {
   const sql = await readFile(schemaPath, 'utf8');

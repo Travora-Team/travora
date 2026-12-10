@@ -1,66 +1,115 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 
+import { DashboardModal } from '../../../shared/components/DashboardModal';
 import { OtpVerificationCard } from '../../../shared/components/OtpVerificationCard';
+import { TravoraBrandLogo } from '../../../shared/components/TravoraBrandLogo';
 import { useAuth } from '../../../shared/context/AuthContext';
+import { useLanguage } from '../../../shared/context/LanguageContext';
 import { loginApi } from '../../Login/api/loginApi';
-import { DEMO_ROLE_ACCOUNTS, LOGIN_CHANNELS, getPostLoginRoute } from '../../Login/models/loginModel';
+import { LOGIN_CHANNELS, getPostLoginRoute } from '../../Login/models/loginModel';
 import { registerApi } from '../../Register/api/registerApi';
 import { REGISTER_CHANNELS, validateTravelerRegistration } from '../../Register/models/registerModel';
 import { extractOtpSessionParams } from '../../VerifyOtp/models/verifyOtpModel';
 
-// ثوابت المزايا السفلية — تُعرّف مرة واحدة خارج المكون لمنع إعادة التخصيص في الذاكرة
-const FEATURES = [
-  {
-    label: 'أمان عالي',
-    icon: (
-      <>
-        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
-        <path d="m9 12 2 2 4-4" />
-      </>
-    ),
+const COPY = {
+  ar: {
+    partnerCta: 'انضم كشريك خدمة',
+    langSwitch: 'English',
+    loginTab: 'تسجيل الدخول',
+    registerTab: 'إنشاء حساب',
+    directMode: 'كلمة المرور',
+    otpMode: 'تحقق ثنائي (OTP)',
+    emailPlaceholder: 'البريد الإلكتروني',
+    emailOrPhonePlaceholder: 'البريد الإلكتروني أو رقم الهاتف',
+    fullNamePlaceholder: 'الاسم الكامل',
+    phoneRequired: 'رقم الهاتف (مطلوب) +2010...',
+    phoneOptional: 'رقم الهاتف (اختياري) +2010...',
+    passwordPlaceholder: 'كلمة المرور',
+    newPasswordPlaceholder: 'كلمة المرور (8 أحرف فأكثر)',
+    show: 'إظهار',
+    hide: 'إخفاء',
+    rememberMe: 'تذكرني',
+    otpChannelLabel: 'استلام رمز التحقق عبر:',
+    instantBadge: 'تفعيل فوري للمسافر بدون انتظار موافقة',
+    loginBtn: 'تسجيل الدخول ←',
+    loginOtpBtn: 'إرسال رمز الدخول ←',
+    registerBtn: 'إنشاء الحساب ←',
+    verifying: 'جارٍ التحقق...',
+    creating: 'جارٍ إنشاء الحساب...',
+    noAccount: 'ليس لديك حساب؟',
+    createNow: 'إنشاء حساب جديد',
+    haveAccount: 'لديك حساب بالفعل؟',
+    signInNow: 'تسجيل الدخول',
+    adminRequired: '🔒 لوحة التحكم مخصصة للأدمن فقط. سجل الدخول بحساب الإدارة.',
+    providerRequired: '🔒 يرجى تسجيل الدخول بحساب شريك الخدمة للوصول للوحتك.',
+    hero: {
+      login: {
+        l1: 'مرحباً بعودتك إلى',
+        l2: 'عالم Travora الذكي',
+        sub: 'اكتشف وجهات استثنائية وتجارب سياحية فاخرة مع منصة السياحة الذكية',
+      },
+      register: {
+        l1: 'ابدأ رحلتك الآن',
+        l2: 'في عالم Travora الذكي',
+        sub: 'أنشئ حساب مسافر خلال ثوانٍ وفعّله فوراً عبر رمز التحقق للبدء مباشرة',
+      },
+      otp: {
+        l1: 'خطوة واحدة أخيرة',
+        l2: 'لتأمين حسابك في Travora',
+        sub: 'أدخل رمز التحقق المرسل إليك لإتمام التفعيل والانطلاق في رحلتك',
+      },
+    },
+    channels: { EMAIL: 'البريد', SMS: 'SMS', WHATSAPP: 'واتساب' },
   },
-  {
-    label: 'دعم متميز',
-    icon: (
-      <>
-        <path d="M3 12a9 9 0 0 1 18 0" />
-        <path d="M21 12v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z" />
-        <path d="M3 12v5a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z" />
-        <path d="M21 17v1a3 3 0 0 1-3 3h-4" />
-      </>
-    ),
-  },
-  {
-    label: 'تجارب فاخرة',
-    icon: (
-      <>
-        <path d="M6 3h12l4 6-10 13L2 9Z" />
-        <path d="M11 3 8 9l4 13 4-13-3-6" />
-        <path d="M2 9h20" />
-      </>
-    ),
-  },
-];
-
-const HERO_COPY = {
-  login: {
-    titleLine1: 'مرحباً بعودتك إلى',
-    titleLine2: 'عالم Travora الذكي',
-    subtitleLine1: 'اكتشف وجهات استثنائية وتجارب سياحية فاخرة',
-    subtitleLine2: 'مع منصة السياحة الذكية',
-  },
-  register: {
-    titleLine1: 'ابدأ رحلتك الآن',
-    titleLine2: 'في عالم Travora الذكي',
-    subtitleLine1: 'أنشئ حساب مسافر خلال ثوانٍ وفعّله فوراً عبر رمز التحقق،',
-    subtitleLine2: 'لتبدأ حجز الفنادق والأنشطة مباشرة',
-  },
-  otp: {
-    titleLine1: 'خطوة واحدة أخيرة',
-    titleLine2: 'لتأمين حسابك في Travora',
-    subtitleLine1: 'أدخل رمز التحقق المرسل إليك لإتمام التفعيل الفوري',
-    subtitleLine2: 'والانطلاق في تخطيط رحلتك الذكية',
+  en: {
+    partnerCta: 'Become a Partner',
+    langSwitch: 'العربية',
+    loginTab: 'Sign In',
+    registerTab: 'Create Account',
+    directMode: 'Password',
+    otpMode: '2FA (OTP)',
+    emailPlaceholder: 'Email address',
+    emailOrPhonePlaceholder: 'Email or phone number',
+    fullNamePlaceholder: 'Full name',
+    phoneRequired: 'Phone number (required) +2010...',
+    phoneOptional: 'Phone number (optional) +2010...',
+    passwordPlaceholder: 'Password',
+    newPasswordPlaceholder: 'Password (8+ characters)',
+    show: 'Show',
+    hide: 'Hide',
+    rememberMe: 'Remember me',
+    otpChannelLabel: 'Receive verification code via:',
+    instantBadge: 'Instant traveler activation — no approval wait',
+    loginBtn: 'Sign In →',
+    loginOtpBtn: 'Send Login Code →',
+    registerBtn: 'Create Account →',
+    verifying: 'Verifying...',
+    creating: 'Creating account...',
+    noAccount: "Don't have an account?",
+    createNow: 'Create account',
+    haveAccount: 'Already have an account?',
+    signInNow: 'Sign in',
+    adminRequired: '🔒 Admin access only. Please sign in with an Admin account.',
+    providerRequired: '🔒 Please sign in with your Partner account to open your dashboard.',
+    hero: {
+      login: {
+        l1: 'Welcome back to',
+        l2: 'Travora Smart Travel',
+        sub: 'Discover extraordinary destinations and luxury experiences powered by AI.',
+      },
+      register: {
+        l1: 'Start your journey',
+        l2: 'with Travora Today',
+        sub: 'Create your traveler account in seconds and start exploring immediately.',
+      },
+      otp: {
+        l1: 'One last step',
+        l2: 'to verify your account',
+        sub: 'Enter the verification code sent to you to complete activation.',
+      },
+    },
+    channels: { EMAIL: 'Email', SMS: 'SMS', WHATSAPP: 'WhatsApp' },
   },
 };
 
@@ -74,15 +123,15 @@ export default function AuthScreen() {
   const location = useLocation();
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
-  const { user, setUser } = useAuth();
+  const { setUser } = useAuth();
+  const { lang, isAr, dir, toggleLang } = useLanguage();
+  const t = COPY[lang] || COPY.ar;
 
   const copyCodeParam = searchParams.get('copyCode') || '';
   const requiredRoleParam = searchParams.get('required') || '';
 
-  // تحديد الوضع النشط (login | register | otp) من المسار الحالي دون إعادة تحميل الغلاف أو الصور
   const routeMode = useMemo(() => resolveModeFromPath(location.pathname), [location.pathname]);
 
-  // حالة خطوة التحقق المدمجة داخل نفس البطاقة
   const [otpStep, setOtpStep] = useState(() => {
     if (location.pathname.startsWith('/verify-otp')) {
       const extracted = extractOtpSessionParams(location.state || {}, searchParams);
@@ -92,9 +141,8 @@ export default function AuthScreen() {
   });
 
   const activeMode = otpStep ? 'otp' : routeMode === 'otp' ? 'login' : routeMode;
-  const heroText = HERO_COPY[activeMode] || HERO_COPY.login;
+  const heroText = t.hero[activeMode] || t.hero.login;
 
-  // حالات مشتركة محفوظة في الذاكرة عند التنقل بين التبويبين (تمنع ضياع ما كتبه المستخدم)
   const [fullName, setFullName] = useState('');
   const [identifier, setIdentifier] = useState('');
   const [phoneNumber, setPhoneNumber] = useState('');
@@ -102,14 +150,87 @@ export default function AuthScreen() {
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
 
-  // خيارات الدخول (مباشر أو عبر رمز OTP) وقناة التحقق
-  const [loginMethod, setLoginMethod] = useState('direct'); // 'direct' | 'otp'
+  const [loginMethod, setLoginMethod] = useState('direct');
   const [verifyChannel, setVerifyChannel] = useState('EMAIL');
-  const [showDemoAccounts, setShowDemoAccounts] = useState(false);
 
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [copiedBanner, setCopiedBanner] = useState(false);
+
+  // Forgot Password 2-Step Modal state
+  const [forgotOpen, setForgotOpen] = useState(false);
+  const [forgotStep, setForgotStep] = useState('email'); // 'email' | 'verify' | 'done'
+  const [forgotEmail, setForgotEmail] = useState('');
+  const [forgotCode, setForgotCode] = useState('');
+  const [forgotNewPassword, setForgotNewPassword] = useState('');
+  const [forgotDevCode, setForgotDevCode] = useState('');
+  const [forgotBusy, setForgotBusy] = useState(false);
+  const [forgotError, setForgotError] = useState('');
+  const [forgotNotice, setForgotNotice] = useState('');
+
+  const openForgotModal = () => {
+    setForgotEmail(identifier.includes('@') ? identifier.trim() : '');
+    setForgotCode('');
+    setForgotNewPassword('');
+    setForgotDevCode('');
+    setForgotError('');
+    setForgotNotice('');
+    setForgotStep('email');
+    setForgotOpen(true);
+  };
+
+  const handleRequestResetOtp = async (e) => {
+    e.preventDefault();
+    setForgotError('');
+    setForgotNotice('');
+    const cleanEmail = forgotEmail.trim();
+    if (!cleanEmail || !cleanEmail.includes('@')) {
+      setForgotError(isAr ? 'يرجى إدخال بريد إلكتروني صحيح.' : 'Please enter a valid email address.');
+      return;
+    }
+    setForgotBusy(true);
+    try {
+      const res = await loginApi.forgotPassword({ email: cleanEmail });
+      setForgotNotice(
+        res?.message || (isAr ? 'تم إرسال رمز التحقق إلى بريدك الإلكتروني.' : 'Verification code sent to your email.')
+      );
+      if (res?.devCode) {
+        setForgotDevCode(String(res.devCode));
+      }
+      setForgotStep('verify');
+    } catch (err) {
+      setForgotError(err.message || (isAr ? 'تعذر إرسال رمز الاستعادة.' : 'Could not send reset code.'));
+    } finally {
+      setForgotBusy(false);
+    }
+  };
+
+  const handleConfirmResetPassword = async (e) => {
+    e.preventDefault();
+    setForgotError('');
+    if (!forgotCode.trim() || forgotCode.trim().length < 4) {
+      setForgotError(isAr ? 'يرجى إدخال رمز التحقق المرسل.' : 'Please enter the verification code.');
+      return;
+    }
+    if (forgotNewPassword.length < 8) {
+      setForgotError(isAr ? 'يجب أن تكون كلمة المرور 8 أحرف على الأقل.' : 'Password must be at least 8 characters.');
+      return;
+    }
+    setForgotBusy(true);
+    try {
+      await loginApi.resetPassword({
+        email: forgotEmail.trim(),
+        code: forgotCode.trim(),
+        newPassword: forgotNewPassword,
+      });
+      setIdentifier(forgotEmail.trim());
+      setForgotStep('done');
+    } catch (err) {
+      setForgotError(err.message || (isAr ? 'تعذر تحديث كلمة المرور.' : 'Could not reset password.'));
+    } finally {
+      setForgotBusy(false);
+    }
+  };
 
   const needsPhone = verifyChannel === 'SMS' || verifyChannel === 'WHATSAPP';
 
@@ -122,7 +243,6 @@ export default function AuthScreen() {
     }
   }, [copyCodeParam]);
 
-  // تبديل التبويب فوريًا داخل نفس المكون دون تفريغ الصور أو إعادة بناء شجرة DOM
   const handleSwitchTab = useCallback(
     (targetMode) => {
       setError('');
@@ -135,26 +255,17 @@ export default function AuthScreen() {
     [location.pathname, navigate]
   );
 
-  // تعبئة سريعة لحسابات التجربة (أدمن / فندق / مطعم / مرشد / نقل / مسافر)
-  const handleSelectDemoAccount = useCallback((demo) => {
-    setIdentifier(demo.email);
-    setPassword(demo.password);
-    setLoginMethod('direct');
-    setError('');
-  }, []);
-
-  // معالجة تسجيل الدخول (مباشر أو عبر OTP)
   const handleLoginSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
     const cleanIdentifier = identifier.trim();
     if (!cleanIdentifier) {
-      setError('يرجى إدخال البريد الإلكتروني أو رقم الهاتف.');
+      setError(isAr ? 'يرجى إدخال البريد الإلكتروني أو رقم الهاتف.' : 'Please enter your email or phone.');
       return;
     }
     if (!password) {
-      setError('يرجى إدخال كلمة المرور.');
+      setError(isAr ? 'يرجى إدخال كلمة المرور.' : 'Please enter your password.');
       return;
     }
 
@@ -184,30 +295,30 @@ export default function AuthScreen() {
         password,
         rememberMe,
       });
-
       const loggedUser = res?.data?.user || res?.user;
       if (loggedUser) {
         setUser(loggedUser);
       }
       navigate(getPostLoginRoute(loggedUser));
     } catch (err) {
-      setError(err.message || 'بيانات الدخول غير صحيحة، يرجى المحاولة مرة أخرى.');
+      setError(
+        err.message ||
+          (isAr ? 'بيانات الدخول غير صحيحة، يرجى المحاولة مرة أخرى.' : 'Invalid credentials, please try again.')
+      );
     } finally {
       setSubmitting(false);
     }
   };
 
-  // معالجة إنشاء حساب مسافر جديد
   const handleRegisterSubmit = async (e) => {
     e.preventDefault();
     setError('');
 
-    const cleanEmail = identifier.trim();
     const validationError = validateTravelerRegistration({
       fullName,
-      email: cleanEmail,
-      phoneNumber,
+      email: identifier,
       password,
+      phoneNumber,
       verifyChannel,
     });
     if (validationError) {
@@ -217,40 +328,45 @@ export default function AuthScreen() {
 
     setSubmitting(true);
     try {
-      const response = await registerApi.registerTraveler({
+      const payload = {
         fullName: fullName.trim(),
-        email: cleanEmail,
-        phoneNumber: phoneNumber.trim() || undefined,
+        email: identifier.trim(),
         password,
         verifyChannel,
-      });
-
-      if (response?.verification && response?.userId) {
-        setOtpStep({
-          userId: response.userId,
-          purpose: 'REGISTER_VERIFY',
-          channel: response.verification.channel || verifyChannel,
-          target:
-            response.verification.target ||
-            (needsPhone ? phoneNumber.trim() : cleanEmail),
-          cooldownSeconds: response.verification.cooldownSeconds || 60,
-          devCode: response.verification.devCode || '',
-        });
-      } else {
-        const createdUser = response?.user || response?.data?.user;
-        if (createdUser) setUser(createdUser);
-        navigate('/');
+      };
+      if (phoneNumber.trim()) {
+        payload.phoneNumber = phoneNumber.trim();
       }
+
+      const res = await registerApi.registerTraveler(payload);
+
+      if (res?.verification && res?.userId) {
+        setOtpStep({
+          userId: res.userId,
+          purpose: 'REGISTER_VERIFY',
+          channel: res.verification.channel || verifyChannel,
+          target: res.verification.target || (needsPhone ? phoneNumber.trim() : identifier.trim()),
+          cooldownSeconds: res.verification.cooldownSeconds || 60,
+          devCode: res.verification.devCode || '',
+        });
+        return;
+      }
+
+      const createdUser = res?.data?.user || res?.user;
+      if (createdUser) {
+        setUser(createdUser);
+      }
+      navigate(getPostLoginRoute(createdUser));
     } catch (err) {
       setError(
-        err.message || 'تعذر إنشاء الحساب، يرجى مراجعة البيانات والمحاولة مرة أخرى.'
+        err.message ||
+          (isAr ? 'تعذر إنشاء الحساب حالياً، يرجى المحاولة مرة أخرى.' : 'Could not create account right now.')
       );
     } finally {
       setSubmitting(false);
     }
   };
 
-  // نجاح التحقق من رمز الـ OTP
   const handleOtpSuccess = useCallback(
     (res) => {
       const verifiedUser = res?.user || res?.data?.user;
@@ -265,11 +381,11 @@ export default function AuthScreen() {
 
   return (
     <main
-      dir="rtl"
-      className="relative flex min-h-screen flex-col overflow-hidden bg-[#D8ECFB] font-['Cairo'] text-[#0B2B61]"
+      dir={dir}
+      className="relative flex min-h-screen w-full flex-col overflow-x-hidden bg-[#D8ECFB] font-['Cairo'] text-[#0B2B61] lg:h-screen lg:overflow-hidden"
     >
-      {/* ===== الخلفية الموحدة — تُحمّل وتُفك شيفرتها مرة واحدة فقط في الذاكرة ===== */}
-      <div className="pointer-events-none absolute inset-0 z-0" aria-hidden="true">
+      {/* Full-viewport fixed hero background — never stretches or crops */}
+      <div className="pointer-events-none fixed inset-0 z-0 h-screen w-screen" aria-hidden="true">
         <img
           src="/images/travora-login-hero.png"
           alt=""
@@ -277,121 +393,90 @@ export default function AuthScreen() {
           fetchPriority="high"
           className="h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#EAF6FF]/50 via-transparent to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-white/30 via-transparent to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#EAF6FF]/35 via-transparent to-[#0B2B61]/10" />
       </div>
 
-      {/* ===== الشريط العلوي الموحد ===== */}
-      <header
+      {/* Ultra-slim top bar: Clickable Travora Logo -> Home + Partner pill + Language Toggle */}
+      <div
         dir="ltr"
-        className="relative z-30 flex items-center justify-between px-5 py-5 sm:px-10 lg:px-16"
+        className="relative z-30 flex shrink-0 items-center justify-between px-4 pt-2.5 pb-1 sm:px-8 lg:px-12"
       >
-        <Link to="/" className="inline-flex items-center">
-          <img
-            src="/images/travora-logo.png"
-            alt="Travora - More Than a Destination"
-            decoding="async"
-            className="h-16 w-auto object-contain sm:h-20"
-          />
+        <Link
+          to="/"
+          aria-label={isAr ? 'العودة إلى الصفحة الرئيسية' : 'Back to Home'}
+          className="inline-flex items-center rounded-xl border border-white/80 bg-white/75 px-3 py-1 shadow-xs backdrop-blur-md transition hover:bg-white hover:shadow-md"
+        >
+          <TravoraBrandLogo compact />
         </Link>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2">
           <Link
             to="/partner-register"
-            className="hidden sm:inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/85 px-4 py-2.5 text-xs font-extrabold text-[#0B3B7E] shadow-sm backdrop-blur-md transition hover:bg-white"
+            className="hidden sm:inline-flex items-center gap-1 rounded-full border border-white/80 bg-white/80 px-3 py-1 text-[11px] font-extrabold text-[#0B3B7E] shadow-xs backdrop-blur-md transition hover:bg-white"
           >
-            <span>🏨 انضم كشريك خدمة</span>
+            <span>🏨</span>
+            <span>{t.partnerCta}</span>
           </Link>
 
           <button
             type="button"
-            aria-label="اختيار اللغة"
-            className="flex items-center gap-2 rounded-full border border-white/80 bg-white/90 px-5 py-2.5 text-sm font-bold text-[#123A6E] shadow-sm backdrop-blur-md transition hover:bg-white"
+            onClick={toggleLang}
+            className="inline-flex items-center gap-1.5 rounded-full border border-white/80 bg-white/85 px-3 py-1 text-[11px] font-extrabold text-[#0B3B7E] shadow-xs backdrop-blur-md transition hover:bg-white"
           >
-            <svg
-              className="h-5 w-5"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-            >
-              <circle cx="12" cy="12" r="9" />
-              <path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18" />
-            </svg>
-            العربية
+            <span>🌐</span>
+            <span>{t.langSwitch}</span>
           </button>
         </div>
-      </header>
+      </div>
 
-      {/* ===== المحتوى الرئيسي: النص الترحيبي يساراً والبطاقة الذكية يميناً ===== */}
+      {/* Main Content Grid — engineered to fit cleanly inside 13-inch (1280x700) screens */}
       <div
         dir="ltr"
-        className="relative z-20 mx-auto grid w-full max-w-[1600px] flex-1 grid-cols-1 items-start gap-10 px-5 pb-8 sm:px-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:px-16 lg:pb-36"
+        className="relative z-20 mx-auto grid w-full max-w-[1260px] flex-1 grid-cols-1 items-center gap-5 px-4 pb-4 sm:px-8 lg:grid-cols-[1.15fr_0.85fr] lg:gap-8 lg:px-12"
       >
-        {/* اليسار: العنوان الترحيبي المتغير بسلاسة بدون إعادة تحميل الخلفية */}
-        <section
-          dir="rtl"
-          className="order-2 pt-2 text-center transition-opacity duration-200 lg:order-1 lg:pt-20 lg:pr-16"
-        >
-          <h1 className="text-[32px] font-extrabold leading-[1.55] text-[#0B3B7E] sm:text-[40px] lg:text-[46px]">
-            {heroText.titleLine1}
+        {/* Left: Compact Hero Copy */}
+        <section dir={dir} className="order-2 hidden text-center lg:order-1 lg:block">
+          <h1 className="text-[28px] font-black leading-[1.4] text-[#0B3B7E] drop-shadow-[0_2px_10px_rgba(255,255,255,0.75)] xl:text-[34px]">
+            {heroText.l1}
             <br />
-            {heroText.titleLine2}
+            {heroText.l2}
           </h1>
-
-          <p className="mx-auto mt-5 max-w-md text-base font-semibold leading-8 text-[#46689C] sm:text-lg sm:leading-9">
-            {heroText.subtitleLine1}
-            <br className="hidden sm:block" />
-            {heroText.subtitleLine2}
+          <p className="mx-auto mt-2.5 max-w-sm rounded-2xl bg-white/50 px-3.5 py-1.5 text-xs font-bold leading-6 text-[#1B427A] backdrop-blur-xs">
+            {heroText.sub}
           </p>
         </section>
 
-        {/* اليمين: البطاقة الزجاجية الموحدة (تحافظ على الشعار والتبويبات في الذاكرة) */}
+        {/* Right: Ultra-Compact Auth Card tailored for 13-inch screens */}
         <section
-          dir="rtl"
-          className="order-1 w-full max-w-[580px] justify-self-center rounded-[30px] border border-white/80 bg-white/95 p-6 shadow-[0_30px_90px_rgba(10,55,120,0.18)] backdrop-blur-xl sm:p-9 lg:order-2 lg:mt-1 lg:justify-self-end lg:p-10"
+          dir={dir}
+          className="order-1 w-full max-w-[355px] justify-self-center rounded-[22px] border border-white/85 bg-white/95 p-4 shadow-[0_18px_50px_rgba(10,55,120,0.16)] backdrop-blur-xl sm:p-4.5 lg:order-2 lg:justify-self-end lg:max-h-[calc(100vh-76px)] lg:overflow-y-auto"
         >
-          {/* شعار البطاقة — يُحمّل مرة واحدة */}
-          <div className="mb-6 flex justify-center">
-            <img
-              src="/images/travora-logo.png"
-              alt="Travora"
-              decoding="async"
-              className="h-20 w-auto max-w-full object-contain sm:h-22"
-            />
+          {/* Compact clickable logo inside card */}
+          <div className="mb-2.5 flex justify-center">
+            <Link to="/" aria-label="Home">
+              <TravoraBrandLogo compact />
+            </Link>
           </div>
 
-          {/* شريط التبويبات الموحد — يعمل بتبديل الحالة اللحظي بدون إعادة تحميل الصفحة */}
+          {/* Compact Tabs */}
           {!otpStep && (
             <div
               dir="ltr"
               role="tablist"
-              aria-label="التبديل بين تسجيل الدخول وإنشاء حساب"
-              className="mb-7 flex items-center rounded-full bg-[#EDF1F9] p-1.5"
+              className="mb-3 flex items-center rounded-full bg-[#EDF2FA] p-1"
             >
               <button
                 type="button"
                 role="tab"
                 aria-selected={activeMode === 'login'}
                 onClick={() => handleSwitchTab('login')}
-                className={`flex flex-1 items-center justify-center gap-2 rounded-full px-3 py-3.5 text-sm transition sm:text-[15px] ${
+                className={`flex-1 rounded-full px-2.5 py-1.5 text-[11.5px] transition ${
                   activeMode === 'login'
-                    ? 'bg-gradient-to-r from-[#0843A6] to-[#0B5AD2] font-extrabold text-white shadow-md shadow-blue-600/25'
+                    ? 'bg-gradient-to-r from-[#0843A6] to-[#0B5AD2] font-extrabold text-white shadow-xs'
                     : 'font-bold text-[#1B3B6F] hover:bg-white/70'
                 }`}
               >
-                <svg
-                  className="h-5 w-5"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                >
-                  <rect x="4" y="10" width="16" height="11" rx="3" />
-                  <path d="M8 10V7a4 4 0 1 1 8 0v3" />
-                </svg>
-                <span>تسجيل الدخول</span>
+                {t.loginTab}
               </button>
 
               <button
@@ -399,30 +484,17 @@ export default function AuthScreen() {
                 role="tab"
                 aria-selected={activeMode === 'register'}
                 onClick={() => handleSwitchTab('register')}
-                className={`flex flex-1 items-center justify-center gap-2 rounded-full px-3 py-3.5 text-sm transition sm:text-[15px] ${
+                className={`flex-1 rounded-full px-2.5 py-1.5 text-[11.5px] transition ${
                   activeMode === 'register'
-                    ? 'bg-gradient-to-r from-[#0843A6] to-[#0B5AD2] font-extrabold text-white shadow-md shadow-blue-600/25'
+                    ? 'bg-gradient-to-r from-[#0843A6] to-[#0B5AD2] font-extrabold text-white shadow-xs'
                     : 'font-bold text-[#1B3B6F] hover:bg-white/70'
                 }`}
               >
-                <span>إنشاء حساب جديد</span>
-                <svg
-                  className="h-5 w-5"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="round"
-                >
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-                  <circle cx="10" cy="7" r="4" />
-                  <path d="M19 8v6m3-3h-6" />
-                </svg>
+                {t.registerTab}
               </button>
             </div>
           )}
 
-          {/* ===== الحالة 1: خطوة التحقق من رمز OTP داخل نفس البطاقة ===== */}
           {otpStep ? (
             <OtpVerificationCard
               userId={otpStep.userId}
@@ -435,24 +507,18 @@ export default function AuthScreen() {
               onBack={() => setOtpStep(null)}
             />
           ) : activeMode === 'login' ? (
-            /* ===== الحالة 2: نموذج تسجيل الدخول ===== */
             <>
               {requiredRoleParam && (
-                <div className="mb-5 rounded-2xl border border-blue-200 bg-blue-50 px-4 py-3 text-sm font-bold leading-7 text-blue-800">
-                  {requiredRoleParam === 'admin'
-                    ? '🔒 لوحة تحكم الإدارة مخصصة لمدير المنصة فقط. يرجى تسجيل الدخول بحساب الإدارة للمتابعة.'
-                    : '🔒 يرجى تسجيل الدخول بحساب شريك الخدمة للوصول إلى لوحة التحكم المخصصة لمنشأتك.'}
+                <div className="mb-2.5 rounded-xl border border-blue-200 bg-blue-50 px-2.5 py-1.5 text-[11px] font-bold text-blue-800">
+                  {requiredRoleParam === 'admin' ? t.adminRequired : t.providerRequired}
                 </div>
               )}
 
               {copyCodeParam && (
-                <div className="mb-5 flex items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-bold text-emerald-800">
-                  <span>
-                    رمز التحقق:
-                    <strong dir="ltr" className="mr-2 font-mono tracking-widest">
-                      {copyCodeParam}
-                    </strong>
-                  </span>
+                <div className="mb-2.5 flex items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-2.5 py-1.5 text-[11px] font-bold text-emerald-800">
+                  <strong dir="ltr" className="font-mono tracking-widest">
+                    {copyCodeParam}
+                  </strong>
                   <button
                     type="button"
                     onClick={() => {
@@ -461,482 +527,415 @@ export default function AuthScreen() {
                         .then(() => setCopiedBanner(true))
                         .catch(() => {});
                     }}
-                    className="rounded-lg bg-emerald-600 px-3 py-2 text-xs text-white transition hover:bg-emerald-700"
+                    className="rounded-md bg-emerald-600 px-2 py-0.5 text-[10px] text-white"
                   >
-                    {copiedBanner ? '✓ تم النسخ' : 'نسخ'}
+                    {copiedBanner ? '✓' : 'Copy'}
                   </button>
                 </div>
               )}
 
-              {/* مفتاح اختيار نمط الدخول (كلمة المرور المباشرة أو تحقق ثنائي OTP) */}
-              <div className="mb-5 flex items-center justify-between gap-2 rounded-2xl bg-[#F4F7FC] p-1.5 text-xs font-bold">
+              <div className="mb-2.5 flex items-center gap-1 rounded-xl bg-[#F4F7FC] p-0.5 text-[11px] font-bold">
                 <button
                   type="button"
                   onClick={() => setLoginMethod('direct')}
-                  className={`flex-1 rounded-xl py-2.5 transition ${
+                  className={`flex-1 rounded-lg py-1 transition ${
                     loginMethod === 'direct'
-                      ? 'bg-white font-extrabold text-[#0B5AD2] shadow-xs'
+                      ? 'bg-white font-extrabold text-[#0B5AD2] shadow-2xs'
                       : 'text-[#5B7396] hover:text-[#14356E]'
                   }`}
                 >
-                  دخول سريع بكلمة المرور
+                  {t.directMode}
                 </button>
                 <button
                   type="button"
                   onClick={() => setLoginMethod('otp')}
-                  className={`flex-1 rounded-xl py-2.5 transition ${
+                  className={`flex-1 rounded-lg py-1 transition ${
                     loginMethod === 'otp'
-                      ? 'bg-white font-extrabold text-[#0B5AD2] shadow-xs'
+                      ? 'bg-white font-extrabold text-[#0B5AD2] shadow-2xs'
                       : 'text-[#5B7396] hover:text-[#14356E]'
                   }`}
                 >
-                  دخول ثنائي برمز التحقق (OTP)
+                  {t.otpMode}
                 </button>
               </div>
 
               {error && (
                 <div
                   role="alert"
-                  className="mb-5 rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-bold leading-7 text-red-700"
+                  className="mb-2.5 rounded-xl border border-red-200 bg-red-50 px-2.5 py-1.5 text-[11px] font-bold text-red-700"
                 >
                   {error}
                 </div>
               )}
 
-              <form onSubmit={handleLoginSubmit} className="space-y-4">
-                {/* البريد الإلكتروني أو الهاتف */}
-                <div className="relative">
-                  <input
-                    type="text"
-                    inputMode="email"
-                    required
-                    dir="auto"
-                    autoComplete="username"
-                    aria-label="البريد الإلكتروني أو رقم الهاتف"
-                    value={identifier}
-                    onChange={(e) => setIdentifier(e.target.value)}
-                    placeholder="البريد الإلكتروني أو رقم الهاتف"
-                    className="h-[58px] w-full rounded-full border border-[#D9E2F2] bg-white/80 pl-5 pr-14 text-right text-[15px] font-semibold text-[#14356E] outline-none transition placeholder:font-medium placeholder:text-[#93A7C9] hover:border-[#B9CDF0] focus:border-[#1685EC] focus:bg-white focus:ring-4 focus:ring-blue-100/70"
-                  />
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 h-6 w-6 -translate-y-1/2 text-[#1B3B6F]"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <rect x="3" y="5" width="18" height="14" rx="3" />
-                    <path d="m3 7 9 6 9-6" />
-                  </svg>
-                </div>
+              <form onSubmit={handleLoginSubmit} className="space-y-2">
+                <input
+                  type={loginMethod === 'otp' ? 'text' : 'email'}
+                  dir="ltr"
+                  required
+                  autoComplete="username"
+                  value={identifier}
+                  onChange={(e) => setIdentifier(e.target.value)}
+                  placeholder={loginMethod === 'otp' ? t.emailOrPhonePlaceholder : t.emailPlaceholder}
+                  className={`h-[36px] w-full rounded-xl border border-[#D9E2F2] bg-white px-3 text-[12px] font-semibold text-[#14356E] outline-none transition placeholder:text-[#93A7C9] focus:border-[#1685EC] focus:ring-2 focus:ring-blue-100 ${
+                    isAr ? 'text-right' : 'text-left'
+                  }`}
+                />
 
-                {/* كلمة المرور */}
                 <div className="relative">
                   <input
                     type={showPassword ? 'text' : 'password'}
                     required
                     autoComplete="current-password"
-                    aria-label="كلمة المرور"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    placeholder="كلمة المرور"
-                    className="h-[58px] w-full rounded-full border border-[#D9E2F2] bg-white/80 pl-14 pr-14 text-right text-[15px] font-semibold text-[#14356E] outline-none transition placeholder:font-medium placeholder:text-[#93A7C9] hover:border-[#B9CDF0] focus:border-[#1685EC] focus:bg-white focus:ring-4 focus:ring-blue-100/70"
+                    placeholder={t.passwordPlaceholder}
+                    className={`h-[36px] w-full rounded-xl border border-[#D9E2F2] bg-white px-3 text-[12px] font-semibold text-[#14356E] outline-none transition placeholder:text-[#93A7C9] focus:border-[#1685EC] focus:ring-2 focus:ring-blue-100 ${
+                      isAr ? 'pl-11 text-right' : 'pr-11 text-left'
+                    }`}
                   />
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 h-6 w-6 -translate-y-1/2 text-[#1B3B6F]"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                  >
-                    <rect x="4" y="10" width="16" height="11" rx="3" />
-                    <path d="M8 10V7a4 4 0 1 1 8 0v3" />
-                  </svg>
-
                   <button
                     type="button"
                     onClick={() => setShowPassword((prev) => !prev)}
-                    aria-label={showPassword ? 'إخفاء كلمة المرور' : 'إظهار كلمة المرور'}
-                    className="absolute left-5 top-1/2 -translate-y-1/2 text-[#5E7799] transition hover:text-[#0B5AD2]"
+                    className={`absolute top-1/2 -translate-y-1/2 text-[10.5px] font-bold text-[#5E7799] hover:text-[#0B5AD2] ${
+                      isAr ? 'left-2.5' : 'right-2.5'
+                    }`}
                   >
-                    {showPassword ? (
-                      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                        <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                        <circle cx="12" cy="12" r="3" />
-                      </svg>
-                    ) : (
-                      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                        <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
-                        <path d="M10.73 5.08A10.4 10.4 0 0 1 12 5c7 0 10 7 10 7a13.2 13.2 0 0 1-1.67 2.68" />
-                        <path d="M6.61 6.61A13.5 13.5 0 0 0 2 12s3 7 10 7a9.7 9.7 0 0 0 5.39-1.61" />
-                        <path d="m2 2 20 20" />
-                      </svg>
-                    )}
+                    {showPassword ? t.hide : t.show}
                   </button>
                 </div>
 
-                {/* اختيار قناة الـ OTP عند تفعيل الدخول الثنائي */}
                 {loginMethod === 'otp' && (
-                  <div className="pt-1">
-                    <p className="mb-2 text-xs font-bold text-[#284A7C]">قناة استلام رمز الدخول:</p>
-                    <div className="grid grid-cols-3 gap-2">
-                      {LOGIN_CHANNELS.map((ch) => (
-                        <button
-                          key={ch.id}
-                          type="button"
-                          onClick={() => setVerifyChannel(ch.id)}
-                          className={`rounded-full border px-2 py-2.5 text-xs font-bold transition ${
-                            verifyChannel === ch.id
-                              ? 'border-[#0B5AD2] bg-blue-50 text-[#0B5AD2] shadow-xs'
-                              : 'border-[#D9E2F2] bg-white text-[#7185A8] hover:border-[#B9CDF0]'
-                          }`}
-                        >
-                          {ch.label}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
-                <div className="flex items-center justify-between gap-3 pt-1 text-sm">
-                  <label className="flex cursor-pointer select-none items-center gap-2.5 font-bold text-[#33507E]">
-                    <input
-                      type="checkbox"
-                      checked={rememberMe}
-                      onChange={(e) => setRememberMe(e.target.checked)}
-                      className="h-5 w-5 cursor-pointer accent-[#0B5ED7]"
-                    />
-                    تذكرني
-                  </label>
-
-                  <button
-                    type="button"
-                    onClick={() => setShowDemoAccounts((prev) => !prev)}
-                    className="font-bold text-[#0B5ED7] underline underline-offset-4 transition hover:text-[#009FEF]"
-                  >
-                    {showDemoAccounts ? 'إخفاء الحسابات التجريبية' : 'حسابات تجريبية سريعة ⚡'}
-                  </button>
-                </div>
-
-                {showDemoAccounts && (
-                  <div className="grid grid-cols-2 gap-2 rounded-2xl border border-[#DCEBFA] bg-[#F8FAFC] p-3">
-                    {DEMO_ROLE_ACCOUNTS.map((demo) => (
+                  <div className="grid grid-cols-3 gap-1.5 pt-0.5">
+                    {LOGIN_CHANNELS.map((ch) => (
                       <button
-                        key={demo.id}
+                        key={ch.id}
                         type="button"
-                        onClick={() => handleSelectDemoAccount(demo)}
-                        className="flex flex-col items-start rounded-xl border border-[#E2E8F0] bg-white p-2 text-right transition hover:border-[#0099FF] hover:bg-[#EEF8FF]/50"
+                        onClick={() => setVerifyChannel(ch.id)}
+                        className={`rounded-lg border px-1.5 py-1 text-[10.5px] font-bold transition ${
+                          verifyChannel === ch.id
+                            ? 'border-[#0B5AD2] bg-blue-50 text-[#0B5AD2]'
+                            : 'border-[#D9E2F2] bg-white text-[#7185A8]'
+                        }`}
                       >
-                        <span className="text-xs font-extrabold text-[#0D2447]">{demo.label}</span>
-                        <span className="text-[10px] text-[#64748B]">{demo.subLabel}</span>
+                        {t.channels[ch.id] || ch.label}
                       </button>
                     ))}
                   </div>
                 )}
 
+                <div className="flex items-center justify-between gap-2">
+                  <label className="flex cursor-pointer select-none items-center gap-2 text-[11px] font-bold text-[#33507E]">
+                    <input
+                      type="checkbox"
+                      checked={rememberMe}
+                      onChange={(e) => setRememberMe(e.target.checked)}
+                      className="h-3.5 w-3.5 cursor-pointer accent-[#0B5ED7]"
+                    />
+                    {t.rememberMe}
+                  </label>
+                  <button
+                    type="button"
+                    onClick={openForgotModal}
+                    className="text-[11px] font-extrabold text-[#0B5ED7] transition hover:underline"
+                  >
+                    {isAr ? 'نسيت كلمة المرور؟' : 'Forgot password?'}
+                  </button>
+                </div>
+
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="group flex h-[58px] w-full items-center rounded-full bg-gradient-to-r from-[#093C95] to-[#0C60D2] px-7 text-[16px] font-extrabold text-white shadow-[0_14px_30px_rgba(8,70,170,0.30)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_rgba(8,70,170,0.38)] disabled:cursor-not-allowed disabled:opacity-70"
+                  className="flex h-[38px] w-full items-center justify-center rounded-full bg-gradient-to-r from-[#093C95] to-[#0C60D2] text-[12.5px] font-extrabold text-white shadow-[0_8px_18px_rgba(8,70,170,0.24)] transition hover:-translate-y-0.5 disabled:opacity-70"
                 >
-                  <span className="flex-1 text-center">
-                    {submitting
-                      ? 'جارٍ التحقق...'
-                      : loginMethod === 'otp'
-                      ? 'إرسال رمز الدخول الآن'
-                      : 'تسجيل الدخول الآن'}
-                  </span>
-                  {submitting ? (
-                    <span className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent" />
-                  ) : (
-                    <svg
-                      className="h-6 w-6 transition group-hover:-translate-x-1"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      <path d="M19 12H5m7-7-7 7 7 7" />
-                    </svg>
-                  )}
+                  {submitting ? t.verifying : loginMethod === 'otp' ? t.loginOtpBtn : t.loginBtn}
                 </button>
               </form>
-
-              <p className="mt-6 text-center text-sm font-semibold text-[#4A648C]">
-                ليس لديك حساب؟{' '}
-                <button
-                  type="button"
-                  onClick={() => handleSwitchTab('register')}
-                  className="font-extrabold text-[#0B5ED7] underline underline-offset-4 transition hover:text-[#009FEF]"
-                >
-                  إنشاء حساب جديد
-                </button>
-              </p>
-
-              {user?.role === 'admin' && (
-                <Link
-                  to="/admin"
-                  className="mt-4 block rounded-xl bg-blue-50 px-4 py-3 text-center text-sm font-bold text-blue-700"
-                >
-                  الانتقال إلى لوحة الإدارة
-                </Link>
-              )}
-
-              {user?.role === 'provider' && (
-                <Link
-                  to={`/provider/${user.providerType || 'hotel'}`}
-                  className="mt-4 block rounded-xl bg-emerald-50 px-4 py-3 text-center text-sm font-bold text-emerald-700"
-                >
-                  الانتقال إلى لوحة تحكم الشريك
-                </Link>
-              )}
             </>
           ) : (
-            /* ===== الحالة 3: نموذج إنشاء حساب جديد داخل نفس البطاقة ===== */
             <>
+              <div className="mb-2.5 flex items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50/90 px-2.5 py-1 text-[10.5px] font-extrabold text-emerald-700">
+                <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-ping" />
+                <span>{t.instantBadge}</span>
+              </div>
+
               {error && (
                 <div
                   role="alert"
-                  className="mb-5 rounded-2xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-bold leading-7 text-red-700"
+                  className="mb-2.5 rounded-xl border border-red-200 bg-red-50 px-2.5 py-1.5 text-[11px] font-bold text-red-700"
                 >
                   {error}
                 </div>
               )}
 
-              <form onSubmit={handleRegisterSubmit} className="space-y-4">
-                {/* الاسم الكامل */}
-                <div className="relative">
-                  <input
-                    type="text"
-                    required
-                    autoComplete="name"
-                    aria-label="الاسم الكامل"
-                    value={fullName}
-                    onChange={(e) => setFullName(e.target.value)}
-                    placeholder="الاسم الكامل"
-                    className="h-[58px] w-full rounded-full border border-[#D9E2F2] bg-white/80 pl-5 pr-14 text-right text-[15px] font-semibold text-[#14356E] outline-none transition placeholder:font-medium placeholder:text-[#93A7C9] hover:border-[#B9CDF0] focus:border-[#1685EC] focus:bg-white focus:ring-4 focus:ring-blue-100/70"
-                  />
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 h-6 w-6 -translate-y-1/2 text-[#1B3B6F]"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                  >
-                    <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-                    <circle cx="12" cy="7" r="4" />
-                  </svg>
-                </div>
+              <form onSubmit={handleRegisterSubmit} className="space-y-2">
+                <input
+                  type="text"
+                  required
+                  autoComplete="name"
+                  value={fullName}
+                  onChange={(e) => setFullName(e.target.value)}
+                  placeholder={t.fullNamePlaceholder}
+                  className={`h-[35px] w-full rounded-xl border border-[#D9E2F2] bg-white px-3 text-[12px] font-semibold text-[#14356E] outline-none transition placeholder:text-[#93A7C9] focus:border-[#1685EC] focus:ring-2 focus:ring-blue-100 ${
+                    isAr ? 'text-right' : 'text-left'
+                  }`}
+                />
 
-                {/* البريد الإلكتروني (مشترك مع حقل الدخول لمنع إعادة الكتابة) */}
-                <div className="relative">
-                  <input
-                    type="email"
-                    required
-                    dir="auto"
-                    autoComplete="email"
-                    aria-label="البريد الإلكتروني"
-                    value={identifier}
-                    onChange={(e) => setIdentifier(e.target.value)}
-                    placeholder="البريد الإلكتروني"
-                    className="h-[58px] w-full rounded-full border border-[#D9E2F2] bg-white/80 pl-5 pr-14 text-right text-[15px] font-semibold text-[#14356E] outline-none transition placeholder:font-medium placeholder:text-[#93A7C9] hover:border-[#B9CDF0] focus:border-[#1685EC] focus:bg-white focus:ring-4 focus:ring-blue-100/70"
-                  />
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 h-6 w-6 -translate-y-1/2 text-[#1B3B6F]"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <rect x="3" y="5" width="18" height="14" rx="3" />
-                    <path d="m3 7 9 6 9-6" />
-                  </svg>
-                </div>
+                <input
+                  type="email"
+                  dir="ltr"
+                  required
+                  autoComplete="email"
+                  value={identifier}
+                  onChange={(e) => setIdentifier(e.target.value)}
+                  placeholder={t.emailPlaceholder}
+                  className={`h-[35px] w-full rounded-xl border border-[#D9E2F2] bg-white px-3 text-[12px] font-semibold text-[#14356E] outline-none transition placeholder:text-[#93A7C9] focus:border-[#1685EC] focus:ring-2 focus:ring-blue-100 ${
+                    isAr ? 'text-right' : 'text-left'
+                  }`}
+                />
 
-                {/* رقم الهاتف */}
-                <div className="relative">
-                  <input
-                    type="tel"
-                    dir="ltr"
-                    required={needsPhone}
-                    autoComplete="tel"
-                    aria-label="رقم الهاتف بالصيغة الدولية"
-                    value={phoneNumber}
-                    onChange={(e) => setPhoneNumber(e.target.value)}
-                    placeholder={
-                      needsPhone
-                        ? 'رقم الهاتف (مطلوب للقناة) +2010...'
-                        : 'رقم الهاتف (اختياري) +2010...'
-                    }
-                    className="h-[58px] w-full rounded-full border border-[#D9E2F2] bg-white/80 pl-5 pr-14 text-right text-[15px] font-semibold text-[#14356E] outline-none transition placeholder:font-medium placeholder:text-[#93A7C9] hover:border-[#B9CDF0] focus:border-[#1685EC] focus:bg-white focus:ring-4 focus:ring-blue-100/70"
-                  />
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 h-6 w-6 -translate-y-1/2 text-[#1B3B6F]"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z" />
-                  </svg>
-                </div>
+                <input
+                  type="tel"
+                  dir="ltr"
+                  required={needsPhone}
+                  autoComplete="tel"
+                  value={phoneNumber}
+                  onChange={(e) => setPhoneNumber(e.target.value)}
+                  placeholder={needsPhone ? t.phoneRequired : t.phoneOptional}
+                  className={`h-[35px] w-full rounded-xl border border-[#D9E2F2] bg-white px-3 text-[12px] font-semibold text-[#14356E] outline-none transition placeholder:text-[#93A7C9] focus:border-[#1685EC] focus:ring-2 focus:ring-blue-100 ${
+                    isAr ? 'text-right' : 'text-left'
+                  }`}
+                />
 
-                {/* كلمة المرور */}
                 <div className="relative">
                   <input
                     type={showPassword ? 'text' : 'password'}
                     required
                     minLength={8}
                     autoComplete="new-password"
-                    aria-label="كلمة المرور"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    placeholder="كلمة المرور (8 أحرف أو أكثر)"
-                    className="h-[58px] w-full rounded-full border border-[#D9E2F2] bg-white/80 pl-14 pr-14 text-right text-[15px] font-semibold text-[#14356E] outline-none transition placeholder:font-medium placeholder:text-[#93A7C9] hover:border-[#B9CDF0] focus:border-[#1685EC] focus:bg-white focus:ring-4 focus:ring-blue-100/70"
+                    placeholder={t.newPasswordPlaceholder}
+                    className={`h-[35px] w-full rounded-xl border border-[#D9E2F2] bg-white px-3 text-[12px] font-semibold text-[#14356E] outline-none transition placeholder:text-[#93A7C9] focus:border-[#1685EC] focus:ring-2 focus:ring-blue-100 ${
+                      isAr ? 'pl-11 text-right' : 'pr-11 text-left'
+                    }`}
                   />
-                  <svg
-                    className="pointer-events-none absolute right-5 top-1/2 h-6 w-6 -translate-y-1/2 text-[#1B3B6F]"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                  >
-                    <rect x="4" y="10" width="16" height="11" rx="3" />
-                    <path d="M8 10V7a4 4 0 1 1 8 0v3" />
-                  </svg>
-
                   <button
                     type="button"
                     onClick={() => setShowPassword((prev) => !prev)}
-                    aria-label={showPassword ? 'إخفاء كلمة المرور' : 'إظهار كلمة المرور'}
-                    className="absolute left-5 top-1/2 -translate-y-1/2 text-[#5E7799] transition hover:text-[#0B5AD2]"
+                    className={`absolute top-1/2 -translate-y-1/2 text-[10.5px] font-bold text-[#5E7799] hover:text-[#0B5AD2] ${
+                      isAr ? 'left-2.5' : 'right-2.5'
+                    }`}
                   >
-                    {showPassword ? (
-                      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                        <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
-                        <circle cx="12" cy="12" r="3" />
-                      </svg>
-                    ) : (
-                      <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-                        <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" />
-                        <path d="M10.73 5.08A10.4 10.4 0 0 1 12 5c7 0 10 7 10 7a13.2 13.2 0 0 1-1.67 2.68" />
-                        <path d="M6.61 6.61A13.5 13.5 0 0 0 2 12s3 7 10 7a9.7 9.7 0 0 0 5.39-1.61" />
-                        <path d="m2 2 20 20" />
-                      </svg>
-                    )}
+                    {showPassword ? t.hide : t.show}
                   </button>
                 </div>
 
-                {/* قناة استلام رمز التحقق */}
-                <div className="pt-1">
-                  <p className="mb-2.5 text-xs font-bold text-[#284A7C]">
-                    استلام رمز التحقق عبر
-                  </p>
-                  <div className="grid grid-cols-3 gap-2">
-                    {REGISTER_CHANNELS.map((ch) => {
-                      const active = verifyChannel === ch.id;
-                      return (
-                        <button
-                          key={ch.id}
-                          type="button"
-                          onClick={() => setVerifyChannel(ch.id)}
-                          className={`rounded-full border px-2 py-2.5 text-xs font-bold transition ${
-                            active
-                              ? 'border-[#0B5AD2] bg-blue-50 text-[#0B5AD2] shadow-xs'
-                              : 'border-[#D9E2F2] bg-white text-[#7185A8] hover:border-[#B9CDF0]'
-                          }`}
-                        >
-                          {ch.label}
-                        </button>
-                      );
-                    })}
+                <div>
+                  <p className="mb-1 text-[10.5px] font-bold text-[#284A7C]">{t.otpChannelLabel}</p>
+                  <div className="grid grid-cols-3 gap-1.5">
+                    {REGISTER_CHANNELS.map((ch) => (
+                      <button
+                        key={ch.id}
+                        type="button"
+                        onClick={() => setVerifyChannel(ch.id)}
+                        className={`rounded-lg border px-1.5 py-1 text-[10.5px] font-bold transition ${
+                          verifyChannel === ch.id
+                            ? 'border-[#0B5AD2] bg-blue-50 text-[#0B5AD2]'
+                            : 'border-[#D9E2F2] bg-white text-[#7185A8]'
+                        }`}
+                      >
+                        {t.channels[ch.id] || ch.label}
+                      </button>
+                    ))}
                   </div>
                 </div>
 
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="group flex h-[58px] w-full items-center rounded-full bg-gradient-to-r from-[#093C95] to-[#0C60D2] px-7 text-[16px] font-extrabold text-white shadow-[0_14px_30px_rgba(8,70,170,0.30)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_36px_rgba(8,70,170,0.38)] disabled:cursor-not-allowed disabled:opacity-70"
+                  className="flex h-[38px] w-full items-center justify-center rounded-full bg-gradient-to-r from-[#093C95] to-[#0C60D2] text-[12.5px] font-extrabold text-white shadow-[0_8px_18px_rgba(8,70,170,0.24)] transition hover:-translate-y-0.5 disabled:opacity-70"
                 >
-                  <span className="flex-1 text-center">
-                    {submitting
-                      ? 'جارٍ إنشاء الحساب وإرسال الرمز...'
-                      : 'إنشاء الحساب وإرسال رمز التحقق'}
-                  </span>
-                  {submitting ? (
-                    <span className="h-5 w-5 animate-spin rounded-full border-2 border-white border-t-transparent" />
-                  ) : (
-                    <svg
-                      className="h-6 w-6 transition group-hover:-translate-x-1"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2.2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      <path d="M19 12H5m7-7-7 7 7 7" />
-                    </svg>
-                  )}
+                  {submitting ? t.creating : t.registerBtn}
                 </button>
               </form>
-
-              <p className="mt-6 text-center text-sm font-semibold text-[#4A648C]">
-                لديك حساب بالفعل؟{' '}
-                <button
-                  type="button"
-                  onClick={() => handleSwitchTab('login')}
-                  className="font-extrabold text-[#0B5ED7] underline underline-offset-4 transition hover:text-[#009FEF]"
-                >
-                  تسجيل الدخول
-                </button>
-              </p>
             </>
+          )}
+
+          {!otpStep && (
+            <div className="mt-2.5 border-t border-[#E6ECF5] pt-2 text-center text-[11px] text-[#64748B]">
+              {activeMode === 'login' ? (
+                <span>
+                  {t.noAccount}{' '}
+                  <button
+                    type="button"
+                    onClick={() => handleSwitchTab('register')}
+                    className="font-extrabold text-[#0B5ED7] hover:underline"
+                  >
+                    {t.createNow}
+                  </button>
+                </span>
+              ) : (
+                <span>
+                  {t.haveAccount}{' '}
+                  <button
+                    type="button"
+                    onClick={() => handleSwitchTab('login')}
+                    className="font-extrabold text-[#0B5ED7] hover:underline"
+                  >
+                    {t.signInNow}
+                  </button>
+                </span>
+              )}
+            </div>
           )}
         </section>
       </div>
 
-      {/* ===== الشريط السفلي الموحد للمزايا — يبقى مثبتاً دون إعادة رسم ===== */}
-      <div className="relative z-10 mt-10 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0">
-        <div className="bg-gradient-to-t from-[#0A4C9E]/80 via-[#2F7FD0]/45 to-transparent pt-8">
-          <div className="mx-auto grid w-full max-w-[1600px] grid-cols-1 px-5 sm:px-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12 lg:px-16">
-            <div dir="ltr" className="grid grid-cols-3 divide-x divide-white/25">
-              {FEATURES.map((f) => (
-                <div
-                  key={f.label}
-                  dir="rtl"
-                  className="flex flex-col items-center gap-2 py-5 text-white"
-                >
-                  <svg
-                    className="h-8 w-8 sm:h-9 sm:w-9"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    {f.icon}
-                  </svg>
-                  <span className="text-xs font-bold sm:text-sm">{f.label}</span>
-                </div>
-              ))}
-            </div>
-            <div className="hidden lg:block" />
+      <DashboardModal
+        open={forgotOpen}
+        onClose={() => !forgotBusy && setForgotOpen(false)}
+        title={isAr ? 'استعادة كلمة المرور' : 'Reset Password'}
+        subtitle={
+          forgotStep === 'email'
+            ? isAr
+              ? 'أدخل بريدك الإلكتروني لإرسال رمز التحقق'
+              : 'Enter your email to receive a verification code'
+            : forgotStep === 'verify'
+              ? isAr
+                ? 'أدخل رمز التحقق وكلمة المرور الجديدة'
+                : 'Enter the verification code and your new password'
+              : isAr
+                ? 'تم تحديث كلمة المرور بنجاح'
+                : 'Your password has been updated'
+        }
+        maxWidthClass="max-w-md"
+      >
+        {forgotError && (
+          <div className="mb-3 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-bold text-rose-700">
+            {forgotError}
           </div>
-        </div>
-      </div>
+        )}
+
+        {forgotStep === 'email' && (
+          <form onSubmit={handleRequestResetOtp} className="space-y-3.5">
+            <label className="block space-y-1.5">
+              <span className="text-xs font-bold text-slate-600">
+                {isAr ? 'البريد الإلكتروني المسجل' : 'Registered Email'}
+              </span>
+              <input
+                type="email"
+                dir="ltr"
+                required
+                value={forgotEmail}
+                onChange={(e) => setForgotEmail(e.target.value)}
+                placeholder="name@example.com"
+                className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 text-sm font-semibold text-slate-900 outline-none focus:border-sky-400 focus:bg-white"
+              />
+            </label>
+            <div className="flex justify-end gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setForgotOpen(false)}
+                className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-extrabold text-slate-600 hover:bg-slate-50"
+              >
+                {isAr ? 'إلغاء' : 'Cancel'}
+              </button>
+              <button
+                type="submit"
+                disabled={forgotBusy}
+                className="rounded-xl bg-gradient-to-l from-[#0284c7] to-[#0ea5e9] px-5 py-2 text-xs font-extrabold text-white shadow-sm hover:opacity-95 disabled:opacity-60"
+              >
+                {forgotBusy ? (isAr ? 'جاري الإرسال...' : 'Sending...') : isAr ? 'إرسال رمز التحقق' : 'Send Code'}
+              </button>
+            </div>
+          </form>
+        )}
+
+        {forgotStep === 'verify' && (
+          <form onSubmit={handleConfirmResetPassword} className="space-y-3.5">
+            {forgotNotice && (
+              <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-bold text-emerald-700">
+                {forgotNotice}
+              </div>
+            )}
+            {forgotDevCode && (
+              <div className="flex items-center justify-between rounded-xl border border-sky-200 bg-sky-50 px-3 py-2 text-xs font-extrabold text-sky-800">
+                <span>{isAr ? 'رمز التحقق السريع:' : 'Quick Verification Code:'}</span>
+                <button
+                  type="button"
+                  onClick={() => setForgotCode(forgotDevCode)}
+                  className="rounded-lg bg-white px-2.5 py-1 font-mono text-sm tracking-widest text-sky-700 shadow-xs hover:bg-sky-100"
+                >
+                  {forgotDevCode}
+                </button>
+              </div>
+            )}
+            <label className="block space-y-1.5">
+              <span className="text-xs font-bold text-slate-600">{isAr ? 'رمز التحقق' : 'Verification Code'}</span>
+              <input
+                type="text"
+                dir="ltr"
+                required
+                value={forgotCode}
+                onChange={(e) => setForgotCode(e.target.value)}
+                placeholder="123456"
+                className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 text-center font-mono text-base font-extrabold tracking-widest text-slate-900 outline-none focus:border-sky-400 focus:bg-white"
+              />
+            </label>
+            <label className="block space-y-1.5">
+              <span className="text-xs font-bold text-slate-600">
+                {isAr ? 'كلمة المرور الجديدة (8 أحرف فأكثر)' : 'New Password (8+ chars)'}
+              </span>
+              <input
+                type="password"
+                required
+                minLength={8}
+                value={forgotNewPassword}
+                onChange={(e) => setForgotNewPassword(e.target.value)}
+                placeholder="••••••••"
+                className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 text-sm font-semibold text-slate-900 outline-none focus:border-sky-400 focus:bg-white"
+              />
+            </label>
+            <div className="flex justify-end gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setForgotStep('email')}
+                className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-extrabold text-slate-600 hover:bg-slate-50"
+              >
+                {isAr ? 'رجوع' : 'Back'}
+              </button>
+              <button
+                type="submit"
+                disabled={forgotBusy}
+                className="rounded-xl bg-gradient-to-l from-[#0284c7] to-[#0ea5e9] px-5 py-2 text-xs font-extrabold text-white shadow-sm hover:opacity-95 disabled:opacity-60"
+              >
+                {forgotBusy ? (isAr ? 'جاري التحديث...' : 'Updating...') : isAr ? 'حفظ كلمة المرور الجديدة' : 'Save New Password'}
+              </button>
+            </div>
+          </form>
+        )}
+
+        {forgotStep === 'done' && (
+          <div className="space-y-4 py-2 text-center">
+            <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-100 text-2xl">
+              ✅
+            </div>
+            <p className="text-sm font-extrabold text-slate-800">
+              {isAr
+                ? 'تم تغيير كلمة المرور بنجاح! يمكنك الآن تسجيل الدخول بكلمة المرور الجديدة.'
+                : 'Password updated successfully! You can now sign in with your new password.'}
+            </p>
+            <button
+              type="button"
+              onClick={() => setForgotOpen(false)}
+              className="rounded-xl bg-gradient-to-l from-[#0284c7] to-[#0ea5e9] px-6 py-2.5 text-xs font-extrabold text-white shadow-sm"
+            >
+              {isAr ? 'العودة لتسجيل الدخول' : 'Back to Sign In'}
+            </button>
+          </div>
+        )}
+      </DashboardModal>
     </main>
   );
 }

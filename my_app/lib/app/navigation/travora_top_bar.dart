@@ -1,10 +1,8 @@
-
 import 'package:flutter/material.dart';
 
 import 'package:my_app/core/core.dart';
 
-class TravoraTopBar extends StatelessWidget
-    implements PreferredSizeWidget {
+class TravoraTopBar extends StatelessWidget implements PreferredSizeWidget {
   final bool canGoBack;
 
   final VoidCallback onBack;
@@ -34,7 +32,6 @@ class TravoraTopBar extends StatelessWidget
       toolbarHeight: _height,
       automaticallyImplyLeading: false,
       leadingWidth: canGoBack ? 48 : 0,
-
       leading: canGoBack
           ? IconButton(
               tooltip: 'رجوع',
@@ -44,89 +41,38 @@ class TravoraTopBar extends StatelessWidget
               iconSize: 21,
             )
           : null,
-
       backgroundColor: whiteCard,
       surfaceTintColor: Colors.transparent,
       shadowColor: Colors.transparent,
       elevation: 0,
       scrolledUnderElevation: 0,
-
       titleSpacing: canGoBack ? 0 : 16,
       centerTitle: false,
-
       title: InkWell(
         onTap: onHome,
         borderRadius: BorderRadius.circular(12),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Container(
-              width: 42,
-              height: 42,
-              decoration: BoxDecoration(
-                gradient: const LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: [
-                    Color(0xFF142D52),
-                    Color(0xFF2678CF),
-                  ],
-                ),
-                borderRadius: BorderRadius.circular(13),
-                boxShadow: const [
-                  BoxShadow(
-                    color: Color(0x261E5D9B),
-                    blurRadius: 10,
-                    offset: Offset(0, 4),
-                  ),
-                ],
-              ),
-              child: const Icon(
-                Icons.flight_takeoff_rounded,
-                color: Colors.white,
-                size: 23,
-              ),
-            ),
-
-            const SizedBox(width: 10),
-
-            const Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  'Travora',
-                  style: TextStyle(
-                    fontSize: 19,
-                    fontWeight: FontWeight.w800,
-                    color: textColor,
-                  ),
-                ),
-                Text(
-                  'Explore your world',
-                  style: TextStyle(
-                    fontSize: 9,
-                    fontWeight: FontWeight.w500,
-                    color: greyText,
-                    letterSpacing: 0.5,
-                  ),
-                ),
-              ],
-            ),
-          ],
+        child: const Padding(
+          padding: EdgeInsets.symmetric(vertical: 4, horizontal: 2),
+          child: TravoraBrandLogo(compact: true),
         ),
       ),
-
       actions: [
         _TopBarAction(
           tooltip: 'البحث',
           icon: Icons.search_rounded,
           onTap: onSearch,
         ),
-        _TopBarAction(
-          tooltip: 'الإشعارات',
-          icon: Icons.notifications_none_rounded,
-          onTap: onNotifications,
+        ValueListenableBuilder<List<TravoraNotification>>(
+          valueListenable: TravoraNotifications.items,
+          builder: (_, notifs, __) {
+            final hasUnread = notifs.any((n) => !n.isRead);
+            return _TopBarAction(
+              tooltip: 'الإشعارات',
+              icon: Icons.notifications_none_rounded,
+              showBadge: hasUnread,
+              onTap: onNotifications,
+            );
+          },
         ),
         _TopBarAction(
           tooltip: 'حسابي',
@@ -143,11 +89,13 @@ class _TopBarAction extends StatelessWidget {
   final String tooltip;
   final IconData icon;
   final VoidCallback onTap;
+  final bool showBadge;
 
   const _TopBarAction({
     required this.tooltip,
     required this.icon,
     required this.onTap,
+    this.showBadge = false,
   });
 
   @override
@@ -171,10 +119,28 @@ class _TopBarAction extends StatelessWidget {
             child: SizedBox(
               width: 40,
               height: 40,
-              child: Icon(
-                icon,
-                color: navy,
-                size: 21,
+              child: Stack(
+                alignment: Alignment.center,
+                children: [
+                  Icon(
+                    icon,
+                    color: navy,
+                    size: 21,
+                  ),
+                  if (showBadge)
+                    Positioned(
+                      top: 8,
+                      right: 8,
+                      child: Container(
+                        width: 8,
+                        height: 8,
+                        decoration: const BoxDecoration(
+                          color: Color(0xFFEF3A43),
+                          shape: BoxShape.circle,
+                        ),
+                      ),
+                    ),
+                ],
               ),
             ),
           ),

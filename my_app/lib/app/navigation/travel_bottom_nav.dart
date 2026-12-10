@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:curved_navigation_bar/curved_navigation_bar.dart';
 
@@ -45,7 +44,6 @@ class TravelBottomNav extends StatelessWidget {
       child: CurvedNavigationBar(
         index: selectedIndex,
         height: 74,
-
         items: [
           _buildIcon(
             icon: Icons.person_outline_rounded,
@@ -56,7 +54,9 @@ class TravelBottomNav extends StatelessWidget {
             index: 1,
           ),
           _buildIcon(
-            icon: Icons.map_outlined,
+            icon: selectedIndex == 2
+                ? Icons.play_circle_filled_rounded
+                : Icons.play_circle_outline_rounded,
             index: 2,
           ),
           _buildIcon(
@@ -68,14 +68,11 @@ class TravelBottomNav extends StatelessWidget {
             index: 4,
           ),
         ],
-
         color: whiteCard,
         buttonBackgroundColor: navy,
         backgroundColor: Colors.transparent,
-
         animationCurve: Curves.easeInOutCubic,
         animationDuration: const Duration(milliseconds: 480),
-
         onTap: onTap,
         letIndexChange: (_) => !isNavigationLocked,
       ),

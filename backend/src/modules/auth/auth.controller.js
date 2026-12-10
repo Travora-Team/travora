@@ -114,6 +114,31 @@ function createAuthController(service = defaultAuthService, config = loadConfig(
       }
     },
 
+    forgotPassword: async (req, res, next) => {
+      try {
+        const result = await service.forgotPassword({
+          email: req.body?.email,
+          ipAddress: getClientIp(req),
+        });
+        return res.status(200).json({ status: 'success', ...result });
+      } catch (error) {
+        return next(error);
+      }
+    },
+
+    resetPassword: async (req, res, next) => {
+      try {
+        const result = await service.resetPassword({
+          email: req.body?.email,
+          code: req.body?.code,
+          newPassword: req.body?.newPassword,
+        });
+        return res.status(200).json({ status: 'success', ...result });
+      } catch (error) {
+        return next(error);
+      }
+    },
+
     resendOTP: async (req, res, next) => {
       try {
         const { userId, channel, purpose } = req.body;
@@ -167,6 +192,46 @@ function createAuthController(service = defaultAuthService, config = loadConfig(
         res.status(204).end();
       } catch (error) {
         next(error);
+      }
+    },
+
+    changePassword: async (req, res, next) => {
+      try {
+        const result = await service.changePassword(req.auth, {
+          currentPassword: req.body?.currentPassword,
+          newPassword: req.body?.newPassword,
+          revokeOtherSessions: req.body?.revokeOtherSessions !== false,
+        });
+        return res.status(200).json({ status: 'success', ...result });
+      } catch (error) {
+        return next(error);
+      }
+    },
+
+    listSessions: async (req, res, next) => {
+      try {
+        const sessions = await service.listSessions(req.auth);
+        return res.status(200).json({ status: 'success', data: { sessions } });
+      } catch (error) {
+        return next(error);
+      }
+    },
+
+    revokeSession: async (req, res, next) => {
+      try {
+        const result = await service.revokeSession(req.auth, req.params.sessionId);
+        return res.status(200).json({ status: 'success', ...result });
+      } catch (error) {
+        return next(error);
+      }
+    },
+
+    revokeOtherSessions: async (req, res, next) => {
+      try {
+        const result = await service.revokeOtherSessions(req.auth);
+        return res.status(200).json({ status: 'success', ...result });
+      } catch (error) {
+        return next(error);
       }
     },
   };

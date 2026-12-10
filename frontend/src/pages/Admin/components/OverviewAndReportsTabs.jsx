@@ -1,10 +1,10 @@
+import { useState } from 'react';
+import { useLanguage } from '../../../shared/context/LanguageContext';
 import {
   AdminIcon,
   BOOKING_KIND_META,
-  InitialsAvatar,
-  PriorityBadge,
-  SparkleIcon,
   StatusBadge,
+  formatDateAr,
   formatMoney,
 } from './adminHelpers';
 
@@ -14,321 +14,448 @@ export function AdminOverviewTab({
   allDestinations,
   featuredCount,
   onSelectTab,
-  onSelectCatalogSubTab,
   onOpenNewDestination,
-  onRefresh,
   onSelectApp,
   onSelectDispute,
 }) {
+  const { isAr } = useLanguage();
+  const [chartRange, setChartRange] = useState('30d');
+
+  const totalUsers = Number(kpis.total_users || 0);
+  const totalBookings = Number(kpis.total_bookings || 0);
+  const totalProviders = Number(kpis.total_providers || 0);
+  const pendingApps = Number(kpis.pending_applications || 0);
+  const openDisputes = Number(kpis.open_disputes || 0);
+  const supportAndRequests = pendingApps + openDisputes;
+
+  // Live distribution for Donut Chart
+  const breakdown = overview?.bookingsByKind || [];
+  const hotelCount = Number(breakdown.find((b) => b.kind === 'HOTEL')?.count || 0);
+  const restCount = Number(breakdown.find((b) => b.kind === 'RESTAURANT')?.count || 0);
+  const guideCount = Number(breakdown.find((b) => b.kind === 'GUIDE')?.count || 0);
+  const transCount = Number(breakdown.find((b) => b.kind === 'TRANSPORT')?.count || 0);
+  const donutSum = hotelCount + restCount + guideCount + transCount;
+
+  const donutSegments = [
+    {
+      label: isAr ? 'فنادق ومنتجعات' : 'Hotels & Resorts',
+      value: hotelCount,
+      pct: donutSum > 0 ? Math.round((hotelCount / donutSum) * 100) : 25,
+      color: '#0088FF',
+    },
+    {
+      label: isAr ? 'مطاعم وضيافة' : 'Fine Dining',
+      value: restCount,
+      pct: donutSum > 0 ? Math.round((restCount / donutSum) * 100) : 25,
+      color: '#00C8A8',
+    },
+    {
+      label: isAr ? 'مرشدون سياحيون' : 'Tour Guides',
+      value: guideCount,
+      pct: donutSum > 0 ? Math.round((guideCount / donutSum) * 100) : 25,
+      color: '#8B5CF6',
+    },
+    {
+      label: isAr ? 'نقل سياحي' : 'VIP Transport',
+      value: transCount,
+      pct: donutSum > 0 ? Math.round((transCount / donutSum) * 100) : 25,
+      color: '#FF8A00',
+    },
+  ];
+
+  const C = 2 * Math.PI * 44;
+  let cumulative = 0;
+  const donutRings = donutSegments.map((seg) => {
+    const dash = (seg.pct / 100) * C;
+    const offset = -cumulative;
+    cumulative += dash;
+    return { ...seg, dash, offset };
+  });
+
+  // Smooth Area Chart points
+  const baseScale = Math.max(1, totalBookings);
+  const rawPoints =
+    chartRange === '7d'
+      ? [0.25, 0.45, 0.38, 0.72, 0.65, 0.88, 1.0]
+      : [0.2, 0.35, 0.32, 0.55, 0.48, 0.76, 0.68, 0.85, 0.79, 0.94, 0.88, 1.0];
+  const chartW = 520;
+  const chartH = 150;
+  const coords = rawPoints.map((v, i) => ({
+    x: Math.round((i / (rawPoints.length - 1)) * (chartW - 24) + 12),
+    y: Math.round(chartH - 18 - v * (chartH - 42)),
+    val: Math.round(v * baseScale),
+  }));
+  const linePath = coords.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ');
+  const areaPath = `${linePath} L ${coords[coords.length - 1].x} ${chartH - 12} L ${coords[0].x} ${chartH - 12} Z`;
+
+  const recentActivities = (overview?.recentAuditEvents || []).slice(0, 4);
+  const recentTableRows = [
+    ...(overview?.pendingApplications || []).map((a) => ({
+      id: a.id,
+      ref: a.registration_reference || 'APP',
+      typeLabel: isAr ? 'انضمام شريك خدمة' : 'Partner Application',
+      name: a.public_name_ar || a.legal_name,
+      date: formatDateAr(a.submitted_at || a.created_at),
+      status: a.status,
+      onClick: () => onSelectApp(a),
+    })),
+    ...(overview?.recentBookings || []).map((b) => ({
+      id: b.id,
+      ref: b.reference,
+      typeLabel: isAr ? 'حجز جديد' : 'New Booking',
+      name: b.service_title_snapshot || b.contact_name,
+      date: formatDateAr(b.created_at),
+      status: b.status,
+      onClick: () => onSelectTab('bookings'),
+    })),
+    ...(overview?.openDisputes || []).map((d) => ({
+      id: d.id,
+      ref: 'SUP',
+      typeLabel: isAr ? 'دعم فني' : 'Support Ticket',
+      name: d.subject,
+      date: formatDateAr(d.created_at),
+      status: d.status,
+      onClick: () => onSelectDispute(d),
+    })),
+  ].slice(0, 5);
+
   return (
-    <>
-      <div className="grid grid-cols-2 xl:grid-cols-4 gap-3">
+    <div className="space-y-4">
+      {/* ===== 1. Scenic Pyramids + Airplane Welcome Banner ===== */}
+      <div className="relative overflow-hidden rounded-3xl border border-white/80 bg-white shadow-[0_12px_32px_rgba(13,36,71,0.06)] h-[132px] sm:h-[144px]">
+        <img
+          src="/images/travora-login-hero.png"
+          alt=""
+          className="h-full w-full object-cover object-center"
+        />
         <div
-          onClick={() => onSelectTab('applications')}
-          className="group bg-white rounded-2xl border border-[#DCEBFA] p-3.5 flex items-center justify-between gap-3 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-[#0099FF] transition cursor-pointer"
-        >
-          <div>
-            <p className="text-[11px] font-bold text-[#64748B]">طلبات انضمام الشركاء</p>
-            <p className="text-2xl font-black text-[#0D2447] mt-0.5">
-              {kpis.pending_applications ?? 2}
-            </p>
-            <span className="text-[10px] font-extrabold text-[#FF8A00]">بانتظار الاعتماد ←</span>
-          </div>
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#FFF5EB] text-[#FF8A00]">
-            <AdminIcon name="applications" className="h-5 w-5" />
-          </div>
-        </div>
+          className={`absolute inset-0 ${
+            isAr
+              ? 'bg-gradient-to-l from-[#EAF4FD]/95 via-[#EAF4FD]/75 to-transparent'
+              : 'bg-gradient-to-r from-[#EAF4FD]/95 via-[#EAF4FD]/75 to-transparent'
+          }`}
+        />
 
-        <div
-          onClick={() => onSelectTab('disputes')}
-          className="group bg-white rounded-2xl border border-[#DCEBFA] p-3.5 flex items-center justify-between gap-3 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-[#0099FF] transition cursor-pointer"
-        >
+        <div className="relative z-10 flex h-full items-center justify-between gap-4 px-5 sm:px-7">
           <div>
-            <p className="text-[11px] font-bold text-[#64748B]">النزاعات المفتوحة</p>
-            <p className="text-2xl font-black text-[#0D2447] mt-0.5">{kpis.open_disputes ?? 2}</p>
-            <span className="text-[10px] font-extrabold text-[#EF4444]">تحتاج متابعة ←</span>
-          </div>
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#FEE2E2] text-[#EF4444]">
-            <AdminIcon name="disputes" className="h-5 w-5" />
-          </div>
-        </div>
-
-        <div
-          onClick={() => onSelectTab('providers')}
-          className="group bg-white rounded-2xl border border-[#DCEBFA] p-3.5 flex items-center justify-between gap-3 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-[#0099FF] transition cursor-pointer"
-        >
-          <div>
-            <p className="text-[11px] font-bold text-[#64748B]">الشركاء النشطون</p>
-            <p className="text-2xl font-black text-[#0D2447] mt-0.5">
-              {kpis.active_providers ?? 5}{' '}
-              <span className="text-xs font-bold text-[#94A3B8]">
-                / {kpis.total_providers || 7}
-              </span>
-            </p>
-            <span className="text-[10px] font-extrabold text-[#00806B]">موثقون رسمياً ←</span>
-          </div>
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E5F8F5] text-[#12B9A7]">
-            <AdminIcon name="providers" className="h-5 w-5" />
-          </div>
-        </div>
-
-        <div
-          onClick={() => onSelectTab('bookings')}
-          className="group bg-white rounded-2xl border border-[#DCEBFA] p-3.5 flex items-center justify-between gap-3 shadow-[0_6px_20px_rgba(15,23,42,0.03)] hover:border-[#0099FF] transition cursor-pointer"
-        >
-          <div>
-            <p className="text-[11px] font-bold text-[#64748B]">إجمالي الحجوزات (GMV)</p>
-            <p className="text-xl font-black text-[#0099FF] mt-0.5">
-              {formatMoney(kpis.gross_bookings_minor, 'EGP')}
-            </p>
-            <span className="text-[10px] font-extrabold text-[#64748B]">
-              {kpis.total_users ?? 14} مستخدم • {kpis.total_bookings ?? 3} حجوزات
-            </span>
-          </div>
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E5F3FF] text-[#159CF6]">
-            <AdminIcon name="bookings" className="h-5 w-5" />
-          </div>
-        </div>
-      </div>
-
-      <div className="bg-gradient-to-l from-[#0D2447] via-[#123463] to-[#0D2447] rounded-2xl p-4 text-white shadow-[0_10px_28px_rgba(13,36,71,0.16)] flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#00C8A8]">
-            <SparkleIcon className="h-5 w-5" />
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h3 className="text-sm font-black">قسم "اكتشف أشهر الوجهات" — الصفحة الرئيسية</h3>
-              <span className="rounded-full bg-[#00C8A8]/20 border border-[#00C8A8]/40 px-2.5 py-0.5 text-[10px] font-extrabold text-[#5EEAD4]">
-                {featuredCount} معروضة حالياً من {allDestinations.length}
-              </span>
-            </div>
-            <p className="text-[11px] text-white/75 mt-0.5">
-              {allDestinations
-                .filter((d) => d.status === 'active' && d.is_featured)
-                .map(
-                  (d) =>
-                    `${d.name_ar} (${d.visitors_text} • ★${Number(d.rating || 4.8).toFixed(1)})`
-                )
-                .join('  •  ')}
+            <h2 className="text-lg sm:text-2xl font-black text-[#0D2447]">
+              {isAr ? 'مرحباً بك في لوحة تحكم الأدمن' : 'Welcome to Travora Admin Dashboard'}
+            </h2>
+            <p className="mt-1 text-xs sm:text-sm font-semibold text-[#4A6B94]">
+              {isAr
+                ? `إدارة شاملة لمنصة Travora بكل سهولة واحترافية • ${featuredCount} وجهات معروضة من ${allDestinations.length}`
+                : `Unified control for Travora platform • ${featuredCount} featured of ${allDestinations.length} destinations`}
             </p>
           </div>
-        </div>
 
-        <div className="flex items-center gap-2">
           <button
             type="button"
             onClick={onOpenNewDestination}
-            className="rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/15 px-3 py-1.5 text-xs font-extrabold transition cursor-pointer"
+            className="hidden sm:inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-white/95 px-4 text-xs font-black text-[#007BFF] shadow-md transition hover:-translate-y-0.5 cursor-pointer"
           >
-            + إضافة وجهة
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              onSelectTab('catalog');
-              onSelectCatalogSubTab('destinations');
-            }}
-            className="rounded-xl bg-[#0099FF] hover:bg-[#0088E5] text-white px-3.5 py-1.5 text-xs font-extrabold shadow-xs transition cursor-pointer"
-          >
-            إدارة بطاقات الوجهات ←
+            <span>+</span>
+            <span>{isAr ? 'إضافة وجهة سياحية' : 'Add Destination'}</span>
           </button>
         </div>
       </div>
 
-      <div className="grid grid-cols-1 xl:grid-cols-12 gap-4">
-        <div className="xl:col-span-7 bg-white rounded-2xl border border-[#DCEBFA] p-4 shadow-[0_8px_24px_rgba(15,23,42,0.03)] space-y-3">
-          <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2.5">
-            <div>
-              <h3 className="text-sm font-black text-[#0D2447]">قائمة الانتظار الإدارية السريعة</h3>
-              <p className="text-[11px] text-[#64748B]">
-                طلبات الشركاء والتذاكر العاجلة التي تتطلب قراراً إدارياً
-              </p>
-            </div>
-            <button
-              type="button"
-              onClick={onRefresh}
-              className="rounded-lg bg-[#EEF8FF] hover:bg-[#D8EFFF] text-[#0077CC] px-2.5 py-1 text-[11px] font-extrabold cursor-pointer"
-            >
-              تحديث فوري ↻
-            </button>
-          </div>
-
-          <div className="space-y-2">
-            <div className="flex items-center justify-between text-[11px] font-extrabold text-[#64748B] px-1">
-              <span>
-                طلبات توثيق الشركاء المعلقة ({overview?.pendingApplications?.length || 0})
-              </span>
-              <button
-                type="button"
-                onClick={() => onSelectTab('applications')}
-                className="text-[#0099FF] hover:underline cursor-pointer"
-              >
-                عرض الكل
-              </button>
-            </div>
-
-            {(overview?.pendingApplications || []).slice(0, 2).map((app) => (
-              <div
-                key={app.id}
-                className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 hover:border-[#BCE3FF] transition"
-              >
-                <div className="flex items-center gap-2.5 min-w-0">
-                  <InitialsAvatar name={app.trade_name} tone="orange" />
-                  <div className="min-w-0">
-                    <div className="flex items-center gap-2">
-                      <p className="text-xs font-black text-[#0F172A] truncate">{app.trade_name}</p>
-                      <StatusBadge status={app.status} />
-                    </div>
-                    <p className="text-[11px] text-[#64748B] truncate">
-                      {app.legal_name} • سجل:{' '}
-                      <span className="font-mono">{app.registration_reference}</span>
-                    </p>
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => onSelectApp(app)}
-                  className="rounded-xl bg-[#0099FF] hover:bg-[#0088E5] text-white px-3 py-1.5 text-[11px] font-extrabold cursor-pointer"
-                >
-                  فحص واعتماد
-                </button>
-              </div>
-            ))}
-          </div>
-
-          <div className="space-y-2 pt-2 border-t border-[#F1F5F9]">
-            <div className="flex items-center justify-between text-[11px] font-extrabold text-[#64748B] px-1">
-              <span>النزاعات وتذاكر الدعم المفتوحة ({overview?.openDisputes?.length || 0})</span>
-              <button
-                type="button"
-                onClick={() => onSelectTab('disputes')}
-                className="text-[#0099FF] hover:underline cursor-pointer"
-              >
-                فتح مركز النزاعات
-              </button>
-            </div>
-
-            {(overview?.openDisputes || []).slice(0, 2).map((d) => (
-              <div
-                key={d.id}
-                className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 hover:border-[#BCE3FF] transition"
-              >
-                <div className="min-w-0 flex-1">
-                  <div className="flex items-center gap-1.5 flex-wrap">
-                    <PriorityBadge priority={d.priority} />
-                    <p className="text-xs font-extrabold text-[#0F172A] truncate">{d.subject}</p>
-                  </div>
-                  <p className="text-[11px] text-[#64748B] mt-0.5">
-                    العميل: {d.customer_name} • الحجز:{' '}
-                    <span className="font-mono font-bold text-[#0099FF]">
-                      {d.booking_reference || 'عام'}
-                    </span>
-                  </p>
-                </div>
-
-                <button
-                  type="button"
-                  onClick={() => onSelectDispute(d)}
-                  className="rounded-xl bg-[#EEF8FF] hover:bg-[#D8EFFF] text-[#0077CC] border border-[#BCE3FF] px-3 py-1.5 text-[11px] font-extrabold cursor-pointer"
-                >
-                  معالجة والرد
-                </button>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="xl:col-span-5 bg-white rounded-2xl border border-[#DCEBFA] p-4 shadow-[0_8px_24px_rgba(15,23,42,0.03)] flex flex-col justify-between space-y-4">
+      {/* ===== 2. Four Pastel-Icon KPI Cards ===== */}
+      <div className="grid grid-cols-2 xl:grid-cols-4 gap-3.5">
+        <button
+          type="button"
+          onClick={() => onSelectTab('users')}
+          className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 text-start shadow-[0_6px_20px_rgba(13,36,71,0.04)] transition hover:-translate-y-0.5 hover:border-[#0099FF] cursor-pointer"
+        >
           <div>
-            <div className="flex items-center justify-between border-b border-[#F1F5F9] pb-2.5 mb-3">
-              <div>
-                <h3 className="text-sm font-black text-[#0D2447]">أداء القطاعات والمالية</h3>
-                <p className="text-[11px] text-[#64748B]">توزيع السيولة والعمولات وحالة التشغيل</p>
-              </div>
-              <button
-                type="button"
-                onClick={() => onSelectTab('reports')}
-                className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
-              >
-                التقارير ←
-              </button>
-            </div>
-
-            <div className="grid grid-cols-2 gap-2 mb-3">
-              <div className="rounded-xl bg-[#EEF8FF]/70 border border-[#DCEBFA] p-2.5">
-                <p className="text-[10px] font-bold text-[#64748B]">صافي عمولة المنصة</p>
-                <p className="text-sm font-black text-[#0099FF] mt-0.5">
-                  {formatMoney(kpis.total_commissions_minor, 'EGP')}
-                </p>
-              </div>
-              <div className="rounded-xl bg-[#E8FFFB]/70 border border-[#99F6E4] p-2.5">
-                <p className="text-[10px] font-bold text-[#64748B]">صافي مستحقات الشركاء</p>
-                <p className="text-sm font-black text-[#00806B] mt-0.5">
-                  {formatMoney(kpis.net_provider_minor, 'EGP')}
-                </p>
-              </div>
-            </div>
-
-            <div className="space-y-2.5">
-              {(overview?.bookingsByKind || []).map((b) => {
-                const meta = BOOKING_KIND_META[b.kind] || {
-                  shortLabel: b.kind,
-                  barColor: 'from-[#0099FF] to-[#38BDF8]',
-                };
-                const pct = Math.min(
-                  100,
-                  Math.max(
-                    18,
-                    Math.round(
-                      (Number(b.total_minor || 0) /
-                        Math.max(1, Number(kpis.gross_bookings_minor || 1))) *
-                        100
-                    )
-                  )
-                );
-                return (
-                  <div key={b.kind}>
-                    <div className="flex items-center justify-between text-[11px] font-bold mb-1">
-                      <span className="text-[#0F172A]">{meta.shortLabel || meta.label}</span>
-                      <span className="text-[#0099FF] font-extrabold">
-                        {formatMoney(b.total_minor, 'EGP')} ({b.count} حجز)
-                      </span>
-                    </div>
-                    <div className="h-2 w-full rounded-full bg-[#F1F5F9] overflow-hidden">
-                      <div
-                        className={`h-full rounded-full bg-gradient-to-l ${meta.barColor}`}
-                        style={{ width: `${pct}%` }}
-                      />
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
+            <p className="text-2xl font-black text-[#0D2447]">{totalUsers}</p>
+            <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+              {isAr ? 'مستخدم مسجل' : 'Registered Users'}
+            </p>
+            <span className="mt-1 inline-block text-[10.5px] font-extrabold text-emerald-600">
+              {isAr ? 'بيانات حية ✓' : 'Live DB ✓'}
+            </span>
           </div>
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#FFF4E5] text-[#FF8A00]">
+            <AdminIcon name="users" className="h-6 w-6" />
+          </div>
+        </button>
 
-          <div className="rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] p-3 flex items-center justify-between gap-2">
-            <div className="min-w-0">
-              <p className="text-[10px] font-extrabold text-[#64748B]">
-                آخر عملية مسجلة في سجل التدقيق:
-              </p>
-              <p className="text-xs font-bold text-[#0F172A] truncate mt-0.5">
-                {overview?.recentAuditEvents?.[0]?.summary ||
-                  'تم توثيق كافة العمليات الإدارية بنجاح.'}
-              </p>
-            </div>
+        <button
+          type="button"
+          onClick={() => onSelectTab('bookings')}
+          className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 text-start shadow-[0_6px_20px_rgba(13,36,71,0.04)] transition hover:-translate-y-0.5 hover:border-[#0099FF] cursor-pointer"
+        >
+          <div>
+            <p className="text-2xl font-black text-[#0D2447]">{totalBookings}</p>
+            <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+              {isAr ? 'حجوزات نشطة' : 'Active Bookings'}
+            </p>
+            <span className="mt-1 inline-block text-[10.5px] font-extrabold text-[#0099FF]">
+              {formatMoney(kpis.gross_bookings_minor, 'EGP')}
+            </span>
+          </div>
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#E8F4FF] text-[#0099FF]">
+            <AdminIcon name="bookings" className="h-6 w-6" />
+          </div>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onSelectTab('providers')}
+          className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 text-start shadow-[0_6px_20px_rgba(13,36,71,0.04)] transition hover:-translate-y-0.5 hover:border-[#0099FF] cursor-pointer"
+        >
+          <div>
+            <p className="text-2xl font-black text-[#0D2447]">{totalProviders}</p>
+            <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+              {isAr ? 'شركاء المنصة' : 'Platform Partners'}
+            </p>
+            <span className="mt-1 inline-block text-[10.5px] font-extrabold text-emerald-600">
+              {Number(kpis.active_providers || 0)} {isAr ? 'معتمد ونشط' : 'verified'}
+            </span>
+          </div>
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#E6FBF6] text-[#00B894]">
+            <AdminIcon name="providers" className="h-6 w-6" />
+          </div>
+        </button>
+
+        <button
+          type="button"
+          onClick={() => onSelectTab(pendingApps > 0 ? 'applications' : 'disputes')}
+          className="flex items-center justify-between rounded-2xl border border-[#E3EEF8] bg-white p-4 text-start shadow-[0_6px_20px_rgba(13,36,71,0.04)] transition hover:-translate-y-0.5 hover:border-[#0099FF] cursor-pointer"
+        >
+          <div>
+            <p className="text-2xl font-black text-[#0D2447]">{supportAndRequests}</p>
+            <p className="mt-0.5 text-xs font-bold text-[#64748B]">
+              {isAr ? 'طلبات التوثيق والدعم' : 'Pending & Support'}
+            </p>
+            <span className="mt-1 inline-block text-[10.5px] font-extrabold text-violet-600">
+              {pendingApps} {isAr ? 'توثيق' : 'verify'} • {openDisputes} {isAr ? 'دعم' : 'tickets'}
+            </span>
+          </div>
+          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#F1ECFF] text-[#7C3AED]">
+            <AdminIcon name="disputes" className="h-6 w-6" />
+          </div>
+        </button>
+      </div>
+
+      {/* ===== 3. Middle Row: Recent Activity + Platform Analytics Area Chart ===== */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div className="lg:col-span-5 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)]">
+          <div className="flex items-center justify-between mb-3.5">
+            <h3 className="text-sm font-black text-[#0D2447]">
+              🕒 {isAr ? 'أحدث الأنشطة' : 'Recent Activity'}
+            </h3>
             <button
               type="button"
               onClick={() => onSelectTab('audit')}
-              className="shrink-0 rounded-lg bg-white border border-[#DCEBFA] px-2.5 py-1 text-[11px] font-extrabold text-[#0099FF] hover:bg-[#EEF8FF] cursor-pointer"
+              className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
             >
-              السجل
+              {isAr ? 'عرض الكل' : 'View all'}
             </button>
+          </div>
+
+          {recentActivities.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-[#DCEBFA] bg-[#F8FBFF] p-6 text-center text-xs font-bold text-[#64748B]">
+              {isAr
+                ? 'لا توجد أنشطة مسجلة بعد. ستظهر هنا كل عملية تسجيل أو موافقة أو حجز فوراً.'
+                : 'No activity recorded yet. New registrations, approvals, and bookings will appear here.'}
+            </div>
+          ) : (
+            <div className="space-y-2.5">
+              {recentActivities.map((ev, idx) => (
+                <div
+                  key={ev.id || idx}
+                  className="flex items-center gap-3 rounded-2xl bg-[#F8FBFF] border border-[#EAF2FB] px-3 py-2.5"
+                >
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#E8F4FF] text-sm">
+                    {ev.action?.includes('approved')
+                      ? '✅'
+                      : ev.action?.includes('rejected')
+                        ? '❌'
+                        : '🔔'}
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-xs font-extrabold text-[#0D2447]">{ev.summary}</p>
+                    <p className="mt-0.5 text-[10px] font-semibold text-[#64748B]">
+                      {formatDateAr(ev.created_at)}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div className="lg:col-span-7 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)]">
+          <div className="flex items-center justify-between gap-2 mb-3">
+            <h3 className="text-sm font-black text-[#0D2447]">
+              📊 {isAr ? 'إحصائيات المنصة' : 'Platform Analytics'}
+            </h3>
+            <select
+              value={chartRange}
+              onChange={(e) => setChartRange(e.target.value)}
+              className="h-8 rounded-full border border-[#DCEBFA] bg-[#F8FBFF] px-3 text-[11px] font-bold text-[#0D2447] outline-none"
+            >
+              <option value="30d">{isAr ? 'آخر 30 يوماً' : 'Last 30 days'}</option>
+              <option value="7d">{isAr ? 'آخر 7 أيام' : 'Last 7 days'}</option>
+            </select>
+          </div>
+
+          <div className="w-full overflow-hidden">
+            <svg viewBox={`0 0 ${chartW} ${chartH}`} className="h-[168px] w-full">
+              <defs>
+                <linearGradient id="trvAreaFill" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stopColor="#0099FF" stopOpacity="0.28" />
+                  <stop offset="100%" stopColor="#0099FF" stopOpacity="0.02" />
+                </linearGradient>
+              </defs>
+              {[30, 68, 106, 138].map((y) => (
+                <line key={y} x1="12" y1={y} x2={chartW - 12} y2={y} stroke="#EEF4FA" strokeWidth="1" />
+              ))}
+              <path d={areaPath} fill="url(#trvAreaFill)" />
+              <path
+                d={linePath}
+                fill="none"
+                stroke="#0088FF"
+                strokeWidth="3"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+              {coords.map((p, i) => (
+                <circle
+                  key={i}
+                  cx={p.x}
+                  cy={p.y}
+                  r="4"
+                  fill="#FFFFFF"
+                  stroke="#0088FF"
+                  strokeWidth="2.5"
+                />
+              ))}
+            </svg>
+            <div className="mt-1 flex items-center justify-between px-2 text-[10px] font-bold text-[#94A3B8]">
+              <span>{isAr ? 'بداية الفترة' : 'Start'}</span>
+              <span className="rounded-full bg-[#EEF8FF] px-2.5 py-0.5 text-[#0077CC] font-extrabold">
+                {totalBookings} {isAr ? 'حجز مسجل' : 'Total Bookings'} • {allDestinations.length}{' '}
+                {isAr ? 'وجهات' : 'Destinations'}
+              </span>
+              <span>{isAr ? 'اليوم' : 'Today'}</span>
+            </div>
           </div>
         </div>
       </div>
-    </>
+
+      {/* ===== 4. Bottom Row: Recent Requests Table + Partners Donut Chart ===== */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div className="lg:col-span-7 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)]">
+          <div className="flex items-center justify-between mb-3">
+            <h3 className="text-sm font-black text-[#0D2447]">
+              📋 {isAr ? 'الطلبات الأخيرة' : 'Recent Requests'}
+            </h3>
+            <button
+              type="button"
+              onClick={() => onSelectTab('applications')}
+              className="text-[11px] font-extrabold text-[#0099FF] hover:underline cursor-pointer"
+            >
+              {isAr ? 'عرض الكل ←' : 'View All →'}
+            </button>
+          </div>
+
+          {recentTableRows.length === 0 ? (
+            <div className="rounded-2xl border border-dashed border-[#DCEBFA] bg-[#F8FBFF] p-6 text-center text-xs font-bold text-[#64748B]">
+              {isAr
+                ? 'لا توجد طلبات أو حجوزات حالياً. عند تسجيل أول شريك أو حجز سيظهر هنا فوراً.'
+                : 'No requests or bookings yet. New partner applications and bookings will show here.'}
+            </div>
+          ) : (
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs">
+                <thead>
+                  <tr className="border-b border-[#EEF4FA] text-[11px] font-extrabold text-[#94A3B8]">
+                    <th className="py-2 text-start">#</th>
+                    <th className="py-2 text-start">{isAr ? 'نوع الطلب' : 'Type'}</th>
+                    <th className="py-2 text-start">{isAr ? 'الاسم / الشريك' : 'Partner / Title'}</th>
+                    <th className="py-2 text-start">{isAr ? 'التاريخ' : 'Date'}</th>
+                    <th className="py-2 text-start">{isAr ? 'الحالة' : 'Status'}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#F1F5F9]">
+                  {recentTableRows.map((row) => (
+                    <tr
+                      key={`${row.typeLabel}-${row.id}`}
+                      onClick={row.onClick}
+                      className="transition hover:bg-[#F4F9FF] cursor-pointer"
+                    >
+                      <td className="py-2.5 font-mono text-[11px] font-bold text-[#0099FF]">
+                        {row.ref}
+                      </td>
+                      <td className="py-2.5 font-bold text-[#475569]">{row.typeLabel}</td>
+                      <td className="py-2.5 font-black text-[#0D2447] max-w-[180px] truncate">
+                        {row.name}
+                      </td>
+                      <td className="py-2.5 text-[11px] text-[#64748B]">{row.date}</td>
+                      <td className="py-2.5">
+                        <StatusBadge status={row.status} />
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+        </div>
+
+        <div className="lg:col-span-5 rounded-3xl border border-[#E3EEF8] bg-white p-4 sm:p-5 shadow-[0_8px_24px_rgba(13,36,71,0.04)]">
+          <div className="flex items-center justify-between mb-3">
+            <h3 className="text-sm font-black text-[#0D2447]">
+              🍩 {isAr ? 'توزيع الشركاء حسب النوع' : 'Partners by Category'}
+            </h3>
+          </div>
+
+          <div className="flex items-center justify-around gap-4 py-2">
+            <div className="relative flex h-32 w-32 shrink-0 items-center justify-center">
+              <svg viewBox="0 0 110 110" className="h-full w-full -rotate-90">
+                <circle cx="55" cy="55" r="44" fill="none" stroke="#EEF4FA" strokeWidth="14" />
+                {donutRings.map((ring) => (
+                  <circle
+                    key={ring.label}
+                    cx="55"
+                    cy="55"
+                    r="44"
+                    fill="none"
+                    stroke={ring.color}
+                    strokeWidth="14"
+                    strokeDasharray={`${ring.dash} ${C - ring.dash}`}
+                    strokeDashoffset={ring.offset}
+                  />
+                ))}
+              </svg>
+              <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
+                <span className="text-xl font-black text-[#0D2447]">{totalProviders}</span>
+                <span className="text-[10px] font-bold text-[#64748B]">
+                  {isAr ? 'شريك' : 'Partners'}
+                </span>
+              </div>
+            </div>
+
+            <div className="space-y-2 text-xs">
+              {donutSegments.map((seg) => (
+                <div key={seg.label} className="flex items-center gap-2">
+                  <span
+                    className="h-2.5 w-2.5 rounded-full shrink-0"
+                    style={{ backgroundColor: seg.color }}
+                  />
+                  <span className="font-bold text-[#475569]">{seg.label}</span>
+                  <span className="font-mono text-[11px] font-black text-[#0D2447]">
+                    {seg.pct}%
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -469,7 +596,7 @@ export function AdminReportsTab({
             <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
               <p className="text-[11px] font-bold text-[#64748B]">الشركاء الموثقون</p>
               <p className="text-lg font-black text-[#0F172A] mt-0.5">
-                {kpis.active_providers || 5} شركات ومرشدين
+                {kpis.active_providers || 0} شركات ومرشدين
               </p>
             </div>
             <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
