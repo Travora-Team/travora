@@ -1,0 +1,1 @@
+[out:json][timeout:180];area["ISO3166-1"="EG"]["admin_level"="2"]->.eg;node["place"~"^(city|town)$"](area.eg);out tags center;

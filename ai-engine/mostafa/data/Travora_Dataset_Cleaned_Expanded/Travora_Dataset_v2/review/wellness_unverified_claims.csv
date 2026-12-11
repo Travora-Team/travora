@@ -1,0 +1,136 @@
+﻿place_id,field,reported_text,evidence_status,source_url,reviewed_by_clinician
+MT001,description,"A desert mountain near Siwa Oasis famous for hot sand-burial therapy, where patients are buried up to the neck in sand heated to around 50C for short sessions during summer.",unverified_source_claim,,false
+MT001,therapy_type,Hot Sand Burial,unverified_source_claim,,false
+MT001,treated_conditions,"Rheumatism, Arthritis, Chronic joint pain, Muscle pain",unverified_source_claim,,false
+MT001,historical_use,Traditional Siwan/Bedouin remedy used for generations,unverified_source_claim,,false
+MT001,safety_notes,Sand can reach very high temperatures in peak summer; hydration essential,unverified_source_claim,,false
+MT001,recommended_session_duration_min,15,unverified_source_claim,,false
+MT001,medical_supervision_available,"Limited/informal (local guides, no on-site clinic)",unverified_source_claim,,false
+MT001,water_temperature_c,45-50 (sand temp),unverified_source_claim,,false
+MT001,mineral_composition,"Fine desert sand, no water mineral content (dry heat therapy)",unverified_source_claim,,false
+MT002,description,"Natural sulfur/mineral springs and salt lakes around Siwa town, used for bathing, muscle relaxation and skin conditions.",unverified_source_claim,,false
+MT002,therapy_type,Mineral/Salt Water Bathing,unverified_source_claim,,false
+MT002,treated_conditions,"Skin conditions, Muscle relaxation, General wellness",unverified_source_claim,,false
+MT002,historical_use,Named after Cleopatra; used historically by locals for bathing,unverified_source_claim,,false
+MT002,safety_notes,Some springs unregulated; check water clarity before bathing,unverified_source_claim,,false
+MT002,recommended_session_duration_min,30,unverified_source_claim,,false
+MT002,medical_supervision_available,No,unverified_source_claim,,false
+MT002,water_temperature_c,25-30,unverified_source_claim,,false
+MT002,mineral_composition,"Sulfur, high salinity",unverified_source_claim,,false
+MT003,description,Hot springs in Bahariya Oasis; Bir Al-Ghaba is used for relaxing baths while the sulfur-rich 'Eyebath' spring is traditionally used for eye ailments.,unverified_source_claim,,false
+MT003,therapy_type,Sulfur Hot Spring,unverified_source_claim,,false
+MT003,treated_conditions,"Muscle/joint relaxation, Eye ailments (Eyebath spring)",unverified_source_claim,,false
+MT003,historical_use,Traditional local bathing site,unverified_source_claim,,false
+MT003,safety_notes,Rudimentary facilities; verify hygiene/water source,unverified_source_claim,,false
+MT003,recommended_session_duration_min,30,unverified_source_claim,,false
+MT003,medical_supervision_available,No,unverified_source_claim,,false
+MT003,water_temperature_c,30-35,unverified_source_claim,,false
+MT003,mineral_composition,Sulfur,unverified_source_claim,,false
+MT004,description,A self-flowing sulfurous hot spring developed into an open-air jacuzzi-style pool in the desert near Farafra.,unverified_source_claim,,false
+MT004,therapy_type,Sulfur Hot Spring,unverified_source_claim,,false
+MT004,treated_conditions,"Joint pain, Muscle relaxation",unverified_source_claim,,false
+MT004,historical_use,Long-used informal bathing site for locals and desert travelers,unverified_source_claim,,false
+MT004,safety_notes,"No supervision; remote location, arrange transport in advance",unverified_source_claim,,false
+MT004,recommended_session_duration_min,30,unverified_source_claim,,false
+MT004,medical_supervision_available,No,unverified_source_claim,,false
+MT004,water_temperature_c,24,unverified_source_claim,,false
+MT004,mineral_composition,Sulfur,unverified_source_claim,,false
+MT005,description,"Sulfur and mineral springs scattered around Kharga Oasis, traditionally used for rheumatic and skin conditions.",unverified_source_claim,,false
+MT005,therapy_type,Sulfur/Mineral Spring,unverified_source_claim,,false
+MT005,treated_conditions,"Rheumatism, Skin diseases",unverified_source_claim,,false
+MT005,historical_use,Traditional use by oasis communities,unverified_source_claim,,false
+MT005,safety_notes,Check current accessibility before travel,unverified_source_claim,,false
+MT005,recommended_session_duration_min,30,unverified_source_claim,,false
+MT005,medical_supervision_available,No,unverified_source_claim,,false
+MT005,water_temperature_c,25-30,unverified_source_claim,,false
+MT005,mineral_composition,"Sulfur, minerals",unverified_source_claim,,false
+MT006,description,"A Red Sea resort town globally known for its black, sulfur-rich sand and saline sea water, considered one of the best places worldwide for treating psoriasis and arthritis, aided by the dry, pollen-free air.",unverified_source_claim,,false
+MT006,therapy_type,Black Sand + Saline Sea Water,unverified_source_claim,,false
+MT006,treated_conditions,"Psoriasis, Arthritis, Respiratory conditions, Rheumatism",unverified_source_claim,,false
+MT006,historical_use,Established medical tourism hub since the 20th century,unverified_source_claim,,false
+MT006,safety_notes,Follow clinic guidance on sun/sand exposure duration,unverified_source_claim,,false
+MT006,recommended_session_duration_min,45,unverified_source_claim,,false
+MT006,medical_supervision_available,Yes (dermatology clinics/specialized centers in town),unverified_source_claim,,false
+MT006,water_temperature_c,N/A (ambient sea/sand),unverified_source_claim,,false
+MT006,mineral_composition,"Sulfur-rich black sand, high-salinity sea water",unverified_source_claim,,false
+MT007,description,"A Red Sea coastal town close to Cairo, known for hot mineral springs used to treat arthritis and joint/muscle pain, combined with a relaxed beach resort setting.",unverified_source_claim,,false
+MT007,therapy_type,Hot Mineral Spring,unverified_source_claim,,false
+MT007,treated_conditions,"Arthritis, Joint pain, Muscular pain",unverified_source_claim,,false
+MT007,historical_use,Popular weekend retreat and therapeutic destination for Cairenes,unverified_source_claim,,false
+MT007,safety_notes,Generally safe; standard spa/pool precautions,unverified_source_claim,,false
+MT007,recommended_session_duration_min,30,unverified_source_claim,,false
+MT007,medical_supervision_available,"Limited (resort spa staff, not medical)",unverified_source_claim,,false
+MT007,water_temperature_c,35-40,unverified_source_claim,,false
+MT007,mineral_composition,Mineral-rich (sulfur present),unverified_source_claim,,false
+MT008,description,"Hot sulfur springs flowing from Mount Hammam Pharaoun on the Gulf of Suez, used for centuries to treat arthritis, skin disease and respiratory ailments.",unverified_source_claim,,false
+MT008,therapy_type,Sulfur Hot Spring,unverified_source_claim,,false
+MT008,treated_conditions,"Arthritis, Skin diseases, Respiratory ailments",unverified_source_claim,,false
+MT008,historical_use,Used since Pharaonic times per local tradition; long-standing folk remedy,unverified_source_claim,,false
+MT008,safety_notes,Water very hot at source; access only with local guide/boat,unverified_source_claim,,false
+MT008,recommended_session_duration_min,20,unverified_source_claim,,false
+MT008,medical_supervision_available,No,unverified_source_claim,,false
+MT008,water_temperature_c,"60-70 (at source, cooled before bathing)",unverified_source_claim,,false
+MT008,mineral_composition,High sulfur content,unverified_source_claim,,false
+MT009,description,"One of Egypt's oldest sulfur springs, located near the Sinai entrance, traditionally used for rheumatic conditions and skin ailments.",unverified_source_claim,,false
+MT009,therapy_type,Sulfur Hot Spring,unverified_source_claim,,false
+MT009,treated_conditions,"Rheumatism, Skin ailments",unverified_source_claim,,false
+MT009,historical_use,Associated with biblical tradition; long folk-medicine use,unverified_source_claim,,false
+MT009,safety_notes,Unregulated site; check current condition before visiting,unverified_source_claim,,false
+MT009,recommended_session_duration_min,20,unverified_source_claim,,false
+MT009,medical_supervision_available,No,unverified_source_claim,,false
+MT009,water_temperature_c,38,unverified_source_claim,,false
+MT009,mineral_composition,Sulfur,unverified_source_claim,,false
+MT010,description,"A district south of Cairo with natural sulfur springs and the Helwan Medical Center for Sulfur, Rheumatism and Natural Medicine, established in 1955, offering specialized rheumatism treatment.",unverified_source_claim,,false
+MT010,therapy_type,Sulfur Spring + Clinical Center,unverified_source_claim,,false
+MT010,treated_conditions,"Rheumatism, Pain relief, Skin conditions",unverified_source_claim,,false
+MT010,historical_use,Formal therapeutic use since 1955,unverified_source_claim,,false
+MT010,safety_notes,Follow center's medical guidance,unverified_source_claim,,false
+MT010,recommended_session_duration_min,30,unverified_source_claim,,false
+MT010,medical_supervision_available,"Yes (Helwan Medical Center, est. 1955)",unverified_source_claim,,false
+MT010,water_temperature_c,20-25,unverified_source_claim,,false
+MT010,mineral_composition,Sulfur,unverified_source_claim,,false
+MT011,description,"Mineral-rich springs in the Fayoum area used traditionally for skin and joint conditions, set within a garden/park setting.",unverified_source_claim,,false
+MT011,therapy_type,Mineral Spring,unverified_source_claim,,false
+MT011,treated_conditions,"Skin conditions, Joint pain",unverified_source_claim,,false
+MT011,historical_use,Local recreational and therapeutic use,unverified_source_claim,,false
+MT011,safety_notes,Standard pool hygiene precautions,unverified_source_claim,,false
+MT011,recommended_session_duration_min,30,unverified_source_claim,,false
+MT011,medical_supervision_available,No,unverified_source_claim,,false
+MT011,water_temperature_c,20-25,unverified_source_claim,,false
+MT011,mineral_composition,"Mineral-rich (iron, sulfur trace)",unverified_source_claim,,false
+MT012,description,"Aswan's dry, warm desert climate (not a spring) is recommended for respiratory and rheumatic patients, as low humidity reduces inflammation triggers; often combined with Nile-side relaxation and nearby ancient sites.",unverified_source_claim,,false
+MT012,therapy_type,Dry Climate Therapy,unverified_source_claim,,false
+MT012,treated_conditions,"Respiratory conditions, Rheumatism",unverified_source_claim,,false
+MT012,historical_use,Long-recognized recuperative climate destination,unverified_source_claim,,false
+MT012,safety_notes,Stay hydrated; very hot in summer months,unverified_source_claim,,false
+MT012,recommended_session_duration_min,N/A (extended stay recommended),unverified_source_claim,,false
+MT012,medical_supervision_available,No dedicated clinic; general hospitals available in city,unverified_source_claim,,false
+MT012,water_temperature_c,,unverified_source_claim,,false
+MT012,mineral_composition,"N/A (climatic, not water-based)",unverified_source_claim,,false
+MT013,description,"Natural sulfur and mineral hot springs scattered around Dakhla Oasis (near Mut town), similar in character to the springs of neighboring Kharga Oasis, traditionally used by locals for rheumatism and skin conditions.",unverified_source_claim,,false
+MT013,therapy_type,Sulfur/Mineral Spring,unverified_source_claim,,false
+MT013,treated_conditions,"Rheumatism, Skin diseases, Joint pain",unverified_source_claim,,false
+MT013,historical_use,"Traditional local bathing site, long-standing folk remedy",unverified_source_claim,,false
+MT013,safety_notes,Unregulated site; verify current condition and access before visiting,unverified_source_claim,,false
+MT013,recommended_session_duration_min,30,unverified_source_claim,,false
+MT013,medical_supervision_available,No,unverified_source_claim,,false
+MT013,water_temperature_c,30-40,unverified_source_claim,,false
+MT013,mineral_composition,"Sulfur, minerals",unverified_source_claim,,false
+MT014,description,"Man-made caves built from rock salt extracted from Siwa's salt lakes, used for halotherapy (salt-air inhalation therapy). Marsa Matrouh has more than one such cave (e.g., the Bedouin Village cave on Salloum Road and Salman's Salt Cave on the western Corniche).",unverified_source_claim,,false
+MT014,therapy_type,Salt Cave / Halotherapy,unverified_source_claim,,false
+MT014,treated_conditions,"Respiratory diseases, Allergies, Thyroid-related stress, Psychological stress/relaxation",unverified_source_claim,,false
+MT014,historical_use,"Modern concept (developed over the last ~15 years), inspired by Siwa's salt resources",unverified_source_claim,,false
+MT014,safety_notes,Low risk; standard indoor-wellness precautions,unverified_source_claim,,false
+MT014,recommended_session_duration_min,30,unverified_source_claim,,false
+MT014,medical_supervision_available,"No (wellness/tourism setting, not clinical)",unverified_source_claim,,false
+MT014,water_temperature_c,"N/A (dry air inhalation, no water)",unverified_source_claim,,false
+MT014,mineral_composition,Rock salt (halite) from Siwa salt lakes,unverified_source_claim,,false
+MT015,description,"A palm-shaded oasis in Tor Sinai city with 5 sulfur springs reaching about 37C, distinct from Ayun Musa in Ras Sedr. Studies note the springs' ability to treat skin diseases and rheumatism; the site spans about 628,000 sqm with over 2,000 fruiting palm trees, a domed bathhouse, swimming pools, and a beach area.",unverified_source_claim,,false
+MT015,therapy_type,Sulfur Hot Spring,unverified_source_claim,,false
+MT015,treated_conditions,"Skin diseases, Rheumatism, Back pain",unverified_source_claim,,false
+MT015,historical_use,Long-standing local/religious tradition (named after Prophet Moses); recently reopened for organized tourism,unverified_source_claim,,false
+MT015,safety_notes,Separate bathing hours for men and women in the domed spring bath,unverified_source_claim,,false
+MT015,recommended_session_duration_min,30,unverified_source_claim,,false
+MT015,medical_supervision_available,No (recreational bathhouse; a dedicated therapeutic activity center has been built but was not yet operational as of the latest reports),unverified_source_claim,,false
+MT015,water_temperature_c,37,unverified_source_claim,,false
+MT015,mineral_composition,Sulfur,unverified_source_claim,,false

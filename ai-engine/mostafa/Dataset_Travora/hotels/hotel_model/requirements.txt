@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+kmodes
+matplotlib
+seaborn
+joblib
+xgboost
+streamlit

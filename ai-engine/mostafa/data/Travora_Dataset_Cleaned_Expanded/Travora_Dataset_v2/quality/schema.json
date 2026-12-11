@@ -1,0 +1,603 @@
+{
+  "tables": {
+    "cleaned/attractions.csv": {
+      "rows": 120,
+      "columns": [
+        "place_id",
+        "place_name",
+        "category",
+        "city",
+        "latitude",
+        "longitude",
+        "description",
+        "explore_duration_min",
+        "opening_days_1",
+        "summer_opening_hours_day_shift",
+        "summer_opening_hours_night_shift",
+        "winter_opening_hours_day_shift",
+        "winter_opening_hours_night_shift",
+        "ramadan_opening_hours_day_shift",
+        "ramadan_opening_hours_night_shift",
+        "opening_days_2",
+        "opening_hours_day_shift",
+        "opening_hours_night_shift",
+        "foreigner_adult_price_egp",
+        "foreigner_student_price_egp",
+        "arab_adult_price_egp",
+        "arab_student_price_egp",
+        "egyptian_adult_price_egp",
+        "egyptian_student_price_egp",
+        "garage_car_price_egp",
+        "garage_bus_price_egp",
+        "garage_coaster_price_egp",
+        "garage_micro_bus_price_egp",
+        "free_entry_policy",
+        "inclusive_ticket_access",
+        "inclusive_ticket_foreigner_adult_price_egp",
+        "inclusive_ticket_foreigner_student_price_egp",
+        "inclusive_ticket_egyptian_arab_adult_price_egp",
+        "inclusive_ticket_egyptian_arab_student_price_egp",
+        "special_event_name",
+        "special_event_foreigner_adult_price_egp",
+        "special_event_foreigner_student_price_egp",
+        "special_event_egyptian_arab_adult_price_egp",
+        "special_event_egyptian_arab_student_price_egp",
+        "normalized_city",
+        "combined_text",
+        "category_raw",
+        "category_method",
+        "city_raw",
+        "normalized_city_raw",
+        "image_url_original",
+        "image_url",
+        "image_verification_status",
+        "source_dataset",
+        "source_file",
+        "source_url",
+        "processed_at",
+        "source_observed_at",
+        "last_verified_at",
+        "verification_status",
+        "city_verification_source"
+      ]
+    },
+    "cleaned/attraction_opening_hours.csv": {
+      "rows": 960,
+      "columns": [
+        "place_id",
+        "season",
+        "shift",
+        "days_of_week",
+        "status",
+        "opens_at",
+        "last_entry_at",
+        "closes_at",
+        "is_24_hours",
+        "time_zone",
+        "source_text",
+        "verified_at"
+      ]
+    },
+    "cleaned/attraction_prices.csv": {
+      "rows": 2160,
+      "columns": [
+        "place_id",
+        "price_field",
+        "amount_egp",
+        "reported_amount_egp",
+        "status",
+        "verified_at"
+      ]
+    },
+    "cleaned/hotels.csv": {
+      "rows": 712,
+      "columns": [
+        "url",
+        "hotel_id",
+        "title",
+        "location",
+        "country",
+        "city",
+        "min_egp_price_per_night",
+        "max_egp_price_per_night",
+        "metro_railway_access",
+        "images",
+        "number_of_reviews",
+        "review_score",
+        "description",
+        "property_highlights",
+        "most_popular_facilities",
+        "availability",
+        "manager_language_spoken",
+        "popular_facilities",
+        "house_rules",
+        "latitude",
+        "longitude",
+        "metro_railway_access_status",
+        "popular_facilities_status",
+        "manager_language_spoken_status",
+        "property_highlights_is_derived",
+        "reported_review_score",
+        "is_rated",
+        "price_status",
+        "price_currency",
+        "price_as_of",
+        "city_raw",
+        "image_verification_status",
+        "source_dataset",
+        "source_file",
+        "source_url",
+        "processed_at",
+        "source_observed_at",
+        "last_verified_at",
+        "verification_status"
+      ]
+    },
+    "cleaned/recipes.csv": {
+      "rows": 68,
+      "columns": [
+        "recipe_id",
+        "title",
+        "description",
+        "ingredients",
+        "instructions",
+        "serving_suggestions",
+        "categories",
+        "min_price_egp",
+        "max_price_egp",
+        "image_url",
+        "title_original",
+        "image_url_original",
+        "categories_original",
+        "category_group",
+        "category_group_method",
+        "reported_vegan_tag",
+        "dietary_safety_verified",
+        "price_status",
+        "price_as_of",
+        "image_verification_status",
+        "serving_suggestions_origin",
+        "source_dataset",
+        "source_file",
+        "source_url",
+        "processed_at",
+        "source_observed_at",
+        "last_verified_at",
+        "verification_status"
+      ]
+    },
+    "cleaned/restaurants.csv": {
+      "rows": 1016,
+      "columns": [
+        "restaurant_id",
+        "name",
+        "category",
+        "city",
+        "area",
+        "longitude",
+        "latitude",
+        "image_url",
+        "min_price_egp",
+        "max_price_egp",
+        "category_original",
+        "branch_group_id",
+        "branch_identity_status",
+        "brand_group_id",
+        "price_status",
+        "price_as_of",
+        "image_verification_status",
+        "source_dataset",
+        "source_file",
+        "source_url",
+        "processed_at",
+        "source_observed_at",
+        "last_verified_at",
+        "verification_status"
+      ]
+    },
+    "review/religious_unverified_attributes.csv": {
+      "rows": 9544,
+      "columns": [
+        "site_id",
+        "field",
+        "reported_value",
+        "status"
+      ]
+    },
+    "examples/supplied_user_profiles_normalized.csv": {
+      "rows": 100,
+      "columns": [
+        "user_id",
+        "preferred_religion",
+        "interest_type",
+        "max_visit_duration_min",
+        "preferred_region",
+        "pilgrimage_interest",
+        "preferred_religion_original",
+        "religion_filter_mode",
+        "interests",
+        "region_filter_mode",
+        "profile_origin",
+        "use_as_real_training_feedback"
+      ]
+    },
+    "cleaned/wellness_places.csv": {
+      "rows": 15,
+      "columns": [
+        "place_id",
+        "place_name_ar",
+        "place_name_en",
+        "category",
+        "city",
+        "governorate",
+        "latitude",
+        "longitude",
+        "description",
+        "best_visit_season",
+        "nearest_airport",
+        "distance_from_cairo_km",
+        "nearby_attractions",
+        "facilities_available",
+        "image_url",
+        "category_original",
+        "reported_temperature_min_c",
+        "reported_temperature_max_c",
+        "temperature_medium",
+        "temperature_context",
+        "temperature_status",
+        "reported_session_duration_min",
+        "session_duration_status",
+        "explore_duration_min",
+        "visit_duration_context",
+        "reported_medical_supervision",
+        "medical_supervision_verified",
+        "entry_price_context",
+        "entry_min_price_egp",
+        "entry_max_price_egp",
+        "price_status",
+        "health_claims_in_separate_review_file",
+        "clinical_recommendations_allowed",
+        "entity_scope",
+        "image_verification_status",
+        "source_dataset",
+        "source_file",
+        "source_url",
+        "processed_at",
+        "source_observed_at",
+        "last_verified_at",
+        "verification_status"
+      ]
+    },
+    "review/wellness_unverified_claims.csv": {
+      "rows": 135,
+      "columns": [
+        "place_id",
+        "field",
+        "reported_text",
+        "evidence_status",
+        "source_url",
+        "reviewed_by_clinician"
+      ]
+    },
+    "expanded/osm_places.csv": {
+      "rows": 10287,
+      "columns": [
+        "record_id",
+        "osm_type",
+        "osm_id",
+        "name",
+        "name_ar",
+        "name_en",
+        "entity_type",
+        "category",
+        "category_method",
+        "latitude",
+        "longitude",
+        "coordinate_method",
+        "city",
+        "address",
+        "country_code",
+        "country_selection_method",
+        "description",
+        "cuisines",
+        "opening_hours_osm",
+        "wheelchair",
+        "access",
+        "religion",
+        "denomination",
+        "fee",
+        "charge_text",
+        "website",
+        "wikidata_id",
+        "wikipedia",
+        "image_reference",
+        "stars_reported",
+        "source_url",
+        "source_dataset",
+        "source_license",
+        "source_snapshot_at",
+        "retrieved_at",
+        "last_verified_at",
+        "verification_status",
+        "raw_tags"
+      ]
+    },
+    "review/osm_excluded_records.csv": {
+      "rows": 20708,
+      "columns": [
+        "record_id",
+        "name",
+        "reason_codes",
+        "source_url"
+      ]
+    },
+    "expanded/egypt_localities.csv": {
+      "rows": 244,
+      "columns": [
+        "locality_id",
+        "name",
+        "name_ar",
+        "name_en",
+        "type",
+        "latitude",
+        "longitude",
+        "source_url",
+        "source_snapshot_at"
+      ]
+    },
+    "cleaned/religious_sites.csv": {
+      "rows": 1193,
+      "columns": [
+        "site_id",
+        "site_name",
+        "religion",
+        "denomination",
+        "site_type",
+        "latitude",
+        "longitude",
+        "historical_significance",
+        "pilgrimage_site",
+        "architectural_style",
+        "region",
+        "avg_visit_duration_min",
+        "best_time_to_visit",
+        "entrance_fee_type",
+        "accessibility_friendly",
+        "site_name_original",
+        "religion_original",
+        "site_type_original",
+        "religion_status",
+        "region_status",
+        "source_dataset",
+        "source_file",
+        "source_url",
+        "processed_at",
+        "source_observed_at",
+        "last_verified_at",
+        "verification_status",
+        "original_source",
+        "matched_osm_record_id",
+        "accessibility_source"
+      ]
+    },
+    "catalog/places.csv": {
+      "rows": 12710,
+      "columns": [
+        "item_id",
+        "name",
+        "name_ar",
+        "name_en",
+        "entity_type",
+        "category",
+        "city",
+        "latitude",
+        "longitude",
+        "description",
+        "source_dataset",
+        "source_url",
+        "source_snapshot_at",
+        "last_verified_at",
+        "verification_status",
+        "use_for_content_recommendation",
+        "exclusion_reason",
+        "source_record_ids",
+        "cuisines",
+        "opening_hours_osm",
+        "access",
+        "wheelchair",
+        "record_granularity",
+        "nearest_locality_id",
+        "nearest_locality",
+        "nearest_locality_distance_km",
+        "nearest_locality_method",
+        "retrieved_or_processed_at",
+        "entity_group_id",
+        "name_aliases",
+        "alias_source_urls",
+        "name_alias_method",
+        "possible_duplicate_count",
+        "is_group_representative",
+        "split_group_id",
+        "content_text",
+        "brand_group_id",
+        "religion",
+        "coordinate_method",
+        "wikidata_id"
+      ]
+    },
+    "catalog/source_record_links.csv": {
+      "rows": 633,
+      "columns": [
+        "source_record_id",
+        "canonical_item_id",
+        "match_method"
+      ]
+    },
+    "review/possible_duplicate_entities.csv": {
+      "rows": 1617,
+      "columns": [
+        "item_id_a",
+        "item_id_b",
+        "reason",
+        "distance_m",
+        "action"
+      ]
+    },
+    "model_input/places_content.csv": {
+      "rows": 10715,
+      "columns": [
+        "item_id",
+        "entity_group_id",
+        "split_group_id",
+        "name",
+        "name_ar",
+        "name_en",
+        "name_aliases",
+        "alias_source_urls",
+        "entity_type",
+        "category",
+        "city",
+        "nearest_locality",
+        "nearest_locality_distance_km",
+        "latitude",
+        "longitude",
+        "content_text",
+        "source_url",
+        "source_dataset"
+      ]
+    },
+    "feedback/users.csv": {
+      "rows": 0,
+      "columns": [
+        "user_id",
+        "consented_at",
+        "interests_json",
+        "preferred_language",
+        "preferred_cities_json"
+      ]
+    },
+    "feedback/interactions.csv": {
+      "rows": 0,
+      "columns": [
+        "interaction_id",
+        "user_id",
+        "item_id",
+        "event_type",
+        "event_at",
+        "rating_1_to_5",
+        "context_id",
+        "consent_recorded"
+      ]
+    },
+    "feedback/trip_requests.csv": {
+      "rows": 0,
+      "columns": [
+        "context_id",
+        "user_id",
+        "city",
+        "start_date",
+        "days",
+        "budget_egp",
+        "interests_json",
+        "party_size"
+      ]
+    },
+    "feedback/relevance_judgments.csv": {
+      "rows": 0,
+      "columns": [
+        "query_id",
+        "user_id",
+        "query_text",
+        "item_id",
+        "relevance_0_to_3",
+        "rated_at",
+        "consent_recorded"
+      ]
+    },
+    "quality/input_inventory.csv": {
+      "rows": 4,
+      "columns": [
+        "file",
+        "encoding",
+        "physical_data_rows",
+        "nonempty_records",
+        "empty_rows",
+        "sha256",
+        "handling"
+      ]
+    },
+    "quality/field_changes.csv": {
+      "rows": 23748,
+      "columns": [
+        "table",
+        "record_id",
+        "field",
+        "old_value",
+        "new_value",
+        "reason"
+      ]
+    },
+    "review/issues.csv": {
+      "rows": 1145,
+      "columns": [
+        "table",
+        "record_id",
+        "field",
+        "code",
+        "severity",
+        "detail"
+      ]
+    }
+  },
+  "json_columns": {
+    "cleaned/attractions.csv": [
+      "opening_days_1",
+      "opening_days_2"
+    ],
+    "cleaned/attraction_opening_hours.csv": [
+      "days_of_week"
+    ],
+    "cleaned/hotels.csv": [
+      "availability",
+      "house_rules",
+      "images",
+      "manager_language_spoken",
+      "most_popular_facilities",
+      "popular_facilities"
+    ],
+    "cleaned/recipes.csv": [
+      "categories",
+      "ingredients",
+      "instructions",
+      "serving_suggestions"
+    ],
+    "examples/supplied_user_profiles_normalized.csv": [
+      "interests"
+    ],
+    "expanded/osm_places.csv": [
+      "cuisines",
+      "raw_tags"
+    ],
+    "review/osm_excluded_records.csv": [
+      "reason_codes"
+    ],
+    "catalog/places.csv": [
+      "alias_source_urls",
+      "cuisines",
+      "name_aliases",
+      "source_record_ids"
+    ],
+    "model_input/places_content.csv": [
+      "alias_source_urls",
+      "name_aliases"
+    ],
+    "quality/field_changes.csv": [
+      "new_value",
+      "old_value"
+    ]
+  },
+  "csv_null_representation": "empty cell; not numeric zero",
+  "boolean_representation": "true/false/empty",
+  "text_encoding": "UTF-8 with BOM for CSV; UTF-8 JSON",
+  "time_zone_for_attraction_hours": "Africa/Cairo"
+}

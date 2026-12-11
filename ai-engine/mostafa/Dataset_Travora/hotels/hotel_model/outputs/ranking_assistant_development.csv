@@ -1,0 +1,5 @@
+setting,ndcg_at_5,precision_at_5,reviewer_type
+current,0.7792238842864138,0.72,assistant
+rating_priority,0.7774132824537721,0.74,assistant
+price_priority,0.755090411368387,0.7,assistant
+text_priority,0.8117165927036698,0.76,assistant

@@ -1,0 +1,1669 @@
+hotel_id,hotel_title,city,room_type,bed_configuration,max_guests,has_king_bed,has_queen_bed,has_full_bed,has_twin_bed,has_sofa_bed,has_bunk_bed,private_bathroom_reported,shared_bathroom_reported,balcony_reported,sea_view_reported
+259689,The Australian Hostel,Cairo,Single Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+259689,The Australian Hostel,Cairo,Double Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+259689,The Australian Hostel,Cairo,Triple Room with Shared Bathroom,3 twin beds,3,0,0,0,1,0,0,0,1,0,0
+259689,The Australian Hostel,Cairo,Double or Twin Room with Private Bathroom,1 full bed,2,0,0,1,0,0,0,1,0,0,0
+259689,The Australian Hostel,Cairo,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+259689,The Australian Hostel,Cairo,Standard Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+259689,The Australian Hostel,Cairo,Quadruple Room with Bathroom,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+259689,The Australian Hostel,Cairo,Deluxe Double or Twin Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+259689,The Australian Hostel,Cairo,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+259689,The Australian Hostel,Cairo,Deluxe Quadruple Room,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+259689,The Australian Hostel,Cairo,Bed in 6-Bed Mixed Dormitory Room (Non Egyptian & Arab Nationals),1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15050550,Large Studio Beach & Pool Hurghada - Wifi,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+4480265,One Bedroom Chalet managed by Lilly Homes,Hurghada,Vacation Home,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+8225093,Sodic Westown Residence 2,6th of October,Apartment with Balcony,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,1,0
+8225093,Sodic Westown Residence 2,6th of October,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+8225093,Sodic Westown Residence 2,6th of October,Superior Studio,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+14858011,The 1BDR Layover Lounge w Jacuzzi 5min to CAI Airport,Cairo,Apartment,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+13795027,Hotel Suite In Jazz Sharm Dreams Vacation,Sharm El Sheikh,Suite with Garden View,1 full bed | 2 sofa beds,5,0,0,1,0,1,0,0,0,0,0
+11023659,Cordial & Cozy 1 BDR G Cribs,Hurghada,Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13585237,Amazing 2BR Apartment - Perfect for Work or Leisure,Cairo,Two-Bedroom Apartment with Balcony,1 full bed | 2 twin beds,5,0,0,1,1,0,0,0,0,1,0
+9349291,Proper & Plush 1 BDR Mangroovy Free Pool & Beach Access,Hurghada,Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+12144890,hacienda bay chalet with private pool,El Alamein,Three-Bedroom House,"1 full bed, 1 sofa bed | 2 twin beds | 2 twin beds",6,0,0,1,1,1,0,0,0,0,0
+10959652,Gcribs Elgouna,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+13708167,Stylish 3BR in Dokki - Fully furnished & equipped,Cairo,Three-Bedroom Premium Apartment with Balcony,1 queen bed | 2 twin beds | 2 twin beds,6,0,1,0,1,0,0,0,0,1,0
+12900846,Private Villa With Pool Near Sphinx airport,Giza,Villa with Private Pool,2 full beds | 2 full beds | 2 full beds | 2 twin beds | 2 full beds | 2 full beds | 2 full beds | 2 sofa beds,12,0,0,1,1,1,0,0,0,0,0
+12570420,Princess Resort 318 A,Hurghada,One-Bedroom Apartment,1 full bed | 2 sofa beds,3,0,0,1,0,1,0,0,0,0,0
+12613361,Heart of Zamalek,Cairo,Apartment,1 king bed | 4 twin beds,7,1,0,0,1,0,0,0,0,0,0
+12959919,Private Secured Studio Near Pyramids Street,Giza,One-Bedroom Apartment,2 twin beds | 3 sofa beds,3,0,0,0,1,1,0,0,0,0,0
+9315999,Gardenia Hotel,Cairo,Deluxe Room (2 Adults + 1 Child),"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+9315999,Gardenia Hotel,Cairo,Economy Double Room,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+9315999,Gardenia Hotel,Cairo,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+9315999,Gardenia Hotel,Cairo,Double Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+237821,Sindbad Club,Hurghada,Wellness Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Honeymoon Package at Deluxe Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Premium Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Superior Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Premium Family Room One-bedroom,"1 twin bed, 1 king bed",5,1,0,0,1,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Superior Family Room One Bedroom,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Deluxe Family One-Bedroom,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Superior Family Suite with Two Bedrooms,1 queen bed | 2 full beds,7,0,1,1,0,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Premium Family Suite Two Bedroom,1 queen bed | 2 twin beds,7,0,1,0,1,0,0,0,0,0,0
+237821,Sindbad Club,Hurghada,Deluxe Family Suite Two Bedroom,1 queen bed | 2 full beds | 1 sofa bed,7,0,1,1,0,1,0,0,0,0,0
+13144878,Old Boutique Palace Accomodation in Cairo R#6789Flat,Cairo,Double Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+13144878,Old Boutique Palace Accomodation in Cairo R#6789Flat,Cairo,Triple Room with Private Bathroom,1 bunk bed,3,0,0,0,0,0,1,1,0,0,0
+13144878,Old Boutique Palace Accomodation in Cairo R#6789Flat,Cairo,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+11430205,"EG-A-1102 Spacious 3-room apartment, Nasr City",Cairo,Three-Bedroom Apartment,2 twin beds | 1 king bed | 1 king bed | 8 sofa beds,6,1,0,0,1,1,0,0,0,0,0
+14389829,Livingville East Aparthotel,Cairo,Standard Studio,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+14389829,Livingville East Aparthotel,Cairo,One-Bedroom Apartment with Garden View,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+14389829,Livingville East Aparthotel,Cairo,Two-Bedroom Deluxe Apartment with Balcony,1 queen bed | 1 queen bed,6,0,1,0,0,0,0,0,0,1,0
+8578003,Super luxurious villa with large landscape areas,Cairo,Villa,"1 king bed | 1 queen bed | 1 queen bed | 1 twin bed, 2 full beds | 5 twin beds | 1 sofa bed | 1 sofa bed | 1 sofa bed | 1 sofa bed | 1 sofa bed",16,1,1,1,1,1,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Capital Apartment, 2 Bedroom Apartment, The Nile view","2 full beds, 1 king bed",4,1,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Superior, City View, Guest room, 1 King",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Royal Suite, 2 Bedroom Larger Suite, The Nile view",2 king beds,4,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"St. Regis Suite, 1 Bedroom Larger Suite, 1 King, River view",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Deluxe Partial Nile View, Guest room, 1 King",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,Two-Bedroom Sky Apartment with Nile View,"1 king bed, 1 queen bed",4,1,1,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Metropolitan Suite, 1 Bedroom Suite, 1 King, Partial Nile View",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"St.Regis Apartment, 3 Bedroom Apartment, The Nile view","2 full beds, 2 king beds",6,1,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Astor Nile View, Guest room, 1 King",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"City Apartment, 3 Bedroom Apartment, City view","2 full beds, 2 king beds",6,1,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Sky Apartment, 3 Bedroom Apartment, The Nile view","2 full beds, 2 king beds",6,1,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Deluxe Partial Nile View, Guest room, 2 Double",2 full beds,2,0,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Astor Suite, 1 Bedroom Suite, 1 King, Nile view",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Capital Apartment, 3 Bedroom Apartment, The Nile view","2 full beds, 2 king beds",6,1,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"St.Regis Apartment, 2 Bedroom Apartment, The Nile view",1 king bed | 2 full beds,4,1,0,1,0,0,0,0,0,0,0
+4411100,The St. Regis Cairo,Cairo,"Grand Deluxe, Larger Guest room, 1 King, Partial Nile view",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+3324026,Beach Front Chalet (For Families),Ain Sokhna,Chalet,2 full beds | 4 sofa beds,7,0,0,1,0,1,0,0,0,0,0
+14925991,Sheraton Pearl,Alexandria,Studio with Sea View,1 king bed,2,1,0,0,0,0,0,0,0,0,1
+8316272,Prime Select Sheraton,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+8316272,Prime Select Sheraton,Cairo,Standard Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+8316272,Prime Select Sheraton,Cairo,Deluxe Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+13814970,"Charming 4 room Apartment in Nasr City, Cairo",Cairo,Apartment,1 queen bed | 1 queen bed | 1 full bed | 1 sofa bed,6,0,1,1,0,1,0,0,0,0,0
+14983696,"3BR Stylish Apt Ensuite & Pvt Garden, New Cairo, Stone Residence",Cairo,Three-Bedroom Premium Apartment with Resort View,1 full bed | 2 twin beds | 1 twin bed | 1 sofa bed,5,0,0,1,1,1,0,0,0,0,0
+319097,Bel Air Azur Resort (Adults Only),Hurghada,Standard Double Room with Pool View,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+319097,Bel Air Azur Resort (Adults Only),Hurghada,Standard Triple Room with Pool View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+319097,Bel Air Azur Resort (Adults Only),Hurghada,Junior Suite,"1 twin bed, 2 full beds",3,0,0,1,1,0,0,0,0,0,0
+319097,Bel Air Azur Resort (Adults Only),Hurghada,Junior Suite (3 Adults),2 full beds,3,0,0,1,0,0,0,0,0,0,0
+319097,Bel Air Azur Resort (Adults Only),Hurghada,Economy Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12593042,Ultra-modern 3BR in Maadi Degla,Cairo,Three-Bedroom Apartment,1 king bed | 1 queen bed | 2 twin beds,6,1,1,0,1,0,0,0,0,0,0
+13702229,Aton Suites Luxor Resort East Bank Nile View,Luxor,Deluxe Suite,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+13702229,Aton Suites Luxor Resort East Bank Nile View,Luxor,Superior Suite,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+13702229,Aton Suites Luxor Resort East Bank Nile View,Luxor,Family Suite,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+14052380,22 by spacey #57 studio in Maadi,Cairo,Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+8030483,Hyde Park House Hotel,Alexandria,Deluxe Double Room with Balcony and Sea View,1 king bed,2,1,0,0,0,0,0,0,0,1,1
+8030483,Hyde Park House Hotel,Alexandria,Deluxe Triple Room with Sea View,3 full beds,3,0,0,1,0,0,0,0,0,0,1
+8030483,Hyde Park House Hotel,Alexandria,Deluxe Single Room with Sea View,1 twin bed,1,0,0,0,1,0,0,0,0,0,1
+16478,Dusit Thani LakeView Cairo,Cairo,Deluxe Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Deluxe Twin Room,1 twin bed,4,0,0,0,1,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Executive Suite,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Dusit Suite,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Deluxe Club Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Twin Club Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,One-Bedroom Apartment,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Deluxe Room with Direct Pool Access,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Twin Room with Direct Pool Access,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Special Offer - Deluxe Room - Egyptians and Residents Only,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Direct Pool Access Room - Egyptians and Residents Only,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Deluxe Club Room - Egyptians and Residents Only,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,One Bedroom Apartment - Egyptians And Residents only,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Executive Suite - Egyptians and Residents Only,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Dusit Suite - Egyptians And Residents Only,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Panoramic Suite,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Dusit Suite,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,One-Bedroom Apartment,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Executive Suite,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Honeymoon Package (2 Nights),1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Honeymoon Package (1 Night),1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+16478,Dusit Thani LakeView Cairo,Cairo,Deluxe Double Room,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+14418416,Zamalek cosy house,Cairo,Two-Bedroom Apartment,1 full bed | 1 twin bed,4,0,0,1,1,0,0,0,0,0,0
+7278449,Luxor Old Nile Hotel,Luxor,Deluxe Double Room,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+12855665,Jasmine Bliss 1,Cairo,Three-Bedroom Apartment,2 twin beds | 2 twin beds | 1 queen bed,6,0,1,0,1,0,0,0,0,0,0
+350841,Nile Valley Hotel,Luxor,Standard Single Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+350841,Nile Valley Hotel,Luxor,Standard Double or Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+350841,Nile Valley Hotel,Luxor,Standard Triple Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,Double or Twin Room with Lake View,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,King Room with Lake View,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,Family Room with Terrace,"2 bunk beds, 1 queen bed",6,0,1,0,0,0,1,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,Deluxe Double or Twin Room with Lake View,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,King Room with Lake View,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,Superior King Room,"1 king bed, 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+10769451,Ayujidda Nubian House,Aswan,Deluxe Double or Twin Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+10769451,Ayujidda Nubian House,Aswan,Double or Twin Room with Lake View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12893891,Almond Apartment,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+7108634,VESTA - Soma Bay Residence,Hurghada,Two-Bedroom Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+7108634,VESTA - Soma Bay Residence,Hurghada,Apartment - Ground Floor,1 king bed | 2 bunk beds,4,1,0,0,0,0,1,0,0,0,0
+15009703,Cairo Orginals Hostel,Cairo,Budget Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+15009703,Cairo Orginals Hostel,Cairo,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15009703,Cairo Orginals Hostel,Cairo,Budget Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+15009703,Cairo Orginals Hostel,Cairo,Budget Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+15009703,Cairo Orginals Hostel,Cairo,Bed in 4-Bed Female Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15009703,Cairo Orginals Hostel,Cairo,Bed in 4-Bed Male Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+13987630,Studio with a pool view,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+10019963,Sea View Heart Apartment (families only),Alexandria,Apartment,1 queen bed | 1 queen bed | 2 twin beds | 2 full beds,12,0,1,1,1,0,0,0,0,0,0
+13501935,Cozy 2 bedrooms apartment In Rehab City,Cairo,Two-Bedroom Apartment,2 twin beds | 1 king bed | 3 sofa beds,4,1,0,0,1,1,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Luxury Studio,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Deluxe Double Studio,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Luxury One-Bedroom Apartment,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Deluxe Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Superior Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 1 full bed,5,0,1,1,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Deluxe King Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Deluxe Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Superior Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Deluxe Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 1 queen bed,5,0,1,0,1,0,0,0,0,0,0
+771920,Dream Royal Residence,Cairo,Studio with Garden View,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10024401,Nabeel Homes - Seaview Building - 3 Units in Saba Pasha,Alexandria,Two-Bedroom Apartment with Balcony and Sea View,1 queen bed | 3 twin beds | 2 sofa beds,7,0,1,0,1,1,0,0,0,1,1
+10024401,Nabeel Homes - Seaview Building - 3 Units in Saba Pasha,Alexandria,Two-Bedroom Apartment with Balcony and Sea View,1 queen bed | 2 twin beds | 2 sofa beds,6,0,1,0,1,1,0,0,0,1,1
+10024401,Nabeel Homes - Seaview Building - 3 Units in Saba Pasha,Alexandria,Two-Bedroom Apartment with Balcony and Sea View,1 king bed | 3 twin beds | 3 sofa beds,8,1,0,0,1,1,0,0,0,1,1
+14126910,Private Garden Studio Wi-Fi and Beach Access,Hurghada,Studio Apartment with King Bed,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12487760,Elegant luxury app auc avenue New cairo,Cairo,Three-Bedroom Apartment,1 queen bed | 1 twin bed | 1 queen bed,5,0,1,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Deluxe Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+11389278,Holy Sheet Plus,Cairo,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Deluxe Quadruple Room,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Two-Bedroom Suite,1 king bed | 2 twin beds,5,1,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Twin Room with Balcony,2 twin beds,3,0,0,0,1,0,0,0,0,1,0
+11389278,Holy Sheet Plus,Cairo,Triple Room with Balcony,3 twin beds,3,0,0,0,1,0,0,0,0,1,0
+11389278,Holy Sheet Plus,Cairo,Deluxe King Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Double Room with Terrace,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Twin Room with City View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Family Room with Terrace,"2 twin beds, 1 king bed",5,1,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,One-Bedroom Suite,"2 twin beds, 1 king bed | 1 sofa bed",5,1,0,0,1,1,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Deluxe Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+11389278,Holy Sheet Plus,Cairo,Standard King Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+12975696,The Hospitable 2BDR Apt 5 min from CAI Airport,Cairo,Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+12561241,Apartment in Hurghada,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,5,0,1,0,1,1,0,0,0,0,0
+13215183,Tree house,Dahab,One-Bedroom House,1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,Penthouse Apartment,1 king bed | 1 sofa bed,2,1,0,0,0,1,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,One-Bedroom Premium Apartment,1 king bed | 1 sofa bed,2,1,0,0,0,1,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,One-Bedroom Deluxe Apartment,1 king bed | 1 sofa bed,2,1,0,0,0,1,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,One-Bedroom Superior Apartment,2 twin beds | 1 sofa bed,2,0,0,0,1,1,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,One-Bedroom Apartment with Terrace,1 king bed | 2 twin beds | 1 sofa bed,4,1,0,0,1,1,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,Studio,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12868101,Rhactus House San Stefano,Alexandria,Deluxe Studio,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+12736827,Luxurious private Getaway in Mangroovy,Hurghada,One-Bedroom Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10540725,"Buki-Gravity-Homes, App No2, amazing seaview apartment in 5 star hotel Gravity Sahl Hasheesh-FOR GUESTS WITH NONEGYPTIAN PASSPORTS",Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+10817712,Montana Hotel,Cairo,Deluxe Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10817712,Montana Hotel,Cairo,Single Room with Shared Bathroom,1 queen bed,1,0,1,0,0,0,0,0,1,0,0
+10817712,Montana Hotel,Cairo,Double or Twin Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+10817712,Montana Hotel,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+10817712,Montana Hotel,Cairo,Deluxe Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10817712,Montana Hotel,Cairo,Deluxe Family Suite,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+10817712,Montana Hotel,Cairo,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12749513,Domina Coral Bay Sultan,Sharm El Sheikh,Triple Room,"2 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+15264350,Scenic Suite with Giza Pyramids View,Giza,Suite with Mountain View,1 king bed | 1 sofa bed,2,1,0,0,0,1,0,0,0,0,0
+13008921,Golden Home,Hurghada,One-Bedroom Apartment,2 full beds | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Junior Suite with Nile View,"2 twin beds, 1 futon bed",3,0,0,0,1,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Executive Suite with Nile View,"1 king bed, 2 futon beds",4,1,0,0,0,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Infinity Suite with Temple and Nile View,"1 king bed, 1 futon bed",3,1,0,0,0,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Sunrise Suite,"1 king bed, 1 sofa bed",4,1,0,0,0,1,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Nile Suite,"1 king bed, 2 sofa beds",4,1,0,0,0,1,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Prestige Suite,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Cave Suite,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Deluxe Room with Nile View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Superior Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Double or Twin Room with View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8050659,Benben by Dhara Hotels - Adults Only,Aswan,Large Double Room,"1 king bed, 1 sofa bed",4,1,0,0,0,1,0,0,0,0,0
+15323948,Private Apartment Beside The Pyramids & The Grand Egyptian Museum,Giza,Two-Bedroom Apartment,"2 sofa beds, 1 queen bed | 2 sofa beds",6,0,1,0,0,1,0,0,0,0,0
+14978780,Sharm apartment hadaba,Sharm El Sheikh,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+15170189,Nahed's Palace,Cairo,Three-Bedroom Apartment,1 sofa bed | 1 queen bed | 1 sofa bed,6,0,1,0,0,1,0,0,0,0,0
+14752404,House for family only,Cairo,One-Bedroom Apartment,"2 full beds, 1 king bed, 1 queen bed | 1 sofa bed",5,1,1,1,0,1,0,0,0,0,0
+12028379,Marassi private villa,El Alamein,Villa,"2 full beds | 1 full bed, 1 bunk bed | 2 full beds | 1 king bed | 1 twin bed | 1 full bed | 1 sofa bed",14,1,0,1,1,1,1,0,0,0,0
+12621707,"Amazing one bedroom address beach hotel full sea view, El Alamein (updated prices 2025)",El Alamein,One-Bedroom Apartment,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+13281680,"3BR Apt with Excellent Location Near Waterway, Cairo (updated prices 2025)",Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+14250879,Alamin city,El Alamein,Three-Bedroom Apartment,2 full beds | 2 full beds | 2 full beds,7,0,0,1,0,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Family Double Room,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Double or Twin Room with View,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Double or Twin Room with City View,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+5262710,Pyramids Terrace INN,Giza,Apartment with Balcony,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,1,0
+14834512,Shamandora Nubian Guest House,Aswan,Deluxe Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14834512,Shamandora Nubian Guest House,Aswan,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10731211,"Comfy 3BR Standalone in Tawila, El Gouna. Lagoon & Pool access",Hurghada,Three-Bedroom Villa,"1 full bed | 1 full bed | 1 twin bed, 1 bunk bed",7,0,0,1,1,0,1,0,0,0,0
+9762036,Hurghada - Apartment - Sleeps 6 - Pool - Parking,Hurghada,Apartment,1 full bed | 1 full bed | 2 twin beds,6,0,0,1,1,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,Suite with Hot Tub,"1 twin bed, 2 queen beds",5,0,1,0,1,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,Deluxe Double Room with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+12510916,King Khafren Pyramids View Palace,Giza,Deluxe Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,Double Room with Mountain View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,Double Room with Spa Bath,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,King Room with Mountain View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,Twin Room with View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12510916,King Khafren Pyramids View Palace,Giza,Standard Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14823944,Stylish 2 Bedroom with City View,Cairo,Apartment,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+13802957,1108 . Spacious 3BR Apt. 2BA Near Airport - FREE AIRPORT PICKUP-,Cairo,Three-Bedroom Apartment,1 full bed | 2 twin beds | 2 twin beds,6,0,0,1,1,0,0,0,0,0,0
+13856831,22 by spacey #53 Studio in Maadi,Cairo,Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13652385,Giza Royale Apartment 3BR,Cairo,Three-Bedroom Apartment,1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+13114489,Cozy and central House in Cairo,Cairo,Two-Bedroom Apartment,1 king bed | 1 sofa bed,5,1,0,0,0,1,0,0,0,0,0
+2219748,Shady Hotel Luxor,Luxor,Deluxe Double or Twin Room with Pool Access,2 king beds,2,1,0,0,0,0,0,0,0,0,0
+2219748,Shady Hotel Luxor,Luxor,Basic Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+2219748,Shady Hotel Luxor,Luxor,Deluxe Room (2 Adults + 1 Child),2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+2219748,Shady Hotel Luxor,Luxor,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+2219748,Shady Hotel Luxor,Luxor,Triple Room with Pool View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+2219748,Shady Hotel Luxor,Luxor,Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+13146937,Breezy Pinnacle of New Cairo- 3BR,Cairo,Three-Bedroom Apartment,1 twin bed | 1 queen bed,5,0,1,0,1,0,0,0,0,0,0
+13146937,Breezy Pinnacle of New Cairo- 3BR,Cairo,One-Bedroom Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13577653,Cairo Hotel ???? ???????,Cairo,Economy Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+13577653,Cairo Hotel ???? ???????,Cairo,Comfort Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+13577653,Cairo Hotel ???? ???????,Cairo,Economy Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13577653,Cairo Hotel ???? ???????,Cairo,Standard Family Room,"3 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,0,0
+13577653,Cairo Hotel ???? ???????,Cairo,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13577653,Cairo Hotel ???? ???????,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12405985,Sama Apartment,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+14767503,Cairo Homes Maadi Nile View Family,Cairo,Four-Bedroom Apartment with Balcony,1 queen bed | 2 twin beds | 1 queen bed | 2 twin beds | 3 sofa beds,8,0,1,0,1,1,0,0,0,1,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Queen Room with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Superior Queen Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Queen Room with Garden View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Deluxe Double Room with Two Double Beds,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Deluxe Double or Twin Room with Garden View,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Deluxe Double or Twin Room with Mountain View,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Deluxe Double or Twin Room with City View,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Triple Room with Balcony,3 queen beds,6,0,1,0,0,0,0,0,0,1,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Triple Room with Garden View,3 queen beds,6,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Triple Room with Mountain View,3 queen beds,6,0,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Deluxe Family Room,"1 king bed, 4 queen beds",10,1,1,0,0,0,0,0,0,0,0
+14723330,Pyramids Sphinx VIEW INN Hotel,Giza,Family Studio,5 queen beds,10,0,1,0,0,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Main Building Superior Room – Garden View,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Main Building Superior Room – Sea View,1 full bed,3,0,0,1,0,0,0,0,0,0,1
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Dune Superior Room – Garden View,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Dune Superior Family Room Garden View,"2 twin beds, 1 full bed",7,0,0,1,1,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Main Building Superior Swim Up Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Lagoon Swim Up Suite,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Dune Superior Swim Up Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Dune Family Swim Up Room,"4 twin beds, 1 full bed, 1 sofa bed",7,0,0,1,1,1,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Lagoon Duplex Swim Up Suite,1 king bed,6,1,0,0,0,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Lagoon Suite,1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Main Building Family Room with Side Sea View,"2 twin beds, 1 full bed",6,0,0,1,1,0,0,0,0,0,1
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Junior Suite Swim Up,1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Main Building Family Room Garden View,"2 twin beds, 1 full bed",6,0,0,1,1,0,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Junior Suite Sea View,1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,1
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Lagoon Duplex Suite,2 twin beds | 1 full bed | 1 sofa bed,6,0,0,1,1,1,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Lagoon Villa,2 twin beds | 1 full bed | 1 sofa bed,6,0,0,1,1,1,0,0,0,0,0
+8393304,Xanadu Makadi Bay - High Class All Inclusive,Hurghada,Presidential Villa,2 twin beds | 1 full bed | 1 sofa bed,6,0,0,1,1,1,0,0,0,0,0
+14483927,Cozy one bedroom apartment in AquaPalms resort,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+14673200,Serene Studio with Pool & Garden,Cairo,One-Bedroom Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+10561558,Fox Camp (Moses Lodge),Cairo,Standard Twin Room with Mountain View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+2971389,Pharoah's Palace hotel,Cairo,Deluxe Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+2971389,Pharoah's Palace hotel,Cairo,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+2971389,Pharoah's Palace hotel,Cairo,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+3017692,Hamo Guest House,Aswan,Triple Room with Balcony,"1 twin bed, 1 queen bed",4,0,1,0,1,0,0,0,0,1,0
+3017692,Hamo Guest House,Aswan,Deluxe Double or Twin Room with Balcony,2 twin beds,3,0,0,0,1,0,0,0,0,1,0
+8105786,Sanafir Hotel - El Pacha Suites Sharm - Adults Only,Sharm El Sheikh,Junior Suite with Pool View,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,0
+8105786,Sanafir Hotel - El Pacha Suites Sharm - Adults Only,Sharm El Sheikh,Standard Double Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+8105786,Sanafir Hotel - El Pacha Suites Sharm - Adults Only,Sharm El Sheikh,Two-Bedroom Suite with Terrace,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+8105786,Sanafir Hotel - El Pacha Suites Sharm - Adults Only,Sharm El Sheikh,Superior Suite with Terrace,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+8105786,Sanafir Hotel - El Pacha Suites Sharm - Adults Only,Sharm El Sheikh,Suite with Terrace,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+8105786,Sanafir Hotel - El Pacha Suites Sharm - Adults Only,Sharm El Sheikh,Superior Suite with Terrace,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+13658754,Siwa Nostalgia Ecolodge,Siwa,Deluxe Double Room with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+13658754,Siwa Nostalgia Ecolodge,Siwa,Quadruple Room with Balcony,2 queen beds,4,0,1,0,0,0,0,0,0,1,0
+13658754,Siwa Nostalgia Ecolodge,Siwa,Triple Room with Balcony,3 twin beds,3,0,0,0,1,0,0,0,0,1,0
+13658754,Siwa Nostalgia Ecolodge,Siwa,Twin Room with Balcony,2 queen beds,4,0,1,0,0,0,0,0,0,1,0
+12748236,Zahabia Golden Beach Resort Down Town,Hurghada,King Suite with Sea View,1 king bed | 2 twin beds,5,1,0,0,1,0,0,0,0,0,1
+12748236,Zahabia Golden Beach Resort Down Town,Hurghada,Duplex Suite,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+12748236,Zahabia Golden Beach Resort Down Town,Hurghada,Deluxe Double Room,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+12748236,Zahabia Golden Beach Resort Down Town,Hurghada,Family Junior Suite,"2 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Standard Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Double Studio Room with Kitchenette,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Standard Suite,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Standard Triple Room,"1 twin bed, 2 full beds",3,0,0,1,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Studio Room with Kitchenette,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+251913,Swiss Inn Plaza Hotel,Cairo,Triple Studio Room with Kitchenette,"1 twin bed, 1 king bed",3,1,0,0,1,0,0,0,0,0,0
+13906008,Madinaty Premium apartment,Madinaty,Two-Bedroom Apartment,2 twin beds,6,0,0,0,1,0,0,0,0,0,0
+9349305,Modern & Mellow 1 BDR Mangroovy Free Beach & Pool Access,Hurghada,Apartment,"1 king bed, 1 sofa bed",4,1,0,0,0,1,0,0,0,0,0
+7074953,"Two-Bedroom Apartments at Palmyra Village Ain Sokhna ,Suez ,Egypt, Ain Sokhna (updated prices 2025)",Ain Sokhna,Two-Bedroom Apartment (6 Adults + 2 Children ),"1 twin bed, 1 queen bed",8,0,1,0,1,0,0,0,0,0,0
+7074953,"Two-Bedroom Apartments at Palmyra Village Ain Sokhna ,Suez ,Egypt, Ain Sokhna (updated prices 2025)",Ain Sokhna,Two-Bedroom Apartment (4 Adults + 2 Children ),1 full bed | 2 sofa beds | 2 sofa beds,6,0,0,1,0,1,0,0,0,0,0
+7074953,"Two-Bedroom Apartments at Palmyra Village Ain Sokhna ,Suez ,Egypt, Ain Sokhna (updated prices 2025)",Ain Sokhna,Two-Bedroom Apartment (5 Adults + 2 Children ),2 twin beds,7,0,0,0,1,0,0,0,0,0,0
+11857532,Old World Charm,Cairo,Two-Bedroom Apartment,1 full bed | 1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,0
+6513734,Retal View North Coast Aqua Park,El Alamein,Standard Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+6513734,Retal View North Coast Aqua Park,El Alamein,Deluxe Room With Sea View,2 twin beds,3,0,0,0,1,0,0,0,0,0,1
+6513734,Retal View North Coast Aqua Park,El Alamein,Superior Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+6513734,Retal View North Coast Aqua Park,El Alamein,Standard Suite,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+6513734,Retal View North Coast Aqua Park,El Alamein,Deluxe Double Room with Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12076065,Neama town,Sharm El Sheikh,One-Bedroom Apartment,"1 twin bed, 2 full beds, 1 queen bed | 3 sofa beds",10,0,1,1,1,1,0,0,0,0,0
+13984459,Cali Residence,Sharm El Sheikh,Two-Bedroom Apartment,2 twin beds | 2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+13836228,22 by Spacey #46 - Studio in Maadi,Cairo,Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+13605230,Modern Cozy 2BR Apartment in New Cairo,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+10466092,Holly,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Royal King Suite with Nile View and Club Millesime Access,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Deluxe Double Room with Two Double Beds and Nile View,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Luxury Double Room with Two Double Beds and Panoramic Nile View,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Classic Double Room with Two Double Beds,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Executive Double Room with Two Double Beds and Club Millesime Access,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Deluxe King Room with Nile View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Luxury King Room with Panoramic Nile View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Classic King Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Executive King Room with Club Millesime Access,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Opera Suite with Two Double Beds and River View - Club Milesime Access,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Opera King Suite with Nile View and Club Millesime Access,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Prestige King Suite with Nile View and Club Millesime Access,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+47685,Sofitel Cairo Downtown Nile,Cairo,Presidential King Suite with Nile View and Club Millesime Access,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+14461535,Las Alba Escape Side Beachview Comfort,Ras El Bar,Three-Bedroom Superior Apartment,1 queen bed | 1 queen bed | 1 twin bed,4,0,1,0,1,0,0,0,0,0,0
+11134252,DAHAB WORLD (ASALA),Dahab,Two-Bedroom Apartment,1 king bed | 1 full bed,4,1,0,1,0,0,0,0,0,0,0
+11134252,DAHAB WORLD (ASALA),Dahab,Two-Bedroom Apartment,1 queen bed | 1 twin bed,3,0,1,0,1,0,0,0,0,0,0
+11134252,DAHAB WORLD (ASALA),Dahab,Two-Bedroom Apartment,2 twin beds | 1 full bed,4,0,0,1,1,0,0,0,0,0,0
+11134252,DAHAB WORLD (ASALA),Dahab,Two-Bedroom Apartment,1 full bed | 1 bunk bed | 1 sofa bed,5,0,0,1,0,1,1,0,0,0,0
+1312318,Farida Apartments,Luxor,Two-Bedroom Apartment,2 twin beds | 2 full beds,4,0,0,1,1,0,0,0,0,0,0
+1312318,Farida Apartments,Luxor,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Junior Suite King,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Deluxe King Room,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Deluxe Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Junior Suite Twin,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Premium King View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Premium Twin View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16390,Steigenberger Golf Resort El Gouna,Hurghada,Steigenberger Suite,1 king bed | 2 sofa beds,4,1,0,0,0,1,0,0,0,0,0
+9218997,Comfortable apartment in front of the AUC and the spot mall,Cairo,Three-Bedroom Apartment,"2 twin beds, 1 full bed, 1 queen bed",5,0,1,1,1,0,0,0,0,0,0
+14673607,Hurgada El Gouna Mangroovy 1 bedroom with roof top,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+14428168,ROOF PYRAMIDS View,Giza,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+14428168,ROOF PYRAMIDS View,Giza,Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Superior Suite With Balcony Pyramids View,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Junior Suite with Balcony Pyramids View,1 king bed,1,1,0,0,0,0,0,0,0,1,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Standard Suite With Balcony Pyramids View,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Standard Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Deluxe Suite With Balcony Pyramids View,1 queen bed,3,0,1,0,0,0,0,0,0,1,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Luxury Suite With Balcony Pyramids View,1 king bed,3,1,0,0,0,0,0,0,0,1,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Deluxe Queen Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Superior Queen Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Superior Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Family Studio,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Superior Studio,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Superior Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13312407,Eyes Of Egypt Pyramids View Boutique Hotel,Giza,Deluxe Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+11867668,Opal apartment,Alexandria,Three-Bedroom Premium Apartment with Balcony,1 queen bed | 2 twin beds | 1 full bed | 1 sofa bed,6,0,1,1,1,1,0,0,0,1,0
+13913167,Lilyland Beach Resort & Waterpark,Hurghada,Standard Double Room,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+13913167,Lilyland Beach Resort & Waterpark,Hurghada,Suite with Pool View,1 queen bed | 2 sofa beds,4,0,1,0,0,1,0,0,0,0,0
+13913167,Lilyland Beach Resort & Waterpark,Hurghada,Deluxe Suite,1 queen bed | 2 sofa beds,4,0,1,0,0,1,0,0,0,0,0
+13913167,Lilyland Beach Resort & Waterpark,Hurghada,Superior Queen Room,"1 twin bed, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+9700278,Hur pyramids Hostel,Giza,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9700278,Hur pyramids Hostel,Giza,Queen Room with Two Queen Beds,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+9700278,Hur pyramids Hostel,Giza,Budget Triple Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9700278,Hur pyramids Hostel,Giza,Deluxe Double Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+9700278,Hur pyramids Hostel,Giza,Deluxe Double Room with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+9700278,Hur pyramids Hostel,Giza,Deluxe Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9700278,Hur pyramids Hostel,Giza,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Double or Twin Room with Garden View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Double or Twin Room with Pool View,1 twin bed,3,0,0,0,1,0,0,0,0,0,0
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Superior Double or Twin Room with Garden View,1 twin bed,4,0,0,0,1,0,0,0,0,0,0
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Superior Double or Twin Room with Pool View,"1 twin bed, 1 sofa bed",4,0,0,0,1,1,0,0,0,0,0
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Deluxe Double Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Deluxe Double Room with Sea View,2 twin beds,3,0,0,0,1,0,0,0,0,0,1
+9844804,Amarina Jannah Resort & Aqua Park Marsa Alam,Coraya Bay,Family Double Room,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+12949213,Carter Guesthouse Luxor 3,Luxor,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+13065383,SEQUOIA Pyramids View,Giza,Deluxe Double or Twin Room,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+13065383,SEQUOIA Pyramids View,Giza,Deluxe King Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13065383,SEQUOIA Pyramids View,Giza,Triple Room with Balcony,3 twin beds,3,0,0,0,1,0,0,0,0,1,0
+13065383,SEQUOIA Pyramids View,Giza,Family Room with Balcony,"3 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,1,0
+7301516,"4 Bedroom superior family villa with private pool, 5 min from beach Abu Talat",Alexandria,Standard Villa,1 full bed | 1 full bed | 1 full bed | 2 twin beds | 2 sofa beds,8,0,0,1,1,1,0,0,0,0,0
+12316101,falaki,Alexandria,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+10992718,New Lotus Hotel,Cairo,Deluxe Room (2 Adults + 1 Child),2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10992718,New Lotus Hotel,Cairo,Deluxe Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10992718,New Lotus Hotel,Cairo,Deluxe Family Suite,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+10992718,New Lotus Hotel,Cairo,Deluxe Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+10992718,New Lotus Hotel,Cairo,Deluxe Double or Twin Room with City View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10992718,New Lotus Hotel,Cairo,Deluxe Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+10992718,New Lotus Hotel,Cairo,Small Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15155197,Stunning 3 bd penthouse with private pool - El Gouna,El Gouna,Three-Bedroom Apartment,1 full bed,6,0,0,1,0,0,0,0,0,0,0
+15202202,H property,Alexandria,Two-Bedroom Apartment,"1 twin bed, 1 full bed | 1 twin bed, 1 full bed | 1 sofa bed",7,0,0,1,1,1,0,0,0,0,0
+10094035,Chic Seaview Studio + Private Roof - Nabq Bay,Sharm El Sheikh,One-Bedroom Apartment,"1 full bed, 1 sofa bed",3,0,0,1,0,1,0,0,0,0,0
+12477169,3BRS Charming Chalet 4-Min to Beach,Ain Sokhna,Three-Bedroom Chalet,1 queen bed | 1 twin bed | 1 twin bed,5,0,1,0,1,0,0,0,0,0,0
+10576763,Suite Elisir Domina Coral Bay,Sharm El Sheikh,Two-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+14997336,Thoth pyramids view hotel,Giza,Double Room with Mountain View,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+14997336,Thoth pyramids view hotel,Giza,Budget Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+14997336,Thoth pyramids view hotel,Giza,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+14997336,Thoth pyramids view hotel,Giza,Economy Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14997336,Thoth pyramids view hotel,Giza,Deluxe King Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+14997336,Thoth pyramids view hotel,Giza,Deluxe Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+12484191,Porto Said Tourist Resort Luxury Hotel Apartment no1,El-Manâkh,Chalet,"1 king bed, 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+13908892,Scandic Resort Hurghada A2M,Hurghada,One-Bedroom Apartment,"2 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+13022693,Pyramidskey home,Giza,Two-Bedroom Apartment with Garden View,2 twin beds | 1 full bed | 1 sofa bed,4,0,0,1,1,1,0,0,0,0,0
+12017537,2 room Appartement,Hurghada,Two-Bedroom Apartment,1 full bed | 1 full bed,3,0,0,1,0,0,0,0,0,0,0
+13808797,Apartment Aldau,Hurghada,One-Bedroom Apartment,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+12968524,Sun 3 Pyramids Inn,Giza,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12968524,Sun 3 Pyramids Inn,Giza,Deluxe Single Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+12968524,Sun 3 Pyramids Inn,Giza,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12968524,Sun 3 Pyramids Inn,Giza,Deluxe Family Room,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+12968524,Sun 3 Pyramids Inn,Giza,Double Room with Mountain View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12147925,Diar Al Rabwa Boho Loft,Sharm El Sheikh,One-Bedroom Apartment,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+12882784,Al Dora Residence Apartments,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+12882784,Al Dora Residence Apartments,Hurghada,Two-Bedroom Apartment,1 full bed | 1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,0
+12882784,Al Dora Residence Apartments,Hurghada,Three-Bedroom Apartment,1 full bed | 2 twin beds | 1 sofa bed,7,0,0,1,1,1,0,0,0,0,0
+12882784,Al Dora Residence Apartments,Hurghada,Villa with Sea View,1 queen bed | 1 queen bed | 2 full beds | 2 twin beds | 1 sofa bed,8,0,1,1,1,1,0,0,0,0,1
+9950289,Luxurious Apartment in Mivida with Pool/Gym Access,Cairo,Three-Bedroom Apartment,"4 twin beds, 1 full bed",6,0,0,1,1,0,0,0,0,0,0
+13182311,HF - residency,Luxor,Two-Bedroom Apartment,2 twin beds | 1 full bed | 1 sofa bed | 1 sofa bed,4,0,0,1,1,1,0,0,0,0,0
+11333964,Ocean Blue Apartment,Cairo,Three-Bedroom Apartment,1 king bed | 2 twin beds | 2 twin beds,6,1,0,0,1,0,0,0,0,0,0
+13920543,Mama Africa Camp,Luxor,Double Room with Shared Bathroom,1 queen bed,2,0,1,0,0,0,0,0,1,0,0
+13920543,Mama Africa Camp,Luxor,Family Room with Shared Bathroom,2 queen beds,4,0,1,0,0,0,0,0,1,0,0
+13094592,The 3BDR Avant-garde Residence 5 min to Airport,Cairo,Apartment,1 king bed | 1 queen bed | 1 full bed,6,1,1,1,0,0,0,0,0,0,0
+12808621,3BR Apt Breathtaking Nile View Maadi Nile Corniche,Cairo,Three-Bedroom Apartment,1 queen bed | 1 full bed | 2 twin beds,8,0,1,1,1,0,0,0,0,0,0
+7593547,Asmaa Rental Chalets Porto Matrouh for families,Marsa Matruh,One-Bedroom Chalet,2 full beds | 2 sofa beds,4,0,0,1,0,1,0,0,0,0,0
+7593547,Asmaa Rental Chalets Porto Matrouh for families,Marsa Matruh,Apartment - Ground Floor,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+14692129,Waves Studio La Hacienda,Ras Sedr,Studio Apartment with Balcony,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,1,0
+8171228,exceptional apartment,Cairo,Three-Bedroom Apartment,"4 twin beds, 1 queen bed",6,0,1,0,1,0,0,0,0,0,0
+13862777,Chill Vibes 3 BR Apartment in Rehab City New Cairo,Cairo,Three-Bedroom Apartment,2 twin beds,6,0,0,0,1,0,0,0,0,0,0
+434864,Philae Hotel Aswan,Aswan,Deluxe Double or Twin Room with River View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+434864,Philae Hotel Aswan,Aswan,Deluxe Triple Room with River View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+434864,Philae Hotel Aswan,Aswan,Family Room with City View,"3 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,0,0
+434864,Philae Hotel Aswan,Aswan,One-Bedroom Apartment (3 Adults),1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+434864,Philae Hotel Aswan,Aswan,Deluxe Double or Twin Room with City View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+434864,Philae Hotel Aswan,Aswan,Deluxe Quadruple Room,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+12405626,Nada Apartment,Cairo,Two-Bedroom Apartment,2 twin beds | 1 queen bed,4,0,1,0,1,0,0,0,0,0,0
+10712031,New fully furnished apartment in 6th of October city,Cairo,Two-Bedroom Apartment,2 twin beds | 3 twin beds,6,0,0,0,1,0,0,0,0,0,0
+9806201,Nubian King,Aswan,Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+9806201,Nubian King,Aswan,Triple Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+9806201,Nubian King,Aswan,Double or Twin Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+9837416,Helnan Hotel - Port Fouad,Port Said,Double or Twin Room with Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9837416,Helnan Hotel - Port Fouad,Port Said,Double or Twin Room with Swimming Pool Access,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9837416,Helnan Hotel - Port Fouad,Port Said,Twin Room with Extra Bed,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9837416,Helnan Hotel - Port Fouad,Port Said,Suite,1 king bed | 2 sofa beds,3,1,0,0,0,1,0,0,0,0,0
+14118248,Villa Kayan,Luxor,Two-Bedroom Villa,1 queen bed | 2 twin beds,7,0,1,0,1,0,0,0,0,0,0
+12121927,For Family Amwag chalet,El Alamein,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+10448591,Paradise Found,Luxor,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10448591,Paradise Found,Luxor,Single Bed in Dormitory Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10448591,Paradise Found,Luxor,Family Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+12190602,Apartment In new cairo rent now !,Cairo,Two-Bedroom Apartment,1 full bed | 1 twin bed,5,0,0,1,1,0,0,0,0,0,0
+11526684,Capital Apartment Madinaty,Madinaty,Two-Bedroom Apartment,1 queen bed | 2 twin beds,3,0,1,0,1,0,0,0,0,0,0
+10459194,Malak Guest House,Cairo,Studio with Garden View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10459194,Malak Guest House,Cairo,Triple Room with Garden View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10459194,Malak Guest House,Cairo,Deluxe Double Room (2 Adults + 1 Child),1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10459194,Malak Guest House,Cairo,Double Room with Terrace,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10459194,Malak Guest House,Cairo,Studio with Terrace,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+10459194,Malak Guest House,Cairo,Double Room with Patio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12406442,Juliana Beach Hurghada,Hurghada,One-Bedroom Apartment,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+14234838,Madares sweet home appartment,Hurghada,Two-Bedroom Apartment,1 full bed | 1 twin bed,7,0,0,1,1,0,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Junior Suite with Pool View,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Large Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Superior Twin Room,"2 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Standard Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Junior Suite with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Junior Suite with Pool View,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Deluxe Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12218399,Onyx Pyramids Boutique Hotel,Giza,Twin Room with Extra Bed,"2 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+13239934,Madinaty B6 in front of South Park Families or Singles Only No Couples,Madinaty,Three-Bedroom Apartment with Balcony,1 queen bed | 1 full bed | 2 full beds | 1 sofa bed,5,0,1,1,0,1,0,0,0,1,0
+11255525,"El Rehab, 3 BR Apt Garden view Sweet Homies",Cairo,Apartment with Garden View,1 queen bed | 2 twin beds | 1 queen bed | 1 sofa bed,7,0,1,0,1,1,0,0,0,0,0
+9031196,Azzam Guest House 1 families only,Fayoum,Three-Bedroom Apartment,"3 twin beds, 1 full bed, 1 king bed",6,1,0,1,1,0,0,0,0,0,0
+10274682,"Royal Ruby II Nile Cruise Every Monday 5 Days, 4 Nights From Luxor - Every Friday 4 Days, 3 Nights From Aswan",Luxor,Superior Cabin on Boat,"2 twin beds, 1 queen bed",2,0,1,0,1,0,0,0,0,0,0
+10274682,"Royal Ruby II Nile Cruise Every Monday 5 Days, 4 Nights From Luxor - Every Friday 4 Days, 3 Nights From Aswan",Luxor,Presidential Suite,"1 sofa bed, 1 queen bed | 1 sofa bed",3,0,1,0,0,1,0,0,0,0,0
+11285487,S-Tudio,Cairo,One-Bedroom Apartment,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+14477907,"Cairo Charm, ‘Ezbet `Abd el-?amîd (updated prices 2025)",Cairo,Two-Bedroom Apartment,1 king bed,5,1,0,0,0,0,0,0,0,0,0
+13788730,Authentic Stylish 2BDR in Zaitoun - By Kemetland,Cairo,Three-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+5538000,Sasha House,Cairo,Double or Twin Room with Mountain View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+5538000,Sasha House,Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 3 twin beds | 1 sofa bed,8,0,1,0,1,1,0,0,0,0,0
+5538000,Sasha House,Cairo,Studio,"1 full bed, 1 sofa bed",2,0,0,1,0,1,0,0,0,0,0
+5538000,Sasha House,Cairo,Deluxe Apartment,1 full bed | 2 sofa beds,4,0,0,1,0,1,0,0,0,0,0
+15140859,Viera Downtown apartment,Cairo,Three-Bedroom Apartment,"1 full bed, 1 king bed | 2 twin beds",6,1,0,1,1,0,0,0,0,0,0
+10254525,Hurghada Makadi Heights,Hurghada,Duplex Apartment,1 queen bed | 1 full bed | 1 sofa bed,6,0,1,1,0,1,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Double Room,"2 twin beds, 1 full bed, 1 king bed",2,1,0,1,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Double or Twin Room,"2 twin beds, 1 full bed",2,0,0,1,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Budget Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Apartment with Balcony,2 twin beds | 2 sofa beds,2,0,0,0,1,1,0,0,0,1,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Deluxe Double Room with Bath,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Queen Studio,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Large Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Deluxe Family Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Female Dormitory Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+8233799,One Love Guesthouse & Restaurant,Luxor,Budget Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9367659,Residence familiale à la meilleure place,Cairo,Apartment,1 king bed | 1 king bed | 1 full bed | 1 sofa bed | 1 sofa bed | 1 sofa bed | 1 sofa bed,5,1,0,1,0,1,0,0,0,0,0
+9980850,Andy Guest House Pyramids View,Giza,Deluxe Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+9980850,Andy Guest House Pyramids View,Giza,Deluxe Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+13017266,Sky view Jungle Resort,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+11207450,bosha,Hurghada,One-Bedroom Apartment,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Superior Double or Twin Room with Sea View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,1
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Family Room with Terrace,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Family Room with Sea View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,1
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Double or Twin Room with Sea View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,1
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Double or Twin Room with Garden View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Double or Twin Room with Pool View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Double or Twin Room with Partial Sea View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,1
+171407,Swisstouch Resort Marsa Alam,Coraya Bay,Junior Suite with Sea View,2 twin beds | 1 queen bed | 2 sofa beds,4,0,1,0,1,1,0,0,0,0,1
+10478376,New Panorama Palace,Cairo,Deluxe Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+10478376,New Panorama Palace,Cairo,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+10478376,New Panorama Palace,Cairo,Standard Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10478376,New Panorama Palace,Cairo,Standard Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10478376,New Panorama Palace,Cairo,Standard Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+10478376,New Panorama Palace,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+10478376,New Panorama Palace,Cairo,Single Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+10371993,La bonita compound for rent,Hurghada,One-Bedroom Apartment with Balcony and Water View,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,1,0
+11575075,Happy stay Pyramids inn,Giza,King Room with Balcony,2 full beds,2,0,0,1,0,0,0,0,0,1,0
+12179933,"Cozy 2bed & 2Bath Chalet in Marina 1, North Coast",El Alamein,Two-Bedroom Apartment,1 king bed | 1 full bed,6,1,0,1,0,0,0,0,0,0,0
+13361580,Apartment in a village,Cairo,One-Bedroom Apartment,"2 twin beds, 1 queen bed | 1 sofa bed",4,0,1,0,1,1,0,0,0,0,0
+6538077,Solider Dali,Hurghada,One-Bedroom Apartment,"1 full bed, 1 sofa bed",5,0,0,1,0,1,0,0,0,0,0
+14560156,Soul House,Aswan,Deluxe Queen Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Deluxe Double Room with Balcony,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+11236658,Rotana Pyramids View,Giza,Junior Suite,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Double Room with Mountain View,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Deluxe Double or Twin Room with City View,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Junior Suite with Mountain View,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Superior King Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Superior Quadruple Room,2 king beds,4,1,0,0,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11236658,Rotana Pyramids View,Giza,Double Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+8525284,Comfort Inn Pyramids Hotel,Giza,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+8525284,Comfort Inn Pyramids Hotel,Giza,Deluxe Double Room,"1 twin bed, 1 queen bed",2,0,1,0,1,0,0,0,0,0,0
+8525284,Comfort Inn Pyramids Hotel,Giza,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+8525284,Comfort Inn Pyramids Hotel,Giza,Deluxe Family Room,"3 twin beds, 1 king bed",5,1,0,0,1,0,0,0,0,0,0
+8525284,Comfort Inn Pyramids Hotel,Giza,Family Room with Mountain View,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+8525284,Comfort Inn Pyramids Hotel,Giza,Triple Room with Mountain View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+15173779,Premium Serviced Apartment at 4 Seasons Hotel Unit 15-30,Cairo,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15091470,Sea Breeze Apartment Sharm el-Sheikh,Sharm El Sheikh,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15085585,Sea View Chalet Dahab,Dahab,One-Bedroom Apartment,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+15005200,Avenue Alarab Residence,Cairo,One-Bedroom Apartment,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+15005200,Avenue Alarab Residence,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+15005200,Avenue Alarab Residence,Cairo,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 2 twin beds,7,0,1,0,1,0,0,0,0,0,0
+15082138,Luxury home at Mokatam heights,Cairo,Three-Bedroom Apartment,1 king bed | 1 sofa bed,5,1,0,0,0,1,0,0,0,0,0
+14884075,Lake View Residence Apartments New Cairo By O Residence,Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+14884075,Lake View Residence Apartments New Cairo By O Residence,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+13887002,"Almasrawya, 2 bed rooms apt, 4beds with garden near cairo Airport",Cairo,Two-Bedroom Apartment,3 twin beds | 1 full bed,5,0,0,1,1,0,0,0,0,0,0
+13598061,Aldau Heights,Hurghada,Studio Apartment with King Bed,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+12516457,Marassi Chalet 1 bedroom Greek,El Alamein,One-Bedroom House,2 twin beds | 1 sofa bed,4,0,0,0,1,1,0,0,0,0,0
+12518444,First Studios,Cairo,One-Bedroom Apartment,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+10035025,Celia Pyramids View inn,Giza,Double or Twin Room with City View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10035025,Celia Pyramids View inn,Giza,Double Room with Balcony,2 full beds,2,0,0,1,0,0,0,0,0,1,0
+10035025,Celia Pyramids View inn,Giza,Standard Double or Twin Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10035025,Celia Pyramids View inn,Giza,Deluxe Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10035025,Celia Pyramids View inn,Giza,Luxury Quadruple Room,2 king beds,4,1,0,0,0,0,0,0,0,0,0
+10035025,Celia Pyramids View inn,Giza,Deluxe Double Room with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+10035025,Celia Pyramids View inn,Giza,Deluxe Quadruple Room,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+13541285,"Unique Room Near To Airport, Nasr City",Cairo,Deluxe Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+6708052,Marina Wadi Degla Hotel,Ain Sokhna,Standard Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+6708052,Marina Wadi Degla Hotel,Ain Sokhna,Superior Queen Room,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+6708052,Marina Wadi Degla Hotel,Ain Sokhna,Queen Room with Balcony,1 queen bed,3,0,1,0,0,0,0,0,0,1,0
+6708052,Marina Wadi Degla Hotel,Ain Sokhna,Deluxe Queen Suite,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+13884893,Bamboo Suites,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+10129950,2 bedroom apartment in Makadi heights,Hurghada,Two-Bedroom Apartment,1 king bed | 2 twin beds | 2 sofa beds,6,1,0,0,1,1,0,0,0,0,0
+14266940,Marassi North Coast Salerno 3BR Twinhouse 105,El Alamein,Three-Bedroom Apartment,1 king bed | 2 twin beds | 1 king bed,6,1,0,0,1,0,0,0,0,0,0
+11551037,Azha 2 bd chalet beach included,Cairo,One-Bedroom House,"2 full beds, 1 queen bed | 1 sofa bed",5,0,1,1,0,1,0,0,0,0,0
+14210937,Aura Garden City Hotel,Cairo,Double or Twin Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+14210937,Aura Garden City Hotel,Cairo,Triple Room,"2 twin beds, 1 full bed",5,0,0,1,1,0,0,0,0,0,0
+13105034,PiPi NUBIAN HOUSE,Aswan,Villa with Sea View,1 full bed | 1 twin bed | 2 twin beds | 2 twin beds | 2 sofa beds,7,0,0,1,1,1,0,0,0,0,1
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Double or Twin Room with Garden View,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Double Room with Sea View,2 twin beds,4,0,0,0,1,0,0,0,0,0,1
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Triple Room with Garden View,"2 twin beds, 1 futon bed",4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Triple Room with Sea View,"2 twin beds, 1 futon bed",4,0,0,0,1,0,0,0,0,0,1
+361408,Charmillion Club Resort,Sharm El Sheikh,Special Offer - Superior Double Room with Garden View - Egyptians and Residents Only,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Room with Sea View,2 twin beds,4,0,0,0,1,0,0,0,0,0,1
+361408,Charmillion Club Resort,Sharm El Sheikh,Special Offer - Superior Triple Room Garden view - Egyptians and Residents only,"2 twin beds, 1 futon bed",4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Special Offer - Superior Triple Room with Sea View - Egyptians and Residents Only,"2 twin beds, 1 futon bed",4,0,0,0,1,0,0,0,0,0,1
+361408,Charmillion Club Resort,Sharm El Sheikh,Deluxe Double Room with Garden View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Junior Suite Beach Front,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Room with Pool View,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Special Offer - Superior Triple Room Pool view - Egyptians and Residents only,"2 twin beds, 1 futon bed",4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Double or Twin Room with Pool View,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Triple Room Pool View,"2 twin beds, 1 futon bed",4,0,0,0,1,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Special offer - Honeymoon Superior Double Room (Egyptians and Residents Only),1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Deluxe Double Room with Sea View,1 queen bed,2,0,1,0,0,0,0,0,0,0,1
+361408,Charmillion Club Resort,Sharm El Sheikh,Deluxe Junior Suite Beach Front,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Superior Double or Twin Beach Front,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Junior Suite with Garden View,2 twin beds | 1 sofa bed,4,0,0,0,1,1,0,0,0,0,0
+361408,Charmillion Club Resort,Sharm El Sheikh,Junior Suite with Sea View,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,1
+13109355,3 Bed Rooms Apartment in New Cairo,Cairo,Three-Bedroom Apartment,2 full beds | 1 king bed | 2 sofa beds,6,1,0,1,0,1,0,0,0,0,0
+12121544,Hotel apartment in Monte Cairo Mokattam d202a,Cairo,Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+12657062,Osama House Luxor,Luxor,Apartment with Garden View,2 twin beds | 2 twin beds | 1 sofa bed,4,0,0,0,1,1,0,0,0,0,0
+8761040,Casablanca1,Dahab,Two-Bedroom Apartment with Pool View,1 queen bed | 1 queen bed | 1 sofa bed,5,0,1,0,0,1,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Budget Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Budget Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Family Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Bed in 4-Bed Male Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Bed in 6-Bed Female Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Economy Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Economy Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Economy Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+15009532,Cairo Nomads Hostel,Cairo,Twin Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+15009532,Cairo Nomads Hostel,Cairo,Single Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+15076348,Aswan City Star,Aswan,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+15076348,Aswan City Star,Aswan,Double Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+15076348,Aswan City Star,Aswan,Deluxe King Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12135733,Sharm El-Shaikh,Sharm El Sheikh,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+14864793,City plaza pyramids view,Giza,Deluxe Double or Twin Room with City View,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+14864793,City plaza pyramids view,Giza,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14864793,City plaza pyramids view,Giza,Superior Quadruple Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+14864793,City plaza pyramids view,Giza,Superior Family Room,"1 twin bed, 2 full beds",5,0,0,1,1,0,0,0,0,0,0
+14864793,City plaza pyramids view,Giza,Junior Suite with Mountain View,1 twin bed | 1 full bed,3,0,0,1,1,0,0,0,0,0,0
+11537933,Z PentLoft Apartments,Cairo,Two-Bedroom Apartment,1 queen bed | 1 twin bed,3,0,1,0,1,0,0,0,0,0,0
+9538995,Studio in Porto Sharm,Sharm El Sheikh,Studio with Pool View,"2 sofa beds, 2 queen beds",4,0,1,0,0,1,0,0,0,0,0
+13340613,"Signature 2BR with Stunning Greenery in Villette SODIC, Cairo (updated prices 2025)",Cairo,Two-Bedroom Deluxe Apartment with Garden View,1 queen bed | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+4652292,Budget Benefit Break,Alexandria,Two-Bedroom Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+13941420,Bright Airy Apt - Pristine Gem,Cairo,Three-Bedroom Apartment,1 king bed | 1 queen bed | 2 twin beds,6,1,1,0,1,0,0,0,0,0,0
+7234507,Downtown Inn,Cairo,Double Room with Private Bathroom,"2 twin beds, 1 full bed",2,0,0,1,1,0,0,1,0,0,0
+7234507,Downtown Inn,Cairo,Twin Room with Bathroom,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+7234507,Downtown Inn,Cairo,Economy Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+7234507,Downtown Inn,Cairo,Economy Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+7234507,Downtown Inn,Cairo,Family Room with Bath,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+7234507,Downtown Inn,Cairo,Single Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+7234507,Downtown Inn,Cairo,Deluxe Double Room,1 queen bed,1,0,1,0,0,0,0,0,0,0,0
+7234507,Downtown Inn,Cairo,Standard Twin Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+7234507,Downtown Inn,Cairo,Basic Triple Room with Shared Bathroom,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,1,0,0
+7234507,Downtown Inn,Cairo,Triple Room with Balcony,3 twin beds,3,0,0,0,1,0,0,0,0,1,0
+9139829,La Royal Elite Five Stars,Cairo,Three-Bedroom Apartment,"4 twin beds, 1 queen bed",6,0,1,0,1,0,0,0,0,0,0
+12261098,78 Nile Street- Doki -Giza,Cairo,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+2920450,Al-Rehab luxury apartment Families only,Cairo,Apartment with Garden View,1 queen bed | 2 twin beds | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+2920450,Al-Rehab luxury apartment Families only,Cairo,Deluxe Apartment,1 queen bed | 2 twin beds | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+2920450,Al-Rehab luxury apartment Families only,Cairo,Apartment with City View,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+13429406,Paradise Free WI-FI,Hurghada,One-Bedroom Apartment,"1 king bed, 1 sofa bed",4,1,0,0,0,1,0,0,0,0,0
+13127812,Very well furnished chalet,El Alamein,One-Bedroom Apartment,"4 full beds, 1 sofa bed, 1 queen bed | 2 sofa beds",7,0,1,1,0,1,0,0,0,0,0
+14234886,Florenza khamsin Resort Hurghada Red Sea,Hurghada,Double Room,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+12450983,Scandic Resort,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+12592383,Nile Zamalek 3BR Abu El Feda,Cairo,Three-Bedroom Apartment,1 king bed | 2 full beds | 1 queen bed | 1 sofa bed,7,1,1,1,0,1,0,0,0,0,0
+14679534,Gleem Sea view Apartment,Alexandria,One-Bedroom Apartment,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+10662248,Porto Sharm-Elsheikh,Sharm El Sheikh,One-Bedroom Chalet,1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,0,0
+274477,Paris Hotel Cairo,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+274477,Paris Hotel Cairo,Cairo,Deluxe Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+274477,Paris Hotel Cairo,Cairo,Duplex Quadruple Room,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+12820443,3 Bed Apartment Sleeps 7 - Concierge Available,Cairo,Apartment,1 queen bed | 1 queen bed | 1 full bed | 1 twin bed,7,0,1,1,1,0,0,0,0,0,0
+13175392,Egyptian Home with Free Wifi in Madinaty,Madinaty,Two-Bedroom Apartment,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+12606866,Habu Pyramids View Hotel,Giza,King Room with Balcony,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+12606866,Habu Pyramids View Hotel,Giza,Standard Double Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+12606866,Habu Pyramids View Hotel,Giza,Superior King Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+12606866,Habu Pyramids View Hotel,Giza,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12606866,Habu Pyramids View Hotel,Giza,Deluxe Suite with Spa Bath,"1 king bed, 1 sofa bed | 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+12606866,Habu Pyramids View Hotel,Giza,Standard Twin Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+12081202,"Suite con balcone Aquamarine al Domina Coral Bay Resort, Diving,Spa & Casinò",Sharm El Sheikh,One-Bedroom Apartment with Park View,"1 king bed, 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+13125309,Beach Side 1 Bedroom Apartment,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+11618816,Pool view studio with terrace,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+2146591,Nuba Narty,Aswan,Deluxe Twin Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+2146591,Nuba Narty,Aswan,Deluxe Double or Twin Room with River View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+2146591,Nuba Narty,Aswan,Deluxe Double or Twin Room with River View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10936260,Ladybird - Veranda Beach House,Hurghada,One-Bedroom Apartment,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+14392295,Cairo Homes Down Town El batal,Cairo,Three-Bedroom Premium Apartment with Balcony,2 twin beds | 1 king bed | 2 twin beds,6,1,0,0,1,0,0,0,0,1,0
+14392295,Cairo Homes Down Town El batal,Cairo,Apartment with City View,1 queen bed | 2 twin beds | 1 full bed | 1 sofa bed,7,0,1,1,1,1,0,0,0,0,0
+12609252,Harmony Villas Sleeps 4 with Garden,Luxor,Apartment,1 full bed | 1 full bed,4,0,0,1,0,0,0,0,0,0,0
+11451042,cozy and modern apartment in central location in Cairo Mohandessin near Nile,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 2 sofa beds,6,0,1,0,1,1,0,0,0,0,0
+10141517,chalet 3 bedroom lagoon view in fouka bay CL4-CH13-03,Marsa Matruh,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12223988,Riva lagoon 4 bedroom villa in Marassi north coast 75,El Alamein,Apartment,1 queen bed | 2 twin beds | 1 full bed | 1 full bed,8,0,1,1,1,0,0,0,0,0,0
+14412747,Marassi Marina 1 2br Stay,El Alamein,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+10397096,Bluebay Asia elsokhna aquapark ??????,Ain Sokhna,Two-Bedroom Apartment,1 twin bed | 2 twin beds | 2 sofa beds,7,0,0,0,1,1,0,0,0,0,0
+9181961,2-Bedroom Apartment on the Second Floor with a Balcony and amazing Pool View & Free Beach Access in Sharm Hills Resort,Sharm El Sheikh,Two-Bedroom Apartment with Pool View,2 full beds | 1 queen bed,4,0,1,1,0,0,0,0,0,0,0
+8026038,Prime Select Palm Hills - The Crown,Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 1 queen bed | 1 sofa bed,7,0,1,0,1,1,0,0,0,0,0
+6033843,AL ASAFRA DAHAB - families only,Alexandria,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+6033843,AL ASAFRA DAHAB - families only,Alexandria,Studio Apartment,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+6033843,AL ASAFRA DAHAB - families only,Alexandria,Studio,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+6033843,AL ASAFRA DAHAB - families only,Alexandria,Studio,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+6033843,AL ASAFRA DAHAB - families only,Alexandria,Apartment,1 full bed | 2 twin beds | 1 sofa bed,4,0,0,1,1,1,0,0,0,0,0
+13676041,Serenity House Luxor,Luxor,One-Bedroom Apartment,2 twin beds | 1 sofa bed,2,0,0,0,1,1,0,0,0,0,0
+13676041,Serenity House Luxor,Luxor,Two-Bedroom Apartment,2 twin beds | 1 queen bed | 1 sofa bed,4,0,1,0,1,1,0,0,0,0,0
+13676041,Serenity House Luxor,Luxor,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13676041,Serenity House Luxor,Luxor,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+10347258,New Cairo's King Bed Gem Dream Stay #5,Cairo,Three-Bedroom Apartment,1 king bed | 2 twin beds | 1 queen bed,6,1,1,0,1,0,0,0,0,0,0
+13846500,A Premium Cozy Chalet in Sahel,El Alamein,Three-Bedroom Chalet,1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+13090134,Royal Pyramids Palace Residence,Giza,Three-Bedroom Apartment,"2 queen beds | 1 twin bed, 1 full bed, 1 sofa bed | 2 twin beds | 1 sofa bed",13,0,1,1,1,1,0,0,0,0,0
+14467472,"Marassi beachfront escape, Address beach resort",El Alamein,Deluxe Suite with Sea View,1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,0,1
+14134905,Al Saraya Sahl Hasheesh by Peaks One Bedroom Apartment With Pool View C213,Hurghada,One-Bedroom Apartment,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+13662001,Apartment in centre of Hurghada,Hurghada,Two-Bedroom Apartment,1 full bed | 2 twin beds | 2 sofa beds,4,0,0,1,1,1,0,0,0,0,0
+10557466,Mangroovy- 1BR Bleu Ciel,Hurghada,One-Bedroom Apartment,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Deluxe Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Triple Room with View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Standard Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Standard Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,King Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Superior Double or Twin Room with City View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+11527195,Royal Crown Hotel Giza Pyramids View,Giza,Comfort Quadruple Room,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+13177491,Cairo Central & modern apartment,Cairo,Two-Bedroom Apartment with Balcony and Terrace,1 queen bed | 3 twin beds,5,0,1,0,1,0,0,0,0,1,0
+15246064,Luxury Nile View Apartments in Maadi,Cairo,Two-Bedroom Apartment with River View,1 king bed | 1 queen bed,5,1,1,0,0,0,0,0,0,0,0
+15246064,Luxury Nile View Apartments in Maadi,Cairo,Two-Bedroom Apartment with Private Pool,1 king bed | 2 twin beds,5,1,0,0,1,0,0,0,0,0,0
+15127775,Cozy & Modern Apartment in cairo,Cairo,One-Bedroom Apartment,"1 twin bed, 2 full beds",4,0,0,1,1,0,0,0,0,0,0
+11068329,VESTA - New Cairo Residence,Cairo,Two-Bedroom Apartment with Terrace,1 queen bed | 1 queen bed,5,0,1,0,0,0,0,0,0,0,0
+11068329,VESTA - New Cairo Residence,Cairo,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+11068329,VESTA - New Cairo Residence,Cairo,Deluxe King Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+11068329,VESTA - New Cairo Residence,Cairo,Three-Bedroom Deluxe Apartment,1 queen bed | 2 twin beds | 1 twin bed,6,0,1,0,1,0,0,0,0,0,0
+11068329,VESTA - New Cairo Residence,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+11068329,VESTA - New Cairo Residence,Cairo,Three-Bedroom Apartment,1 king bed | 1 king bed | 2 twin beds,7,1,0,0,1,0,0,0,0,0,0
+14861462,Hostify Hostel,Hurghada,Double Room with Private Bathroom,1 queen bed,2,0,1,0,0,0,0,1,0,0,0
+14861462,Hostify Hostel,Hurghada,Bunk Bed in Mixed Dormitory Room,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+14861462,Hostify Hostel,Hurghada,Triple Room with Shared Bathroom,3 twin beds,3,0,0,0,1,0,0,0,1,0,0
+14861462,Hostify Hostel,Hurghada,Deluxe Double or Twin Room,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+13000093,Luxury 2-Bedroom Duplex Apartment with City View -New Cairo,Cairo,Two-Bedroom Apartment,2 full beds | 1 full bed,6,0,0,1,0,0,0,0,0,0,0
+14801231,Elegant 2BR Retreat in Secure Resort Community,Hurghada,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+8028629,Golden palace Nile view - Appartment,Luxor,Apartment with Balcony,"1 twin bed, 1 queen bed | 1 sofa bed",3,0,1,0,1,1,0,0,0,1,0
+3415414,Lazorde Beachfront Experience,El Alamein,Vacation Home,"1 king bed | 1 twin bed, 1 queen bed | 1 sofa bed, 1 queen bed",12,1,1,0,1,1,0,0,0,0,0
+14283698,The dune Terrace,Hurghada,One-Bedroom Apartment,1 full bed,5,0,0,1,0,0,0,0,0,0,0
+14411203,Aura Inn Tiba Pyramids Hotel,Giza,Standard Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+14411203,Aura Inn Tiba Pyramids Hotel,Giza,Superior Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14411203,Aura Inn Tiba Pyramids Hotel,Giza,Deluxe Twin Room Pyramids View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14411203,Aura Inn Tiba Pyramids Hotel,Giza,Standard Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12793696,EG-CN-22 Four Rooms Nile View,Cairo,Apartment,1 queen bed | 2 twin beds | 2 twin beds | 1 twin bed | 7 sofa beds,7,0,1,0,1,1,0,0,0,0,0
+12350842,Private Pool Three Bedroom Apartment Silver Palm,Cairo,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 1 king bed,6,1,1,0,0,0,0,0,0,0,0
+14319922,Le Jardin Aqua Park Resort,Hurghada,Standard Room Back View,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+14319922,Le Jardin Aqua Park Resort,Hurghada,Standard Room Pool View,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+14319922,Le Jardin Aqua Park Resort,Hurghada,Standard Room Partial Sea View,1 queen bed,4,0,1,0,0,0,0,0,0,0,1
+14319922,Le Jardin Aqua Park Resort,Hurghada,Swim-Up Room,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+14319922,Le Jardin Aqua Park Resort,Hurghada,Family Suite,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+14319922,Le Jardin Aqua Park Resort,Hurghada,Family Swim-Up Suite,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Superior Room Garden View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Superior Room Triple Garden View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Interconnecting Family Room (2 Adults + 2 Children),"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Interconnecting Family Room ( 3 Adults + 1 Child ),"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Club Room Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Premium Room - Side Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Premium Triple Room - Side Pool View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,Club Triple Room Pool View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,One Bedroom Family Room,3 twin beds,4,0,0,0,1,0,0,0,0,0,0
+1132166,Serenity Alma Heights - Ex Serenity Fun City,Hurghada,King Room with Pool View - Valentine's Special Offer,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+13833932,Unique lagoon front and central 2beds apt - El Gouna,Hurghada,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+13322254,Zahir 801,Cairo,Apartment,1 king bed | 2 twin beds | 2 twin beds | 2 twin beds,8,1,0,0,1,0,0,0,0,0,0
+10267703,"Luxurious, fully furnished and well-equipped apartment with modern amenities, stunning views, and convenient location for remote work or studying from home",Cairo,Three-Bedroom Apartment,2 full beds | 1 king bed | 1 full bed | 1 sofa bed | 1 sofa bed,5,1,0,1,0,1,0,0,0,0,0
+10267703,"Luxurious, fully furnished and well-equipped apartment with modern amenities, stunning views, and convenient location for remote work or studying from home",Cairo,Apartment,1 queen bed | 2 twin beds | 1 twin bed,5,0,1,0,1,0,0,0,0,0,0
+10267703,"Luxurious, fully furnished and well-equipped apartment with modern amenities, stunning views, and convenient location for remote work or studying from home",Cairo,Apartment,1 queen bed | 2 twin beds | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+11768850,"Royal apartment for family rent, 6 October",6th of October,Two-Bedroom Apartment,1 king bed | 1 king bed | 3 sofa beds,5,1,0,0,0,1,0,0,0,0,0
+10227782,"Villa , Mubarak 6, close to Magawish",Hurghada,Deluxe Villa,1 full bed | 2 twin beds | 2 twin beds | 2 twin beds | 2 sofa beds | 1 sofa bed,8,0,0,1,1,1,0,0,0,0,0
+6056009,Villa with Private Pool,Hurghada,Villa,1 full bed | 2 twin beds | 2 twin beds | 1 full bed | 3 sofa beds,8,0,0,1,1,1,0,0,0,0,0
+8487922,EL Gouna Swan Lake Apartment,Hurghada,Apartment,"2 twin beds, 3 full beds | 2 twin beds | 2 full beds | 2 full beds | 1 sofa bed",9,0,0,1,1,1,0,0,0,0,0
+8393903,Hurghada Casablanca Beach-Red Sea,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+14855983,flat in Hurghada Sheraton Metro street,Hurghada,Apartment,1 king bed | 2 full beds,4,1,0,1,0,0,0,0,0,0,0
+14774828,Cozy apartment,Marsa Matruh,Two-Bedroom Apartment,1 full bed | 2 twin beds | 1 sofa bed,5,0,0,1,1,1,0,0,0,0,0
+11914061,Aswan Nile view Family apartment,Aswan,Two-Bedroom Apartment,1 full bed | 1 full bed | 1 sofa bed,6,0,0,1,0,1,0,0,0,0,0
+13708871,Style apartment,Cairo,One-Bedroom Apartment,"2 twin beds, 1 full bed | 1 sofa bed",5,0,0,1,1,1,0,0,0,0,0
+13614138,Nefartari pyramid apartmentl,Cairo,Two-Bedroom Apartment,1 full bed | 2 full beds | 1 sofa bed,6,0,0,1,0,1,0,0,0,0,0
+13749830,"Sophisticated 1BR 1,5 Bath Duplex - Kamaran El Gouna, Pool View & Access",Hurghada,One-Bedroom Apartment,,2,0,0,0,0,0,0,0,0,0,0
+14205351,Comfortable & Modern Appartement,Luxor,Two-Bedroom Apartment,1 king bed | 2 twin beds | 1 sofa bed,6,1,0,0,1,1,0,0,0,0,0
+12672781,The Ultimate Escape From Home,Cairo,Three-Bedroom Apartment,"1 full bed, 1 king bed | 1 king bed | 1 king bed | 2 sofa beds",4,1,0,1,0,1,0,0,0,0,0
+8985089,Morning Star Guesthouse,Sharm El Sheikh,Double Room with Shared Bathroom,1 queen bed,2,0,1,0,0,0,0,0,1,0,0
+8985089,Morning Star Guesthouse,Sharm El Sheikh,Deluxe King Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+8985089,Morning Star Guesthouse,Sharm El Sheikh,Single Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+8985089,Morning Star Guesthouse,Sharm El Sheikh,Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14442162,Abdulaziz Al Saud Street - Panoramic Nile-Pyramids view 3BR Apartment,Giza,Three-Bedroom Apartment,1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+11532318,Hurghada apartment luxury 001,Hurghada,One-Bedroom Apartment,"1 full bed, 1 king bed | 1 sofa bed",3,1,0,1,0,1,0,0,0,0,0
+8137857,"Apartment at domina coral bay aquamarine , resort spa e casino'",Sharm El Sheikh,One-Bedroom Apartment,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+12753920,"Cozy Apartment by the sea between Hilton and four seasons, no view",Alexandria,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Classic Guest Room, Guest room, 2 Twin/Single Bed(s)",2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Classic Guest Room, Guest room, 1 King, Limited view",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Standard Guest Room, Guest room, 1 King, Partial Sea View",1 king bed,2,1,0,0,0,0,0,0,0,0,1
+16071,Sheraton Soma Bay Resort,Hurghada,"Standard Guest Room, Guest room, 2 Twin/Single Bed(s)",2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Direct Sea Guest Room, Guest room, 1 King, Seafront",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Direct Sea Guest Room, Guest room, 2 Twin/Single Bed(s)",2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Junior Suite, 1 Bedroom Junior Suite, 1 King, Garden view",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"1 Bedroom Executive Suite, 1 King, Garden view",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Beach Suite, 1 Bedroom Larger Suite, 1 King, Garden View",1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Beach Front Suite, 1 Bedroom Larger Suite, 1 King, Sea view",1 king bed,2,1,0,0,0,0,0,0,0,0,1
+16071,Sheraton Soma Bay Resort,Hurghada,"Deluxe Beach Suites, 1 Bedroom Larger Suite, 1 King, Balcony",1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Royal Suite, 2 Bedroom Larger Suite, Seafront, Beach front",2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16071,Sheraton Soma Bay Resort,Hurghada,"Deluxe Beach Suite, 1 Bedroom Larger Suite, Beachfront",2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+874922,Western Desert Hotel & Safari,Bawiti,Triple Room,3 twin beds,6,0,0,0,1,0,0,0,0,0,0
+874922,Western Desert Hotel & Safari,Bawiti,Double or Twin Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+874922,Western Desert Hotel & Safari,Bawiti,Suite,2 twin beds | 1 queen bed,8,0,1,0,1,0,0,0,0,0,0
+14316583,Hayah in Stanley,Alexandria,Apartment with Sea View,2 queen beds | 2 full beds,4,0,1,1,0,0,0,0,0,0,1
+14316583,Hayah in Stanley,Alexandria,Apartment,1 twin bed | 1 twin bed | 1 queen bed | 1 sofa bed,4,0,1,0,1,1,0,0,0,0,0
+14316583,Hayah in Stanley,Alexandria,Apartment with Sea View,1 queen bed | 1 full bed | 1 sofa bed,4,0,1,1,0,1,0,0,0,0,1
+14316583,Hayah in Stanley,Alexandria,Apartment with Balcony,1 queen bed | 2 twin beds | 1 sofa bed,4,0,1,0,1,1,0,0,0,1,0
+12557439,Luxurious Private Villa with a Private Pool in North Coast,Cairo,Six-Bedroom House,1 full bed | 2 twin beds | 2 twin beds | 1 twin bed | 1 twin bed | 1 twin bed,10,0,0,1,1,0,0,0,0,0,0
+11572492,"VIP Luxe Living - 2 Bedroom Apartment in New Cairo, New cairo (updated prices 2025)",Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+11039358,Pyramids Studio5 Luxe Hot Tub,Giza,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10446648,"Mountain View North Coast, Ras Elhekma (updated prices 2025)",Ras Elhekma,Four-Bedroom House,1 queen bed | 1 queen bed | 2 twin beds | 2 twin beds | 1 sofa bed,8,0,1,0,1,1,0,0,0,0,0
+6286582,"Rare New Marina Hotspot With Fast Free WIFI, Balcony & Pool - Western Standards - Sheraton Plaza 414",Hurghada,Studio with Balcony,1 full bed,2,0,0,1,0,0,0,0,0,1,0
+16084,Om Kolthoom Hotel,Cairo,Executive Suite,"1 king bed, 1 sofa bed | 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Presidential Suite,2 twin beds | 1 king bed | 1 sofa bed,4,1,0,0,1,1,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Standard Double Room with City View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Standard Double Room with Nile View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Royal Suite,2 twin beds | 1 king bed | 1 sofa bed,4,1,0,0,1,1,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Standard Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Double Room with Private Bathroom,1 king bed,2,1,0,0,0,0,0,1,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Suite with River View,2 twin beds | 1 sofa bed,2,0,0,0,1,1,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Standard Quadruple Room,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,Suite with River View,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16084,Om Kolthoom Hotel,Cairo,King Room with Balcony,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16084,Om Kolthoom Hotel,Cairo,Double Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+16084,Om Kolthoom Hotel,Cairo,Double Room with Balcony,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16084,Om Kolthoom Hotel,Cairo,King Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+10279582,Beduin Apartment with smart TV in downtown Cairo,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+14381319,Chic Spacious & Elegant 3BR in Nasr City - By Kemetland,Cairo,Three-Bedroom Apartment,1 king bed | 2 twin beds | 2 twin beds,6,1,0,0,1,0,0,0,0,0,0
+13413231,Egyptian guest house,Cairo,Double Room with Private Bathroom,"1 twin bed, 1 full bed",2,0,0,1,1,0,0,1,0,0,0
+13413231,Egyptian guest house,Cairo,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+14662343,Grand Nile Cruise from Luxor,Luxor,Presidential Suite,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+14662343,Grand Nile Cruise from Luxor,Luxor,Suite with Balcony,2 full beds | 2 full beds,4,0,0,1,0,0,0,0,0,1,0
+14662343,Grand Nile Cruise from Luxor,Luxor,Junior Suite,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+9137947,Clement's House Hostel,Alexandria,Double Room with Sea View,2 twin beds,2,0,0,0,1,0,0,0,0,0,1
+9137947,Clement's House Hostel,Alexandria,Double Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+9137947,Clement's House Hostel,Alexandria,Economy Double Room,"1 twin bed, 1 full bed",2,0,0,1,1,0,0,0,0,0,0
+9137947,Clement's House Hostel,Alexandria,Single Room with Sea View,1 twin bed,1,0,0,0,1,0,0,0,0,0,1
+9137947,Clement's House Hostel,Alexandria,Single Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+9137947,Clement's House Hostel,Alexandria,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+13885253,Rehab 3BR Apartment with Balcony Prime Location,Cairo,Three-Bedroom Apartment,1 full bed | 2 twin beds | 1 twin bed,5,0,0,1,1,0,0,0,0,0,0
+13408262,King Palace Rooms,Cairo,Double Room with Private Bathroom,1 king bed,2,1,0,0,0,0,0,1,0,0,0
+13408262,King Palace Rooms,Cairo,Deluxe Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13408262,King Palace Rooms,Cairo,Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9630597,Pyramita Hotel,Cairo,Twin Room with View,2 queen beds,2,0,1,0,0,0,0,0,0,0,0
+9630597,Pyramita Hotel,Cairo,Deluxe Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9630597,Pyramita Hotel,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+9630597,Pyramita Hotel,Cairo,Deluxe Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+9630597,Pyramita Hotel,Cairo,Triple Room with Mountain View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+15197651,Marina Residence - Marassi,El Alamein,One-Bedroom Apartment,2 full beds | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+14846879,Apartment,Cairo,One-Bedroom Apartment,2 full beds | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+7472921,Amazing 2 bedrooms' Flat Marina El-Hurghadah,Hurghada,Two-Bedroom Apartment,1 king bed | 2 full beds,4,1,0,1,0,0,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Single Room with Private Bathroom,1 twin bed,2,0,0,0,1,0,0,1,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Double or Twin Room with Bathroom,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Queen Suite,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Suite with Balcony,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,1,0
+4793189,Assiut Cement Hotel,Asyut,Chalet,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,One-Bedroom Chalet,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Superior Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Superior Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+4793189,Assiut Cement Hotel,Asyut,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12477817,Luxe Home in Madinaty,Madinaty,Superior Double Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+14939317,Makadi Heights Luxury 1-BR App with Garden & Lagoon View,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+12884315,Hurghada villa for rent,Hurghada,One-Bedroom Villa,"1 twin bed, 2 full beds, 2 queen beds | 2 sofa beds | 2 sofa beds | 1 sofa bed",8,0,1,1,1,1,0,0,0,0,0
+10886625,"Azhas Chic Haven, Lagoon Garden",Ain Sokhna,Apartment,1 queen bed | 2 full beds,4,0,1,1,0,0,0,0,0,0,0
+4932266,apartman Eva,Hurghada,Apartment,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+7348311,3A Chalet 2 bed rooms without lounge garden view 114 at Green Beach,El Alamein,Two-Bedroom Apartment,2 twin beds | 2 twin beds,6,0,0,0,1,0,0,0,0,0,0
+12550138,Cozy apartment,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,Two-Bedroom House,1 queen bed | 2 twin beds | 1 sofa bed,4,0,1,0,1,1,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,One-Bedroom House,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,One-Bedroom House,2 twin beds | 1 sofa bed,2,0,0,0,1,1,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,One-Bedroom House,1 full bed | 1 sofa bed,2,0,0,1,0,1,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,One-Bedroom House,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,One-Bedroom House,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10236119,Flower Of Life Hotel,Luxor,One-Bedroom House,"3 twin beds, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+10746046,GS 23,Hurghada,Villa,1 queen bed | 1 queen bed | 1 queen bed | 1 queen bed,8,0,1,0,0,0,0,0,0,0,0
+11216479,Sea Breeze Dahab,Dahab,Apartment with Balcony,1 full bed | 1 sofa bed,2,0,0,1,0,1,0,0,0,1,0
+11216479,Sea Breeze Dahab,Dahab,Superior Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+11216479,Sea Breeze Dahab,Dahab,Apartment with Sea View,1 full bed,2,0,0,1,0,0,0,0,0,0,1
+11216479,Sea Breeze Dahab,Dahab,Two-Bedroom Apartment with Balcony,2 twin beds | 1 full bed | 1 sofa bed,4,0,0,1,1,1,0,0,0,1,0
+11216479,Sea Breeze Dahab,Dahab,Comfort Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+11216479,Sea Breeze Dahab,Dahab,Mixed Dormitory Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9852580,Il monte galala Sea view Chalet ?????? ?????,Ain Sokhna,Three-Bedroom Chalet,1 queen bed | 1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+13760854,Pyramids Top view inn,Giza,Deluxe Double Room with Balcony,"2 twin beds, 1 full bed",2,0,0,1,1,0,0,0,0,1,0
+13760854,Pyramids Top view inn,Giza,Family Suite,"1 twin bed, 2 queen beds | 1 sofa bed",5,0,1,0,1,1,0,0,0,0,0
+13760854,Pyramids Top view inn,Giza,Quadruple Room with Balcony,2 queen beds,4,0,1,0,0,0,0,0,0,1,0
+10223277,Superb & comfy 3BDR apartment with outstanding view ??? ?????? ????? ??? ???? ??????,Cairo,Three-Bedroom Apartment,1 king bed | 2 twin beds | 2 twin beds,6,1,0,0,1,0,0,0,0,0,0
+12058157,Cozy 1 bedroom apartment in Azzurra,Hurghada,One-Bedroom Apartment,1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,0,0
+12080339,Amazing Fouka Bay 3 bedroom sea view ST5-CH93-02-02,Cairo,Three-Bedroom Apartment,1 king bed | 2 full beds | 2 full beds | 1 sofa bed,7,1,0,1,0,1,0,0,0,0,0
+10046818,"Charming Chalet in Port Said with Garden View, `Ezbet Shalabi el-Rûdi (updated prices 2025)",Cairo,Chalet,"1 bunk bed, 1 sofa bed, 1 queen bed",3,0,1,0,0,1,1,0,0,0,0
+10302563,Amazing Fouka Bay 3 bedroom Sea View ST5-CH83-01-01,Marsa Matruh,Three-Bedroom Apartment,1 full bed | 2 twin beds | 1 queen bed,6,0,1,1,1,0,0,0,0,0,0
+12934618,romantic blue view meka flat 1,Alexandria,Two-Bedroom Apartment,2 twin beds | 1 full bed | 1 sofa bed,5,0,0,1,1,1,0,0,0,0,0
+14165789,1 bedroom Marassi Marina,El Alamein,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+7293742,Hidden Gem with pool access in New cairo,Cairo,Two-Bedroom Apartment,"2 sofa beds, 2 queen beds",5,0,1,0,0,1,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Superior Triple Room,3 twin beds,4,0,0,0,1,0,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Superior Family Room,"3 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Suite with Garden View,3 twin beds | 1 sofa bed,4,0,0,0,1,1,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Single Room with Garden View,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Double Room with Patio,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Deluxe Queen Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Two-Bedroom Apartment,3 twin beds | 2 twin beds | 1 sofa bed,5,0,0,0,1,1,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Suite with Lake View,3 twin beds | 2 sofa beds,5,0,0,0,1,1,0,0,0,0,0
+438330,Zad El Mosafer Guest House,Tunis,Standard Villa,"1 full bed | 3 twin beds | 1 twin bed, 1 full bed | 2 twin beds | 3 twin beds | 2 sofa beds | 1 sofa bed",13,0,0,1,1,1,0,0,0,0,0
+14750613,Gardinia City in front of Cairo airport,Cairo,One-Bedroom Apartment,"3 twin beds, 1 queen bed | 1 sofa bed",5,0,1,0,1,1,0,0,0,0,0
+15130826,Cairo Festival City Gem 3BR with Maid Room Private Garden,Cairo,Apartment,1 twin bed | 1 queen bed | 1 king bed | 2 twin beds,7,1,1,0,1,0,0,0,0,0,0
+12737926,wast golf y 39-0-2,Hurghada,Three-Bedroom House,1 queen bed | 2 twin beds | 1 queen bed,6,0,1,0,1,0,0,0,0,0,0
+14702944,Comfyheliopolis,Cairo,Three-Bedroom Apartment,2 full beds | 1 sofa bed,6,0,0,1,0,1,0,0,0,0,0
+15285649,Dive Hostel Hurghada Tiba Golden,Hurghada,Studio with Pool View,"1 king bed, 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+5110048,Marseilia Beach 4 - Families Only,El Alamein,Villa Alfa with Private Pool,2 queen beds | 2 full beds | 2 full beds | 1 twin bed | 1 twin bed,10,0,1,1,1,0,0,0,0,0,0
+5110048,Marseilia Beach 4 - Families Only,El Alamein,Electra Palace with a Private Pool,2 queen beds | 2 full beds | 2 full beds | 2 full beds | 2 full beds | 1 twin bed | 1 twin bed,14,0,1,1,1,0,0,0,0,0,0
+5110048,Marseilia Beach 4 - Families Only,El Alamein,Villa Alfraid with Garden View,2 queen beds | 2 full beds | 2 full beds | 1 twin bed | 1 twin bed | 1 sofa bed,10,0,1,1,1,1,0,0,0,0,0
+8852760,"Blumar North Coast families only - ???? ?????? ?????? ??????? ?????? ???, El Alamein (updated prices 2025)",El Alamein,Two-Bedroom Apartment,1 queen bed | 2 bunk beds,6,0,1,0,0,0,1,0,0,0,0
+13369380,Luxury 2 Bedroom Apartment - Cairo Festival City,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+13345858,Luxurious apartment beside city stars,Cairo,One-Bedroom Apartment,"2 twin beds, 1 queen bed | 1 sofa bed",4,0,1,0,1,1,0,0,0,0,0
+13629782,Sheraton Plaza 218,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+11492044,Salvatore Room -Cairo Downtown,Cairo,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+11492044,Salvatore Room -Cairo Downtown,Cairo,Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14766975,Cozy 2BR City View At the Heart of New Cairo,Cairo,Apartment,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+12054642,Golden House Madinty,Madinaty,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 2 sofa beds,4,0,1,0,1,1,0,0,0,0,0
+12054642,Golden House Madinty,Madinaty,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 2 twin beds | 2 sofa beds,6,0,1,0,1,1,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Double Room with Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Family Room,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Family Suite (4 Adults),2 twin beds | 1 full bed,5,0,0,1,1,0,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Double Room with Pool View (Egyptians Only),2 full beds,3,0,0,1,0,0,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Economy Single Room (Egyptians Only),1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+1688835,Jewel Assiut Hotel,Asyut,Family Suite (Egyptians Only),2 full beds | 1 queen bed,5,0,1,1,0,0,0,0,0,0,0
+10428834,Villa HALA Sea View - Stella Di Mare - Families,Az Zafarani,Villa with Sea View,2 full beds | 2 full beds | 3 sofa beds,8,0,0,1,0,1,0,0,0,0,1
+10679931,Golden inn Oriental Weavers Tower,Cairo,Apartment,1 full bed | 2 twin beds | 2 twin beds | 2 twin beds,8,0,0,1,1,0,0,0,0,0,0
+12241400,Sea View 3 bedroom in Marassi north coast sea Azur 207,El Alamein,Three-Bedroom Apartment,1 queen bed | 1 king bed | 2 twin beds,6,1,1,0,1,0,0,0,0,0,0
+7150087,Lovely 3-Bed Pyramids viewApartment in Kafr Nassar,Giza,Apartment,1 full bed | 1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Double Room with Private Bathroom,1 full bed,2,0,0,1,0,0,0,1,0,0,0
+13284617,Pyramids hills View,Giza,Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Triple Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Quadruple Room,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Double Room with Pyramids View,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,King Room With Pyramids View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Twin Room With Pyramids View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Quadruple Room With Pyramids View,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+13284617,Pyramids hills View,Giza,Quadruple Room with Balcony,2 queen beds,4,0,1,0,0,0,0,0,0,1,0
+14799052,Great Pyramids view Lodge,Giza,Standard Single Room,1 twin bed,3,0,0,0,1,0,0,0,0,0,0
+14799052,Great Pyramids view Lodge,Giza,Comfort Quadruple Room,"2 full beds, 1 king bed",4,1,0,1,0,0,0,0,0,0,0
+14799052,Great Pyramids view Lodge,Giza,Superior Family Room,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+14799052,Great Pyramids view Lodge,Giza,Deluxe Family Room,2 king beds,4,1,0,0,0,0,0,0,0,0,0
+6475399,Apartment I in Florenza Khamsin,Hurghada,One-Bedroom Apartment,2 full beds | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+14926692,Diva Suites,Hurghada,Deluxe Suite,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,0
+14926692,Diva Suites,Hurghada,Deluxe King Suite,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+14926692,Diva Suites,Hurghada,Family Suite,1 full bed | 2 twin beds | 1 sofa bed,5,0,0,1,1,1,0,0,0,0,0
+14926692,Diva Suites,Hurghada,Triple Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+14926692,Diva Suites,Hurghada,Double Room with Balcony,1 full bed,2,0,0,1,0,0,0,0,0,1,0
+8795638,Golden Pyramids Inn,Giza,Double or Twin Room with Pyramids View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8795638,Golden Pyramids Inn,Giza,Triple Room with Pyramids View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+8795638,Golden Pyramids Inn,Giza,Double or Twin Room with View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8795638,Golden Pyramids Inn,Giza,Deluxe Double or Twin Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+8795638,Golden Pyramids Inn,Giza,Deluxe Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8795638,Golden Pyramids Inn,Giza,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12378056,princess Resort Hurghada,Hurghada,Deluxe Family Suite,"1 full bed, 1 sofa bed, 2 futon beds",5,0,0,1,0,1,0,0,0,0,0
+7232032,Sunterra,Sharm El Sheikh,One-Bedroom Apartment,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+14183642,Zamalek Nile view beside Marriott,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 2 sofa beds,11,0,1,0,1,1,0,0,0,0,0
+10894803,"Mangroovy Gouna Sea View 2 Bedroom With Roof , Pool & Beach Access",Hurghada,Two-Bedroom Apartment,1 king bed | 2 twin beds | 1 sofa bed,6,1,0,0,1,1,0,0,0,0,0
+10681056,"Convenient, and Secured place!",Cairo,One-Bedroom Apartment,1 full bed,1,0,0,1,0,0,0,0,0,0,0
+14413377,Marassi View Navy 2br Retreat,El Alamein,Two-Bedroom Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+5279783,One- bedroom apartment S3 in Vip Zone Sunny Lakes,Sharm El Sheikh,One-Bedroom Apartment,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+13794053,New Pyramids Residents Hotel,Giza,Deluxe Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13794053,New Pyramids Residents Hotel,Giza,Double Room with Mountain View,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13794053,New Pyramids Residents Hotel,Giza,Twin Room with Mountain View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13794053,New Pyramids Residents Hotel,Giza,Quadruple Room with Mountain View,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+13794053,New Pyramids Residents Hotel,Giza,Family Room with Mountain View,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+10411367,Aqua Maadi Degla Group Heart of Maadi Degla,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+12915213,Beit Tolba Nuweiba,Nuweiba,Deluxe Double Room with Sea View,1 queen bed,2,0,1,0,0,0,0,0,0,0,1
+12915213,Beit Tolba Nuweiba,Nuweiba,Double Room with Sea View,1 queen bed,2,0,1,0,0,0,0,0,0,0,1
+12915213,Beit Tolba Nuweiba,Nuweiba,Deluxe Double Room with Side Sea View,1 queen bed,2,0,1,0,0,0,0,0,0,0,1
+12915213,Beit Tolba Nuweiba,Nuweiba,Superior Triple Room,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+12915213,Beit Tolba Nuweiba,Nuweiba,Standard Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9873083,Studio Delta sharm Resort,Sharm El Sheikh,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+12393117,Minerva Grand Hostel Cairo,Cairo,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+12393117,Minerva Grand Hostel Cairo,Cairo,Double or Twin Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+12393117,Minerva Grand Hostel Cairo,Cairo,Triple Room with Private Bathroom,3 twin beds,3,0,0,0,1,0,0,1,0,0,0
+12393117,Minerva Grand Hostel Cairo,Cairo,Quadruple Room with Private Bathroom,4 twin beds,4,0,0,0,1,0,0,1,0,0,0
+12393117,Minerva Grand Hostel Cairo,Cairo,Bed in 4-Bed Mixed Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12733265,Beit Aziza lighthouse,Dahab,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+11023725,Room in new Cairo near the airport,Cairo,Double Room with Private Bathroom,1 queen bed,3,0,1,0,0,0,0,1,0,0,0
+11049164,Wonderful 1BR Studio Apt w/ Hot tub,Cairo,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+11978203,Breathtaking Nile View in the Heart of Zamalek,Cairo,One-Bedroom Apartment,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+8270321,Houseboat Hotel and Nile Cruises Zainoba,Aswan,Double Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+8270321,Houseboat Hotel and Nile Cruises Zainoba,Aswan,Double Room with Private Bathroom,1 full bed,2,0,0,1,0,0,0,1,0,0,0
+8326105,The White Oasis Family Villa,Alexandria,Villa,1 full bed | 1 full bed | 2 twin beds | 2 twin beds | 1 twin bed,9,0,0,1,1,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Superior Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Deluxe Double Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Superior Family Suite,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Deluxe Family Suite,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Junior Suite,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Royal Villa,1 king bed | 1 king bed | 2 twin beds,8,1,0,0,1,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Presidential Villa,"2 twin beds, 2 king beds",6,1,0,0,1,0,0,0,0,0,0
+7283909,Tanoak Resort,Ain Sokhna,Superior Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+14471819,Bayt Hassan S19 - Super spacious roof top One Bedroom apartment,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13560264,Degla by Spacey #37 - 1BR in Maadi,Cairo,Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10364305,Fully equipped Remote off-grid Solar Wooden Home,Dahab,Bungalow - Beach Front,"1 full bed, 1 king bed | 6 sofa beds | 4 sofa beds | 2 sofa beds",6,1,0,1,0,1,0,0,0,0,0
+13446029,Cozy Studio on Sheraton Road near Metro Market,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+12447472,Cairo Pyramids View Hostel & Apartment,Giza,Family Room with Private Bathroom,"1 full bed, 1 bunk bed",4,0,0,1,0,0,1,1,0,0,0
+12447472,Cairo Pyramids View Hostel & Apartment,Giza,Bed in 6-Bed Dormitory Room,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+12447472,Cairo Pyramids View Hostel & Apartment,Giza,Bed in 6-Bed Female Dormitory Room,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+13313604,"Furnished Apartment for rent, three bedrooms",Cairo,Three-Bedroom Apartment,1 king bed | 1 twin bed | 1 twin bed | 2 sofa beds,5,1,0,0,1,1,0,0,0,0,0
+13420233,Youssef Pyrameds View INN,Cairo,Economy Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13420233,Youssef Pyrameds View INN,Cairo,Twin Room with Terrace,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+13420233,Youssef Pyrameds View INN,Cairo,Deluxe Double Room with Balcony,1 queen bed,3,0,1,0,0,0,0,0,0,1,0
+13420233,Youssef Pyrameds View INN,Cairo,Queen Room with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+13420233,Youssef Pyrameds View INN,Cairo,Standard Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+9882868,Royal suite,Alexandria,One-Bedroom Apartment,"2 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+13645213,Paradise Gates NasrCity,Cairo,Two-Bedroom Apartment,1 full bed | 2 sofa beds,6,0,0,1,0,1,0,0,0,0,0
+9464898,Sesen Blu,Sheikh Zayed,Studio with Terrace,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+9464898,Sesen Blu,Sheikh Zayed,Studio with Terrace,"1 king bed, 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+9464898,Sesen Blu,Sheikh Zayed,Apartment with Garden View,2 twin beds | 1 twin bed | 1 sofa bed,4,0,0,0,1,1,0,0,0,0,0
+9464898,Sesen Blu,Sheikh Zayed,Deluxe Studio,"1 twin bed, 1 sofa bed",2,0,0,0,1,1,0,0,0,0,0
+9464898,Sesen Blu,Sheikh Zayed,Luxury Triple Room,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+9464898,Sesen Blu,Sheikh Zayed,Deluxe Double Room (2 Adults + 1 Child),"1 twin bed, 1 sofa bed",2,0,0,0,1,1,0,0,0,0,0
+9121028,Egypt sun accommodation Spiritualities,Luxor,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+9121028,Egypt sun accommodation Spiritualities,Luxor,Apartment - Ground Floor,3 queen beds | 1 sofa bed,1,0,1,0,0,1,0,0,0,0,0
+9121028,Egypt sun accommodation Spiritualities,Luxor,Deluxe Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+12430052,Nahez,Hurghada,Two-Bedroom Apartment,"1 twin bed, 1 queen bed | 1 full bed | 1 sofa bed",5,0,1,1,1,1,0,0,0,0,0
+14936451,Heliopolis Ultra Luxury Panoramic Apt Near Cairo Airport,Cairo,Superior Apartment with City View,1 king bed | 1 queen bed | 3 full beds | 1 sofa bed,7,1,1,1,0,1,0,0,0,0,0
+11946640,VESTA - New Cairo Residence,Cairo,One-Bedroom Apartment,,3,0,0,0,0,0,0,0,0,0,0
+14679729,"Spacious sea view ,1 bedroom apartment in Azzurra Sahl Hasheesh",Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+14697147,Zamalek studio Al Khayam Khan,Cairo,One-Bedroom Premium Apartment,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+12866100,2BR Somabay Twin Villa in Mesca Near Beach & Pools,Hurghada,Two-Bedroom Villa,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+13175217,Elegant Home with Free WiFi in Madinaty,Madinaty,Two-Bedroom Apartment,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+14223656,Luxury family Nile View 3Br appartment,Cairo,Three-Bedroom Apartment,1 queen bed,11,0,1,0,0,0,0,0,0,0,0
+7398574,My Hostel in Dahab - Dive center,Dahab,Social backpacker female,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+7398574,My Hostel in Dahab - Dive center,Dahab,Bed in 6-Bed Mix Dormitory Room,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+7398574,My Hostel in Dahab - Dive center,Dahab,Bed in Male Dormitory Room,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+7398574,My Hostel in Dahab - Dive center,Dahab,Bed in 6-Bed Female Dormitory Room,1 bunk bed,1,0,0,0,0,0,1,0,0,0,0
+12293838,Apartment 2,Cairo,One-Bedroom Apartment,"2 twin beds, 1 queen bed",6,0,1,0,1,0,0,0,0,0,0
+10311080,The Helio Suite Modern 1bdrm,Cairo,Apartment,"1 full bed, 1 queen bed",4,0,1,1,0,0,0,0,0,0,0
+12735053,Luxor View Hotel,Luxor,Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12735053,Luxor View Hotel,Luxor,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12735053,Luxor View Hotel,Luxor,Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12735053,Luxor View Hotel,Luxor,Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+10955359,2BR Modern apartment,Cairo,Two-Bedroom Apartment,1 queen bed | 1 twin bed | 1 sofa bed,3,0,1,0,1,1,0,0,0,0,0
+254331,Fade Hotel by La Hacienda Ras Sudr,Ras Matarma,Standard Single Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+254331,Fade Hotel by La Hacienda Ras Sudr,Ras Matarma,Bungalow,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+254331,Fade Hotel by La Hacienda Ras Sudr,Ras Matarma,One-Bedroom Bungalow,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+254331,Fade Hotel by La Hacienda Ras Sudr,Ras Matarma,Junior Suite,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+254331,Fade Hotel by La Hacienda Ras Sudr,Ras Matarma,Standard Double Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+13075639,"Super Lux , Furnished , Relaxing , Location , view",Cairo,Two-Bedroom Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+8264193,Hossam Deluxe Apartment El Hadaba Sheraton,Hurghada,Two-Bedroom Apartment,1 full bed | 2 twin beds | 1 sofa bed,5,0,0,1,1,1,0,0,0,0,0
+468766,Albabenshal Lodge Siwa,Siwa,Single Room,2 queen beds,2,0,1,0,0,0,0,0,0,0,0
+468766,Albabenshal Lodge Siwa,Siwa,Double or Twin Room,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+468766,Albabenshal Lodge Siwa,Siwa,Triple Room with Private Bathroom,3 queen beds,6,0,1,0,0,0,0,1,0,0,0
+10883293,Enjoy Cairo downtown,Cairo,Three-Bedroom Apartment,1 full bed | 2 twin beds | 1 twin bed | 2 sofa beds,5,0,0,1,1,1,0,0,0,0,0
+12196444,"2BR Amazing location madinaty B15 ??????, Madinaty (updated prices 2025)",Madinaty,Two-Bedroom Apartment with Balcony,1 king bed | 1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,1,0
+8947709,Tranqwell Spacious studio with private garden New Cairo,Cairo,One-Bedroom Apartment,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+14300724,Villa Ma Sou,El Hamam,Two-Bedroom Villa,3 twin beds | 3 twin beds,8,0,0,0,1,0,0,0,0,0,0
+1536277,Le Royal Residence 1,Cairo,Superior Apartment,1 king bed | 1 king bed | 2 twin beds | 1 sofa bed,7,1,0,0,1,1,0,0,0,0,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,Queen Studio,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,King Studio,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,Studio with Sofa Bed,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,Studio with Balcony,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,King Room with Balcony,1 king bed,2,1,0,0,0,0,0,0,0,1,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,Superior Apartment with City View,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,One-Bedroom Deluxe Apartment,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+8078910,grey l studio apartments Downtown Cairo Ouzonian House,Cairo,One-Bedroom Apartment with Balcony and City View,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,1,0
+5246610,Khaled Ibn Al Waleed Apartment by Alexander the Great Hotel,Alexandria,Three-Bedroom Apartment,"4 twin beds, 1 full bed",9,0,0,1,1,0,0,0,0,0,0
+12046713,Elite 2BR Apartment in Madinaty,Cairo,Apartment,1 queen bed | 2 twin beds | 1 sofa bed,5,0,1,0,1,1,0,0,0,0,0
+4226424,Desert Pearl Art,Hurghada,Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+10663948,"Happy Vacation Duplex, New Cairo",Cairo,Two-Bedroom Apartment,1 queen bed | 1 queen bed | 1 sofa bed,5,0,1,0,0,1,0,0,0,0,0
+11160682,Salvatore Rooms with Breakfast,Suez,Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+11160682,Salvatore Rooms with Breakfast,Suez,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+12805709,Modern 2BR Penthouse Apartment New Cairo,Cairo,Two-Bedroom Apartment,1 full bed,8,0,0,1,0,0,0,0,0,0,0
+13244867,Jacuzzi Studio The Pyramids Free Airport Pickup Apt6,Giza,Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+9161136,Elite apartment in Mohandessin,Cairo,Two-Bedroom Apartment,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+7639281,"Waterside Apartments, El Gouna - 1Bd Ground Floor",Cairo,One-Bedroom Apartment,2 full beds | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+12023363,"Apartment-Al Doqi, Ad Doqi, Dokki Giza-Cairo-Egypt",Cairo,Two-Bedroom Apartment with Balcony,1 queen bed | 2 twin beds | 1 sofa bed | 1 sofa bed,4,0,1,0,1,1,0,0,0,1,0
+1530610,Azzurra two-Bedroom Apartment at Sahl Hasheesh,Hurghada,Two-Bedroom Townhouse,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12050125,Gym & apartment,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12089353,Makramia Compaund,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+3033976,Santorini Seafront Stay,Alexandria,Apartment with Sea View,1 queen bed | 2 full beds | 2 full beds,6,0,1,1,0,0,0,0,0,0,1
+4737929,Hi Pyramids,Giza,Apartment,2 twin beds | 2 twin beds | 1 queen bed | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+8231661,Modern Mountain View on The Touristic Promenade,Hurghada,One-Bedroom Apartment,"1 full bed, 2 sofa beds",3,0,0,1,0,1,0,0,0,0,0
+12653901,Pyramid hotel,Cairo,Budget Double Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12653901,Pyramid hotel,Cairo,King Suite,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+12653901,Pyramid hotel,Cairo,King Room with Mountain View,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+14368421,3 Bedroom Chalet at Dimora Village North Coast Egy - ?????? ??????? - ???? ?????? - ????? 3 ???,Cairo,Three-Bedroom Chalet,2 full beds | 2 full beds | 1 bunk bed | 2 sofa beds,6,0,0,1,0,1,1,0,0,0,0
+12873491,Zamalek Lake view,Cairo,Three-Bedroom Apartment,1 full bed | 1 twin bed | 1 sofa bed,4,0,0,1,1,1,0,0,0,0,0
+12228195,Furnished Cozy Flat in Madinaty B10,Madinaty,Three-Bedroom Apartment,1 full bed | 2 twin beds | 2 twin beds,6,0,0,1,1,0,0,0,0,0,0
+13458961,Modern Apartment in New Cairo,Cairo,One-Bedroom Apartment,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0
+6316060,Dahab Hostel,Cairo,Single Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+6316060,Dahab Hostel,Cairo,Bed in 6-Bed Mixed Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+6316060,Dahab Hostel,Cairo,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+6316060,Dahab Hostel,Cairo,Double Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+6316060,Dahab Hostel,Cairo,Double Room with Private Bathroom,1 queen bed,2,0,1,0,0,0,0,1,0,0,0
+6316060,Dahab Hostel,Cairo,Triple Room with Shared Bathroom,3 twin beds,3,0,0,0,1,0,0,0,1,0,0
+6316060,Dahab Hostel,Cairo,Triple Room with Private Bathroom,3 twin beds,3,0,0,0,1,0,0,1,0,0,0
+6316060,Dahab Hostel,Cairo,Quadruple Room with Shared Bathroom,4 twin beds,4,0,0,0,1,0,0,0,1,0,0
+6316060,Dahab Hostel,Cairo,Quadruple Room with Private Bathroom,4 twin beds,4,0,0,0,1,0,0,1,0,0,0
+10565713,Maadi super Lux apartment,Cairo,Three-Bedroom Apartment,2 twin beds | 1 king bed | 2 twin beds | 1 sofa bed,7,1,0,0,1,1,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Single Room with Pool View,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Deluxe Double or Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Double or Twin Room with Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Deluxe Double Room,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Double Room with Pool View,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Superior Suite,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Junior Suite with Pool View,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Luxury Quadruple Room,"2 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,0,0
+9261203,Jasmine Pyramids Hotel,Giza,Family Suite,"2 twin beds, 1 queen bed",5,0,1,0,1,0,0,0,0,0,0
+12997729,Just the two of us,Luxor,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13325580,Turtles beach resort ED Apartment,Hurghada,One-Bedroom Superior Apartment,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+2336255,Palm Beach Piazza Apart hotel Sahl Hasheesh,Hurghada,Apartment with Sea View,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,1
+13084856,Roxy Square Apartment,Cairo,Three-Bedroom Apartment,1 full bed,6,0,0,1,0,0,0,0,0,0,0
+13312744,Cozy studio near by the beach - Intercontinental,Hurghada,One-Bedroom Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+13739138,Easy Rental Serviced Apartment in CFC New Cairo,Cairo,Two-Bedroom Apartment,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+8754124,Royal Mariout Villa,King Mariout,Three-Bedroom Villa,"1 twin bed, 2 full beds, 5 sofa beds",9,0,0,1,1,1,0,0,0,0,0
+11502561,Luxury apartment Madinaty families Only,Madinaty,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 2 sofa beds,6,0,1,0,1,1,0,0,0,0,0
+13185705,Spacious 3BR Apt in Zamalek - Cosmic 15,Cairo,Three-Bedroom Apartment,1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+10685998,Mo Hotel,Cairo,Double Room,"2 twin beds, 1 full bed, 1 king bed, 1 queen bed",2,1,1,1,1,0,0,0,0,0,0
+13790183,chalet in marassi greek 2 bedrooms pool view exm78,El Alamein,Two-Bedroom Chalet,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+13223440,House with Garden view - Female only,Cairo,Double Room,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+13223440,House with Garden view - Female only,Cairo,Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+7133415,Sinderella Private Pool Villa,Luxor,Two-Bedroom Villa,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+11690533,Panoramic 2 Bedroom/3 Bathroom MiVida by EMAAR,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12189451,apartment in new cairo for rent book now!,Cairo,Two-Bedroom Apartment,1 full bed | 1 queen bed,4,0,1,1,0,0,0,0,0,0,0
+11903629,Hola Cairo Boutique,Cairo,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+11903629,Hola Cairo Boutique,Cairo,Double or Twin Room with Private Bathroom,1 queen bed,2,0,1,0,0,0,0,1,0,0,0
+11903629,Hola Cairo Boutique,Cairo,Quadruple Room with Private Bathroom,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,1,0,0,0
+11903629,Hola Cairo Boutique,Cairo,Double or Twin Room with Bathroom,"2 twin beds, 1 full bed",2,0,0,1,1,0,0,0,0,0,0
+11903629,Hola Cairo Boutique,Cairo,Quadruple Room with Bathroom,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+12932366,Elite Studio with Private Entrance in New Cairo,Cairo,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12547305,Three B-Rooms Chalet - Mountain View North Coast,Ras Elhekma,Caravan,1 full bed | 2 twin beds | 2 twin beds,6,0,0,1,1,0,0,0,0,0,0
+12626384,"stylish cozy studio in the center of downtown, Cairo (updated prices 2025)",Cairo,One-Bedroom Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+14494873,Eamar tower 2,Tanta,Two-Bedroom Apartment,"2 full beds | 1 king bed, 1 sofa bed",7,1,0,1,0,1,0,0,0,0,0
+5073448,The Wind Farm,Dahab,Double Room with Garden View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+5073448,The Wind Farm,Dahab,Apartment with Sea View,1 queen bed | 2 twin beds | 1 sofa bed,5,0,1,0,1,1,0,0,0,0,1
+5073448,The Wind Farm,Dahab,Deluxe Bungalow with Garden View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+5073448,The Wind Farm,Dahab,Superior Studio,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+5073448,The Wind Farm,Dahab,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+5073448,The Wind Farm,Dahab,Family Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+5073448,The Wind Farm,Dahab,Deluxe Double Room with Sea View,2 twin beds,2,0,0,0,1,0,0,0,0,0,1
+11871809,A Cozy Boho Apartment,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds | 1 sofa bed,5,0,0,1,1,1,0,0,0,0,0
+12008654,2 BR Downtown Sharm El Sheikh Free Wifi,Sharm El Sheikh,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Two-Bedroom Apartment,1 king bed | 1 king bed,5,1,0,0,0,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Three-Bedroom Apartment,1 king bed | 1 king bed | 2 twin beds,7,1,0,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Apartment with Balcony,1 king bed | 1 king bed | 2 twin beds,7,1,0,0,1,0,0,0,0,1,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Deluxe Villa,1 queen bed | 1 queen bed | 2 twin beds | 1 twin bed,9,0,1,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Deluxe Apartment,1 queen bed | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Two-Bedroom Apartment,1 twin bed | 1 twin bed,5,0,0,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Villa with Private Pool,1 queen bed | 1 queen bed | 2 twin beds | 1 twin bed,8,0,1,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Apartment with Terrace,1 queen bed | 1 full bed | 1 full bed,7,0,1,1,0,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Three-Bedroom Apartment - High Floor,1 queen bed | 2 twin beds | 2 twin beds,7,0,1,0,1,0,0,0,0,0,0
+8848655,VESTA - Cairo Festival City Residence,Cairo,Apartment with View and Balcony,,7,0,0,0,0,0,0,0,0,1,0
+12829106,Three Sisters Villa,Cairo,Two-Bedroom Apartment,"1 full bed, 1 sofa bed | 1 full bed",5,0,0,1,0,1,0,0,0,0,0
+12990687,El Gouna west golf Y12,Hurghada,One-Bedroom Apartment,"1 twin bed, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+12386939,Cozy Studio in The Lighthouse Area,Dahab,One-Bedroom Chalet,"2 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+6997863,The Spot el assalaa apartments,Dahab,Apartment with Balcony,"1 twin bed, 1 queen bed | 2 twin beds",5,0,1,0,1,0,0,0,0,1,0
+6997863,The Spot el assalaa apartments,Dahab,Apartment with Terrace,"1 twin bed, 1 full bed | 2 full beds",5,0,0,1,1,0,0,0,0,0,0
+6997863,The Spot el assalaa apartments,Dahab,Apartment with Balcony,"1 full bed | 1 twin bed, 1 full bed",5,0,0,1,1,0,0,0,0,1,0
+6997863,The Spot el assalaa apartments,Dahab,Apartment with Terrace,"1 twin bed, 1 full bed | 2 twin beds | 1 sofa bed",6,0,0,1,1,1,0,0,0,0,0
+15000566,Apartments near Tahrir Square,Cairo,Two-Bedroom Studio Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+15000566,Apartments near Tahrir Square,Cairo,One-Bedroom Apartment,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+15000566,Apartments near Tahrir Square,Cairo,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+12975260,Penthouse in Maadi,Cairo,One-Bedroom Apartment,"1 twin bed, 1 full bed",2,0,0,1,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Junior Suite,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Superior King Garden View (Bangalow),1 king bed,3,1,0,0,0,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Superior Twin Garden view (Bungalow),"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Superior Twin Nile View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Superior King Nile View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Deluxe King Nile View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Deluxe Twin Nile View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Classic King Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Classic Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Deluxe Twin Room,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Twin Room with City View,"1 twin bed, 1 full bed",2,0,0,1,1,0,0,0,0,0,0
+16136,Steigenberger Resort Achti,Luxor,Superior Twin Plus Garden View (Bungalow),2 full beds,3,0,0,1,0,0,0,0,0,0,0
+13704070,Zamalek studio S7,Cairo,One-Bedroom Apartment,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+13231723,Modern Retreat with Red Sea View - Fanadir bay,Hurghada,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+9431486,Nile View Panoramique and Garden West bank,Luxor,Apartment with Lake View,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+9431486,Nile View Panoramique and Garden West bank,Luxor,Apartment with Garden View,1 queen bed | 2 twin beds | 1 sofa bed,5,0,1,0,1,1,0,0,0,0,0
+4916553,Labib Guest House,Aswan,Economy Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+4916553,Labib Guest House,Aswan,Budget Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+4916553,Labib Guest House,Aswan,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+4916553,Labib Guest House,Aswan,Deluxe Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+4916553,Labib Guest House,Aswan,Deluxe Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+4916553,Labib Guest House,Aswan,Twin Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13638302,Soft Hotel,Cairo,Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13638302,Soft Hotel,Cairo,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+13638302,Soft Hotel,Cairo,Deluxe Queen Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13638302,Soft Hotel,Cairo,Double or Twin Room with View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12910489,Delightful Gateway in Mangroovy,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+14856286,Chic Boho Vibes Apart -Smart Home 2BR - New Cairo - Family only retreat,Cairo,Two-Room Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+14218261,Luxury serviced apartments,Hurghada,Studio,"2 twin beds, 1 sofa bed",5,0,0,0,1,1,0,0,0,0,0
+3354393,Chalet in Belagio Ain Sokhna,Ain Sokhna,Two-Bedroom Chalet,"2 twin beds, 1 sofa bed, 1 queen bed",6,0,1,0,1,1,0,0,0,0,0
+9465736,Lucky House,Luxor,Two-Bedroom Apartment,1 full bed | 1 twin bed,3,0,0,1,1,0,0,0,0,0,0
+9465736,Lucky House,Luxor,Apartment with Balcony,1 queen bed | 1 full bed,3,0,1,1,0,0,0,0,0,1,0
+10119665,veranda sahl hasheesh resort,Hurghada,One-Bedroom Apartment,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+8856189,Lovely 2-bedrooms Apartment with Garden view in Madinaty,Cairo,Two-Bedroom Apartment,1 king bed | 1 full bed | 1 sofa bed,5,1,0,1,0,1,0,0,0,0,0
+13505341,Upper Egypt House,Luxor,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+14427073,Legacy Lodge Heliopolis,Cairo,Three-Bedroom Apartment with View,1 queen bed | 1 twin bed | 2 twin beds,5,0,1,0,1,0,0,0,0,0,0
+14960101,Garden City Suites Downtown,Cairo,Deluxe Queen Suite,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+14960101,Garden City Suites Downtown,Cairo,Deluxe Double or Twin Room with City View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+14960101,Garden City Suites Downtown,Cairo,Triple Room with City View,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+14960101,Garden City Suites Downtown,Cairo,Deluxe Family Suite,"2 twin beds, 1 queen bed",4,0,1,0,1,0,0,0,0,0,0
+14960101,Garden City Suites Downtown,Cairo,Deluxe King Suite,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12851725,3 bedroom apartment in Rehab city,Cairo,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 1 full bed | 2 sofa beds,8,0,1,1,0,1,0,0,0,0,0
+15016838,Frida in Assala a seaside home with terrace,Dahab,One-Bedroom Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+8512458,Mangroovy Gouna 1 BR apartment,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+11451990,Luxurious Lake View Flat,Cairo,One-Bedroom Apartment,"2 twin beds, 1 king bed | 2 sofa beds",4,1,0,0,1,1,0,0,0,0,0
+13781991,ground junior chalet in hacienda bay with garden exh9,El Alamein,Three-Bedroom Chalet,1 queen bed | 1 full bed,6,0,1,1,0,0,0,0,0,0,0
+12682123,The House of The Guest,Cairo,Deluxe Double Room with Balcony,1 twin bed,2,0,0,0,1,0,0,0,0,1,0
+13538319,Luxury 4BR Apartment Pool View,Cairo,Four-Bedroom Deluxe Apartment,1 king bed | 2 twin beds | 2 twin beds | 1 full bed,8,1,0,1,1,0,0,0,0,0,0
+14258015,Cozy family apartment three bedrooms in heart of Cairo,Cairo,Three-Bedroom Apartment with Balcony,1 queen bed | 1 twin bed | 1 twin bed | 1 sofa bed,6,0,1,0,1,1,0,0,0,1,0
+8854480,"MARASSI Marina for CPL,Group,family 1BR 3BD near of SOL beach",El Alamein,One-Bedroom Apartment,"2 twin beds, 1 king bed | 1 sofa bed",4,1,0,0,1,1,0,0,0,0,0
+9623834,ALShawarbi Plaza Hotel,Cairo,Twin Room with Bathroom,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9623834,ALShawarbi Plaza Hotel,Cairo,Standard Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+9623834,ALShawarbi Plaza Hotel,Cairo,Triple Room with Private Bathroom,3 twin beds,3,0,0,0,1,0,0,1,0,0,0
+9623834,ALShawarbi Plaza Hotel,Cairo,Quadruple Room with Bathroom,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+9623834,ALShawarbi Plaza Hotel,Cairo,King Suite with Balcony,"1 twin bed, 1 sofa bed, 1 queen bed | 1 sofa bed",5,0,1,0,1,1,0,0,0,1,0
+9623834,ALShawarbi Plaza Hotel,Cairo,Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+9623834,ALShawarbi Plaza Hotel,Cairo,Standard Triple Studio,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11056624,Luxury Inn: 3BR Amazing Garden View in Madinaty B6,Madinaty,Three-Bedroom Premium Apartment with Balcony,1 queen bed | 2 full beds | 2 full beds | 1 sofa bed,7,0,1,1,0,1,0,0,0,1,0
+14521292,3BR Duplex with Rooftop Oasis in the Heart of Einbay,Ain Sokhna,Duplex Apartment,1 queen bed | 1 queen bed | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+10658732,Safir Marsa Matrouh Resort,Marsa Matruh,Standard Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10658732,Safir Marsa Matrouh Resort,Marsa Matruh,Deluxe Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10658732,Safir Marsa Matrouh Resort,Marsa Matruh,Deluxe King Room,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+10658732,Safir Marsa Matrouh Resort,Marsa Matruh,Suite with Lake View,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+10658732,Safir Marsa Matrouh Resort,Marsa Matruh,Family Suite with Balcony,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,1,0
+12429709,panoramic Sea View Hurghada,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,2,0,0,1,0,1,0,0,0,0,0
+445172,Faraana Heights Aqua Park,Sharm El Sheikh,Standard Double or Twin Room with Garden / Pool View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+445172,Faraana Heights Aqua Park,Sharm El Sheikh,Duplex Suite,"1 full bed, 2 sofa beds",3,0,0,1,0,1,0,0,0,0,0
+445172,Faraana Heights Aqua Park,Sharm El Sheikh,Triple Room with Garden or Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+445172,Faraana Heights Aqua Park,Sharm El Sheikh,Superior Double or Twin Room with Sea View,2 twin beds,2,0,0,0,1,0,0,0,0,0,1
+445172,Faraana Heights Aqua Park,Sharm El Sheikh,Superior Triple Room with Sea View,2 twin beds,3,0,0,0,1,0,0,0,0,0,1
+13708363,Retro Nile View apartment,Cairo,Two-Bedroom Apartment,1 king bed,5,1,0,0,0,0,0,0,0,0,0
+10483806,Dahab Relax Studio 2,Dahab,One-Bedroom Apartment,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,0
+14229309,New Cairo Chic Studio 3,Cairo,Double Room with Private Bathroom,2 full beds,7,0,0,1,0,0,0,1,0,0,0
+16095,Novotel Cairo Airport,Cairo,Standard Twin Room with Sofa,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,Standard Double Room with Sofa Bed,"1 king bed, 1 sofa bed",3,1,0,0,0,1,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,Superior Double Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,Superior Double Room - Pool Side,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,Superior King Suite,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,Superior Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,Superior Twin Room with Pool View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+16095,Novotel Cairo Airport,Cairo,King Suite with Sofa,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+9551088,BYTK - La Casa Del Sol,Hurghada,Three-Bedroom Villa,"2 twin beds, 2 queen beds",6,0,1,0,1,0,0,0,0,0,0
+12683647,Al Dora Resort All Inclusive Hotel,Hurghada,Deluxe Double or Twin Room with City View,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+12683647,Al Dora Resort All Inclusive Hotel,Hurghada,Deluxe Double or Twin Room with Sea View,1 queen bed,2,0,1,0,0,0,0,0,0,0,1
+12683647,Al Dora Resort All Inclusive Hotel,Hurghada,Superior Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+12683647,Al Dora Resort All Inclusive Hotel,Hurghada,Family Suite,"2 full beds, 1 queen bed",4,0,1,1,0,0,0,0,0,0,0
+12211991,Romantic Cozy Studio Bali Gouna,Hurghada,One-Bedroom House,2 full beds,2,0,0,1,0,0,0,0,0,0,0
+14163504,New Studio at La Hacienda - Ras sedr ??? ??? - ????????,Ras Sedr,One-Bedroom Apartment,,5,0,0,0,0,0,0,0,0,0,0
+10322026,Grand Madinaty New Cairo,Madinaty,Two-Bedroom Apartment,1 king bed | 2 twin beds,5,1,0,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Deluxe Double Room with Window and Pyramids View,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Triple Room with Window and Pyramids View,3 twin beds,5,0,0,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Deluxe Triple Room With Pyramids View,3 twin beds,5,0,0,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Large Double or Twin Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Economy Double Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Deluxe Family Room,2 king beds,4,1,0,0,0,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Budget Triple Room,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Family Studio,"1 twin bed, 2 king beds",5,1,0,0,1,0,0,0,0,0,0
+5629820,Sahara Pyramids Inn,Giza,Double Room with Mountain View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1567990,Venice Hosokawaya,Cairo,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+1567990,Venice Hosokawaya,Cairo,Double Room with Private Bathroom,1 full bed,2,0,0,1,0,0,0,1,0,0,0
+1567990,Venice Hosokawaya,Cairo,Twin Room with Bathroom,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+1567990,Venice Hosokawaya,Cairo,Twin Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+1567990,Venice Hosokawaya,Cairo,Bed in 6-Bed Female Dormitory Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+1567990,Venice Hosokawaya,Cairo,Single Bed in Male Dormitory Room with Shared Bathroom,1 twin bed,1,0,0,0,1,0,0,0,1,0,0
+1567990,Venice Hosokawaya,Cairo,Triple Room with Shared Bathroom,3 twin beds,3,0,0,0,1,0,0,0,1,0,0
+10536838,Apartment at New Cairo,Cairo,Three-Bedroom Apartment,1 king bed | 1 full bed | 2 twin beds,6,1,0,1,1,0,0,0,0,0,0
+10754789,Villa in a compound with a rooftop in sheikh zayed,Sheikh Zayed,Two-Bedroom House,1 king bed | 2 twin beds | 1 sofa bed,5,1,0,0,1,1,0,0,0,0,0
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Triple Room,"3 twin beds, 1 sofa bed",3,0,0,0,1,1,0,0,0,0,0
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Single Room with Sea View,1 twin bed,2,0,0,0,1,0,0,0,0,0,1
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Double Room with Sea View,"1 king bed, 1 sofa bed",2,1,0,0,0,1,0,0,0,0,1
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Quadruple Room with Sea View,"2 twin beds, 1 king bed, 1 sofa bed",4,1,0,0,1,1,0,0,0,0,1
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Twin Room with Sea View,"2 twin beds, 1 sofa bed",2,0,0,0,1,1,0,0,0,0,1
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Family Room with Sea View,"3 twin beds, 1 king bed, 1 sofa bed",5,1,0,0,1,1,0,0,0,0,1
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Junior Suite with Private Pool,"1 king bed | 2 twin beds, 1 sofa bed | 1 sofa bed",4,1,0,0,1,1,0,0,0,0,0
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Suite with Private Pool,1 king bed | 2 twin beds | 2 twin beds | 1 sofa bed,7,1,0,0,1,1,0,0,0,0,0
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Deluxe Suite with Sea View,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,1
+13834769,Juliana Beach Resort by VISION HURGHADA,Hurghada,Family Suite,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+12410332,Flattering 2BDR - 5 min to Airport,Cairo,Apartment,1 queen bed | 1 queen bed | 1 sofa bed,5,0,1,0,0,1,0,0,0,0,0
+2715330,Diamond Arabia with Wi Fi,Hurghada,One-Bedroom Chalet,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+12458452,1832 Haven Residence - 2br - Central,Cairo,Two-Bedroom Apartment,,4,0,0,0,0,0,0,0,0,0,0
+12286866,La Casa Del Rey Downtown Cairo,Cairo,Suite with Balcony,1 queen bed | 2 sofa beds,4,0,1,0,0,1,0,0,0,1,0
+12286866,La Casa Del Rey Downtown Cairo,Cairo,Apartment with View and Balcony,2 twin beds | 1 queen bed,6,0,1,0,1,0,0,0,0,1,0
+1985306,Villa 5 with Private Pool,Fayed,Villa with Private Pool,1 queen bed | 2 twin beds | 2 twin beds | 1 twin bed | 1 sofa bed,12,0,1,0,1,1,0,0,0,0,0
+13039725,Cairo Apartment by Airport,Cairo,Three-Bedroom Apartment,2 twin beds | 1 queen bed,5,0,1,0,1,0,0,0,0,0,0
+10655986,Elite apartment in private villa in new cairo 90th street in villa 255 Panafsig 11,Cairo,Apartment,1 queen bed | 2 full beds | 2 full beds | 3 sofa beds,8,0,1,1,0,1,0,0,0,0,0
+13432752,Bali-Style 1BR 10 Min 2 Downtown,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Special Offer - Standard Room with Garden View - Egyptians and Residents Only,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Special Offer - Family Room - Egyptians and Residents Only,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Standard Room with Garden View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Deluxe Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Kids Den Room,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Family Room,"1 full bed, 2 sofa beds",4,0,0,1,0,1,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Family Superior Beach Front Room,"1 full bed, 2 sofa beds",4,0,0,1,0,1,0,0,0,0,0
+1070735,Coral Sea Waterworld Sharm El Sheikh,Sharm El Sheikh,Family Suite,1 full bed,5,0,0,1,0,0,0,0,0,0,0
+13040829,The 2 BDR Pyramids Pictorial Place in Giza,Giza,Apartment,1 king bed | 1 queen bed,4,1,1,0,0,0,0,0,0,0,0
+13060613,Pyramid Heights Apartments,Cairo,Two-Bedroom Apartment,2 full beds | 1 king bed | 1 sofa bed,5,1,0,1,0,1,0,0,0,0,0
+12769761,Scenic Lakefront Villa Escape,El Alamein,Villa,"1 queen bed | 1 queen bed | 1 queen bed | 1 sofa bed, 1 queen bed | 2 sofa beds",11,0,1,0,0,1,0,0,0,0,0
+12858437,Modern chic rooftop studio,Sheikh Zayed,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13886488,Elegant SeaView Apartment,Alexandria,Three-Bedroom Apartment,"1 full bed | 1 twin bed, 1 futon bed | 1 twin bed, 1 futon bed",6,0,0,1,1,0,0,0,0,0,0
+12193628,VESTA - Nile Zamalek Residence,Cairo,Duplex Apartment,1 king bed | 1 king bed | 2 twin beds,6,1,0,0,1,0,0,0,0,0,0
+12193628,VESTA - Nile Zamalek Residence,Cairo,Three-Bedroom Premium Apartment with Balcony,,7,0,0,0,0,0,0,0,0,1,0
+10519821,The Healing Room,Hurghada,One-Bedroom Apartment,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+10602445,Pyramids & Grand Museum Apartment,Giza,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+11411880,White Villa with open lagoon view,Hurghada,Three-Bedroom Villa,1 king bed | 2 twin beds | 2 twin beds,6,1,0,0,1,0,0,0,0,0,0
+9858113,Marassi 4bedroom marina sea view 305,El Alamein,Apartment,"2 twin beds, 3 queen beds",8,0,1,0,1,0,0,0,0,0,0
+13637207,"Luxury 4Bdr Villa Private Pool Cyan, El Gouna",Hurghada,Villa,1 king bed | 1 king bed | 1 king bed | 1 king bed | 1 twin bed,9,1,0,0,1,0,0,0,0,0,0
+12827830,"Hot Tub on the Pyramid view, a bohemian dream",Cairo,Two-Bedroom Apartment,"1 king bed, 1 sofa bed | 1 queen bed | 1 sofa bed",6,1,1,0,0,1,0,0,0,0,0
+14214211,Elegant 2BR Seaview Hotel Suite,El Alamein,Two-Bedroom Apartment,1 queen bed,7,0,1,0,0,0,0,0,0,0,0
+11985526,Ultimate Boho Chalet w Garden in Azha - Sokhna,Ain Sokhna,Two-Bedroom Apartment,2 twin beds | 1 queen bed | 1 sofa bed,4,0,1,0,1,1,0,0,0,0,0
+268735,Taghaghien Island Resort,Siwa,Double Room with Lake View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+268735,Taghaghien Island Resort,Siwa,Bungalow with Sea View,2 twin beds,2,0,0,0,1,0,0,0,0,0,1
+268735,Taghaghien Island Resort,Siwa,Single Room with Bathroom,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+268735,Taghaghien Island Resort,Siwa,Double Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+11850584,Grensha Pyramids inn,Giza,Double Room with Balcony,"1 twin bed, 1 full bed",4,0,0,1,1,0,0,0,0,1,0
+11850584,Grensha Pyramids inn,Giza,Twin Room with Mountain View,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+11850584,Grensha Pyramids inn,Giza,Triple Room with Mountain View,3 twin beds,5,0,0,0,1,0,0,0,0,0,0
+11850584,Grensha Pyramids inn,Giza,Twin Room with Garden View,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+13949343,Al Saraya Sahl Hasheesh by Peaks One Bedroom Apartment with Pool View C201,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+13747838,Dar misr,Cairo,Deluxe Double Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13747838,Dar misr,Cairo,Budget Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+13747838,Dar misr,Cairo,Standard Studio,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13747838,Dar misr,Cairo,Standard Triple Studio,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+11806762,2 floors apt with pool in Porto,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+13921480,"Dreamy 1BR in Italian Compound, Nubia, El Gouna",Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+2632200,Mangrove Bay Resort,Quseir,Bungalow with Sea View,2 twin beds,2,0,0,0,1,0,0,0,0,0,1
+2632200,Mangrove Bay Resort,Quseir,Bungalow with Garden View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+2632200,Mangrove Bay Resort,Quseir,Bungalow,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13208268,Rooftop Maadi Degla Cairo View Galal Designs,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+13120693,Guest house science W 1,Marsa Alam City,One-Bedroom Apartment,"2 twin beds, 1 full bed | 6 sofa beds",6,0,0,1,1,1,0,0,0,0,0
+3222338,Holiday Rooms Domina Coral Bay,Sharm El Sheikh,Double Room with Sea View,"1 queen bed, 1 futon bed",2,0,1,0,0,0,0,0,0,0,1
+10882994,Aqua palms B410 with Wi-Fi,Hurghada,One-Bedroom Apartment,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+13281818,Vlasta Apartment ?R,Hurghada,Two-Bedroom Apartment,"1 full bed | 1 king bed, 1 sofa bed | 1 sofa bed",3,1,0,1,0,1,0,0,0,0,0
+12894083,Tranquil 2BR in Shedwan I El Gouna I Pool and Lagoon View,Hurghada,Two-Bedroom Apartment with Terrace,,4,0,0,0,0,0,0,0,0,0,0
+10696227,Family Getaway Chalet in Port Said,Port Said,Chalet,1 king bed | 2 full beds | 1 sofa bed,6,1,0,1,0,1,0,0,0,0,0
+7233419,Villa in Nasr city,Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 2 twin beds | 1 sofa bed,7,0,1,0,1,1,0,0,0,0,0
+13571950,Degla View compound,Cairo,Three-Bedroom Apartment,1 king bed | 2 twin beds | 1 sofa bed,7,1,0,0,1,1,0,0,0,0,0
+9274325,Kato Waidi Nubian Resort,Aswan,Double or Twin Room with View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9274325,Kato Waidi Nubian Resort,Aswan,Deluxe Double or Twin Room with River View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9274325,Kato Waidi Nubian Resort,Aswan,Budget Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9274325,Kato Waidi Nubian Resort,Aswan,Deluxe Triple Room with Sea View,"1 twin bed, 1 king bed",3,1,0,0,1,0,0,0,0,0,1
+9274325,Kato Waidi Nubian Resort,Aswan,Suite with River View,"1 twin bed, 1 king bed",3,1,0,0,1,0,0,0,0,0,0
+9274325,Kato Waidi Nubian Resort,Aswan,Budget Triple Room,"3 twin beds, 1 king bed",3,1,0,0,1,0,0,0,0,0,0
+13799894,La Rosa Empire Hotel-Ain Sokhna,Suez,Double Room with Pool View,"2 twin beds, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+13799894,La Rosa Empire Hotel-Ain Sokhna,Suez,Deluxe Double Room with Sea View,"2 twin beds, 1 full bed",3,0,0,1,1,0,0,0,0,0,1
+13799894,La Rosa Empire Hotel-Ain Sokhna,Suez,Double Room with Garden View,"2 twin beds, 1 king bed",3,1,0,0,1,0,0,0,0,0,0
+13799894,La Rosa Empire Hotel-Ain Sokhna,Suez,Deluxe Suite with Sea View,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,1
+10794105,The Green Cozy Home at Madinaty,Madinaty,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+10202655,Marina Hills Residence,El Alamein,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10202655,Marina Hills Residence,El Alamein,Two-Bedroom Apartment,2 twin beds | 1 sofa bed,3,0,0,0,1,1,0,0,0,0,0
+10390172,The Golfer's Haven - FAMILIES ONLY- Chalet in Golf Porto Marina,El Alamein,Two-Bedroom Chalet,1 full bed | 2 twin beds | 1 sofa bed,7,0,0,1,1,1,0,0,0,0,0
+8841518,The white villas (TWV),Ras Sedr,Three-Bedroom Villa,1 queen bed | 1 queen bed | 1 king bed | 2 sofa beds,7,1,1,0,0,1,0,0,0,0,0
+14241337,22 by spacey #48 Studio in Maadi,Cairo,Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+10750386,King Khafren View INN,Cairo,Suite with Pyramids View & Jacuzzi,"1 twin bed, 2 queen beds",5,0,1,0,1,0,0,0,0,0,0
+10750386,King Khafren View INN,Cairo,Deluxe Double Room with Pyramids View & Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+10750386,King Khafren View INN,Cairo,Deluxe Double Room with Pyramids View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10750386,King Khafren View INN,Cairo,Deluxe Double Room with Pyramids View & Jacuzzi,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10750386,King Khafren View INN,Cairo,Deluxe Twin Room with Pyramids View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10750386,King Khafren View INN,Cairo,Standard Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11451613,Zamalek Retreat: Premium Stay with Nile View,Cairo,Three-Bedroom Apartment,1 king bed | 2 full beds | 1 king bed | 1 sofa bed | 1 sofa bed,6,1,0,1,0,1,0,0,0,0,0
+6285417,Extremely Private Villa with Optional Pool Heating,Hurghada,Vacation Home,"3 twin beds, 2 king beds, 1 sofa bed",6,1,0,0,1,1,0,0,0,0,0
+9449333,Royal Vibe Stay,Cairo,Two-Bedroom Apartment,"2 full beds, 1 king bed, 2 sofa beds",6,1,0,1,0,1,0,0,0,0,0
+11735273,2-BR Penthouse with roof terrace in Abu Tig Marina,Hurghada,Two-Bedroom Apartment,1 queen bed | 1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+11590448,TIA Boutique Nile Cruise - Every Monday from Luxor for 04 & 07 Nights - Every Friday From Aswan for 03 & 07 Nights,Luxor,Superior King Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+11590448,TIA Boutique Nile Cruise - Every Monday from Luxor for 04 & 07 Nights - Every Friday From Aswan for 03 & 07 Nights,Luxor,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+11590448,TIA Boutique Nile Cruise - Every Monday from Luxor for 04 & 07 Nights - Every Friday From Aswan for 03 & 07 Nights,Luxor,Superior Double or Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14998107,Luxury Villa Zayed Khan Family Stay,6th of October,Deluxe Villa,1 queen bed | 1 queen bed | 2 twin beds | 1 queen bed | 1 sofa bed | 1 sofa bed,10,0,1,0,1,1,0,0,0,0,0
+876825,Regency Hotel Alexandria,Alexandria,Standard Twin Room with Sea Side View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+876825,Regency Hotel Alexandria,Alexandria,Suite with Sea View,2 twin beds | 1 sofa bed,2,0,0,0,1,1,0,0,0,0,1
+13908671,Holom Abu State House double bedroom infront of the pyramids gate with breakfast,Giza,Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13853684,Elegant garden view 3BR,Cairo,Three-Bedroom Apartment,1 king bed | 1 sofa bed,7,1,0,0,0,1,0,0,0,0,0
+12259023,Studio Golf porto Marina,El Alamein,One-Bedroom Apartment,1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,0
+14470208,cozy room1 Hurgada a room in apartment,Hurghada,One-Bedroom Apartment,1 full bed,1,0,0,1,0,0,0,0,0,0,0
+14787405,Gcribs Onebedroom Elgouna,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+13940765,Five minutes to pyramids,Giza,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 3 sofa beds,7,0,1,0,1,1,0,0,0,0,0
+14358393,"For rent Lagoon view Cabin at Hacienda Bay, North Coast, Egypt",El Alamein,One-Bedroom House,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+12341073,studio in lea Marassi north coast,El Alamein,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+11130084,Majestic Oasis at Al Rehab City,Cairo,Two-Bedroom Apartment,2 full beds | 1 king bed,4,1,0,1,0,0,0,0,0,0,0
+10807110,AlaskaPyramidsView,Giza,Double Room with Private Bathroom,1 full bed,2,0,0,1,0,0,0,1,0,0,0
+10807110,AlaskaPyramidsView,Giza,Queen Room with Balcony,1 full bed,2,0,0,1,0,0,0,0,0,1,0
+10807110,AlaskaPyramidsView,Giza,Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+10807110,AlaskaPyramidsView,Giza,Double or Twin Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+10807110,AlaskaPyramidsView,Giza,Triple Room with Bathroom,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10807110,AlaskaPyramidsView,Giza,Double or Twin Room with Bathroom,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14658375,Gleem pearl luxury apartment,Alexandria,Two-Bedroom Apartment,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+12602025,furnished Hotel apartment with Private Garden B8,Madinaty,One-Bedroom Apartment,"2 twin beds, 2 full beds",6,0,0,1,1,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Holiday Home,1 king bed | 2 twin beds,4,1,0,0,1,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Two-Bedroom House,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Holiday Home,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Holiday Home,1 king bed | 1 king bed,4,1,0,0,0,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Two-Bedroom House,1 queen bed | 1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Two-Bedroom House,2 queen beds | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Two-Bedroom House,2 twin beds | 1 queen bed,4,0,1,0,1,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Three-Bedroom Holiday Home,1 queen bed | 1 queen bed | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+12598648,Apartments at Vida Marassi By Birdnest,El Alamein,Two-Bedroom House,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12066134,Modern home open green view Sunny Bright,Cairo,Three-Bedroom Apartment,"1 full bed | 1 twin bed, 1 full bed, 1 king bed, 1 queen bed | 2 twin beds, 1 full bed, 1 king bed, 1 queen bed | 1 sofa bed",18,1,1,1,1,1,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Standard Single Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Standard Double or Twin Room,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Standard Triple Room,3 twin beds,4,0,0,0,1,0,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Economy Double or Twin Room,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Economy Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Comfort Quadruple Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+1176503,Naama Blue Hotel,Sharm El Sheikh,Economy Triple Room,3 twin beds,4,0,0,0,1,0,0,0,0,0,0
+11919759,"Marassi Boutique Hotel-Marina 1, El Alamein (updated prices 2025)",El Alamein,Superior Marina view,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11919759,"Marassi Boutique Hotel-Marina 1, El Alamein (updated prices 2025)",El Alamein,Superior Lake view,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+497199,Taba Sands Hotel & Casino,Taba,Standard Room with Mountain View,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+497199,Taba Sands Hotel & Casino,Taba,Triple Room with Mountain View,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+4652937,Mansoura apartment infront of KFC,Mansoura,Two-Bedroom Apartment,3 twin beds | 1 full bed | 1 sofa bed | 1 sofa bed,7,0,0,1,1,1,0,0,0,0,0
+5084450,Elephant House with Sea View,Hurghada,Apartment with Sea View,1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,1
+9171629,Two Bedroom at Sunny Lakes Resort,Sharm El Sheikh,Two-Bedroom Apartment,"1 bunk bed, 1 sofa bed, 1 queen bed",4,0,1,0,0,1,1,0,0,0,0
+13139867,Grand Square Hostel Luxor,Luxor,4-Bed Male Dormitory Room,4 twin beds,4,0,0,0,1,0,0,0,0,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Bed in 4-Bed Female Dormitory Room,1 twin bed,4,0,0,0,1,0,0,0,0,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Double or Twin Room with Shared Bathroom,2 twin beds,2,0,0,0,1,0,0,0,1,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Double or Twin Room with Private Bathroom,2 twin beds,2,0,0,0,1,0,0,1,0,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Economy Triple Room with Shared Bathroom,3 twin beds,3,0,0,0,1,0,0,0,1,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Triple Room with Private Bathroom,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,1,0,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+13139867,Grand Square Hostel Luxor,Luxor,Single Room with Private Bathroom,1 twin bed,1,0,0,0,1,0,0,1,0,0,0
+14748998,flat in Hurghada Sheraton Metro street,Hurghada,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 2 sofa beds,6,0,1,0,1,1,0,0,0,0,0
+14776204,"2BHK, 90s street, in front of Hydepark & Mivida",Cairo,One-Bedroom Apartment,1 full bed | 1 sofa bed,5,0,0,1,0,1,0,0,0,0,0
+10132604,BS Lodging 15 - Next to Dream Beach,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+8690809,Golden Palace Marina Hotel,El Alamein,Deluxe Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+8690809,Golden Palace Marina Hotel,El Alamein,Junior Suite,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+8690809,Golden Palace Marina Hotel,El Alamein,Family Suite,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0
+8690809,Golden Palace Marina Hotel,El Alamein,Twin Room with Lake View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14963423,Nile View,Cairo,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14963423,Nile View,Cairo,Superior Double Room,3 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14963423,Nile View,Cairo,Luxury Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14963423,Nile View,Cairo,Deluxe Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+305919,Basma Hotel Aswan,Aswan,Deluxe Double Room Nile View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+305919,Basma Hotel Aswan,Aswan,King Suite,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+305919,Basma Hotel Aswan,Aswan,Deluxe Double or Twin Room with City View,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+305919,Basma Hotel Aswan,Aswan,Superior Deluxe Double or Twin Room,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+305919,Basma Hotel Aswan,Aswan,Deluxe Double or Twin Room with Pool View,"2 twin beds, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+305919,Basma Hotel Aswan,Aswan,Double or Twin Room with Garden View,"2 twin beds, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+1566172,26th of July Apartments,Alexandria,Three-Bedroom Apartment with Sea View,2 twin beds | 2 twin beds | 1 full bed,7,0,0,1,1,0,0,0,0,0,1
+1566172,26th of July Apartments,Alexandria,Two-Bedroom Apartment Side Sea View,2 twin beds,5,0,0,0,1,0,0,0,0,0,1
+1566172,26th of July Apartments,Alexandria,Three-Bedroom Apartment,2 full beds | 2 full beds | 2 full beds | 2 sofa beds,7,0,0,1,0,1,0,0,0,0,0
+1566172,26th of July Apartments,Alexandria,Two-Bedroom Apartment,2 full beds | 2 full beds | 2 sofa beds,5,0,0,1,0,1,0,0,0,0,0
+12147506,Amazing Marassi north coast 3bedroom Marina view Chalet Marina 208,El Alamein,Three-Bedroom Apartment with Lake View,1 queen bed | 2 twin beds | 1 full bed,6,0,1,1,1,0,0,0,0,0,0
+10079683,Royal Mountain,Luxor,Three-Bedroom Apartment,1 king bed | 2 full beds | 2 full beds,6,1,0,1,0,0,0,0,0,0,0
+10079683,Royal Mountain,Luxor,One-Bedroom Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+10079683,Royal Mountain,Luxor,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12679097,Nasr city studio with terrace,Cairo,One-Bedroom Apartment,1 full bed | 2 sofa beds,4,0,0,1,0,1,0,0,0,0,0
+13066447,"garden villa apartment 125A, Cairo (updated prices 2025)",Cairo,Two-Bedroom Apartment,1 full bed,5,0,0,1,0,0,0,0,0,0,0
+5535490,Point 11 Residence,Cairo,Double Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+5535490,Point 11 Residence,Cairo,Double Room with Balcony,2 twin beds,4,0,0,0,1,0,0,0,0,1,0
+5535490,Point 11 Residence,Cairo,Large Double Room,2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+5535490,Point 11 Residence,Cairo,Luxury Triple Room,3 twin beds,5,0,0,0,1,0,0,0,0,0,0
+5535490,Point 11 Residence,Cairo,Superior Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+5535490,Point 11 Residence,Cairo,Superior King Room,1 king bed,4,1,0,0,0,0,0,0,0,0,0
+6974545,Jewel Maadi Cabins and Club,Cairo,Standard Single Room,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+6974545,Jewel Maadi Cabins and Club,Cairo,Economy Double Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+6974545,Jewel Maadi Cabins and Club,Cairo,Junior Suite,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+6974545,Jewel Maadi Cabins and Club,Cairo,Economy Single Room (Egyptians Only),1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+6974545,Jewel Maadi Cabins and Club,Cairo,Budget Double Room (Egyptians Only),2 full beds,3,0,0,1,0,0,0,0,0,0,0
+6974545,Jewel Maadi Cabins and Club,Cairo,Junior Suite (Egyptians Only),1 queen bed | 1 sofa bed,3,0,1,0,0,1,0,0,0,0,0
+14491367,Chalet with garden Compound group 02,Alexandria,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 2 sofa beds,6,0,1,0,1,1,0,0,0,0,0
+14515431,Luxury apartment New Alamien,El Alamein,Two-Bedroom Apartment,"1 king bed, 1 sofa bed | 2 full beds | 1 sofa bed",8,1,0,1,0,1,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,King Hilton Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Family Room,1 full bed,4,0,0,1,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Deluxe King Suite,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive Junior Suite,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive King Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,King Room - Pool Floor,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Twin Room - Pool Floor,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive Suite,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive Presidential Suite,1 full bed,3,0,0,1,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Deluxe King Room with Kitchenette,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Deluxe King Room with Pool View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,King Executive superior Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Superior King Room with pool,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Superior Twin Room with Pool,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive Premier King Room,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Premier King Suite,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47706,Hilton Pyramids Golf,Giza,Executive Premier Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+1686697,Ajami Hotel Armed Forces Apartments,Alexandria,Two-Bedroom Apartment,2 twin beds | 2 twin beds,5,0,0,0,1,0,0,0,0,0,0
+13181778,Cozy Room 5 in Bayt Yakan - Historic Old Cairo,Cairo,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+47162,JAZ Fayrouz,Sharm El Sheikh,Junior Queen Suite,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+47162,JAZ Fayrouz,Sharm El Sheikh,"Standard, Queen or Twin Room Garden View",2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+47162,JAZ Fayrouz,Sharm El Sheikh,"Standard, Queen or Twin Room Side Sea View",2 twin beds,3,0,0,0,1,0,0,0,0,0,1
+47162,JAZ Fayrouz,Sharm El Sheikh,"Superior, Queen or Twin Bed, Pool View",2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+47162,JAZ Fayrouz,Sharm El Sheikh,"Deluxe, Queen or Twin Bed, Garden View",2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+8434367,Florenza Khamsin - sea view / free Wi-Fi,Hurghada,One-Bedroom Apartment,"1 full bed, 1 king bed",3,1,0,1,0,0,0,0,0,0,0
+10227691,Hurghada-Magawish Villa 1,Hurghada,One-Bedroom Villa,"6 twin beds, 1 king bed",8,1,0,0,1,0,0,0,0,0,0
+9502393,Luxury Inn: 3BR Amazing View in Madinaty12,Madinaty,Three-Bedroom Apartment with View,1 queen bed | 2 twin beds | 2 twin beds | 1 sofa bed,7,0,1,0,1,1,0,0,0,0,0
+12854651,"Golfview Studio Golf Estate ""402""",Cairo,One-Bedroom Apartment,1 full bed | 1 sofa bed,2,0,0,1,0,1,0,0,0,0,0
+9013120,"JAZ Neo Almazino, Almaza Bay",Cairo,Superior Twin Room with Garden View,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+14201414,Marsilia Beach 4 Sidi abdel Rahman North Coast,El Alamein,One-Bedroom Chalet,1 full bed | 4 sofa beds,9,0,0,1,0,1,0,0,0,0,0
+14021781,Hacienda Bay Senior Chalet,El Alamein,Chalet,2 twin beds | 1 king bed | 1 king bed | 1 king bed | 1 sofa bed,10,1,0,0,1,1,0,0,0,0,0
+2797995,Apartment in Porto Sokhna Pyramids for Families,Ain Sokhna,Chalet,1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+12850896,Sekhmet Appartement 3 chambres,Luxor,Three-Bedroom Apartment,1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+13100566,Secluded & Bespoke 1 BDR Apt with Pool View & Beach access,Hurghada,Apartment,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+14325718,Bohemia intercontintal,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12652178,"Scarabee, Zamalek",Cairo,Two-Bedroom Apartment,1 king bed | 3 twin beds,6,1,0,0,1,0,0,0,0,0,0
+10642511,Nobian House Studios #3,Luxor,One-Bedroom Apartment,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+13093837,Private villa in Hurghada,Hurghada,Villa,1 king bed | 1 king bed | 1 king bed | 2 twin beds,8,1,0,0,1,0,0,0,0,0,0
+14568120,"Serene 3BR Townhouse in Kamaran Gouna I Private Pool, Hurghada (updated prices 2025)",Hurghada,Three-Bedroom House,1 twin bed,6,0,0,0,1,0,0,0,0,0,0
+13715034,PLAGE Mountain View By Best of Bedz,El Alamein,Villa with Sea View,1 queen bed | 1 queen bed | 1 queen bed | 1 sofa bed,7,0,1,0,0,1,0,0,0,0,1
+9774248,Villa Khufu Pyramids Hotel,Giza,Double or Twin Room with Garden View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Standard Queen Room with Pyramids View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Deluxe Double or Twin Room with Pyramids View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Family Room with Balcony - Pyramids View,"1 king bed, 1 sofa bed",4,1,0,0,0,1,0,0,0,1,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Deluxe Double or Twin Room with Balcony - Pyramids View,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Suite with Terrace - Pyramids View,"2 twin beds, 1 sofa bed",4,0,0,0,1,1,0,0,0,0,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Deluxe Family Room with Pyramids View,"4 twin beds, 1 sofa bed",5,0,0,0,1,1,0,0,0,0,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Standard Double or Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+9774248,Villa Khufu Pyramids Hotel,Giza,Deluxe Double or Twin Room with Balcony,2 twin beds,2,0,0,0,1,0,0,0,0,1,0
+9003483,Alhejaz Luxurious Apartment,Cairo,Three-Bedroom Apartment,1 king bed | 2 twin beds | 1 twin bed | 1 sofa bed,6,1,0,0,1,1,0,0,0,0,0
+6275834,Senmut Luxory Apartments,Luxor,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+6275834,Senmut Luxory Apartments,Luxor,One-Bedroom Apartment,1 queen bed | 1 sofa bed,2,0,1,0,0,1,0,0,0,0,0
+13712364,Spacious 4BR Home - Comfort & Elegance in Cairo,Cairo,Four-Bedroom Luxury Apartment,1 king bed | 1 queen bed | 1 queen bed | 2 twin beds,8,1,1,0,1,0,0,0,0,0,0
+10379221,"Elegant Family Chalet, El-Garâb`a (updated prices 2025)",El-Garâb`a,Chalet,"1 queen bed | 1 full bed, 1 sofa bed",4,0,1,1,0,1,0,0,0,0,0
+5756817,Sweet Home- Last Check in 12 Am,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Studio - Split Level N201,"2 twin beds, 2 full beds",4,0,0,1,1,0,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,One-Bedroom Apartment N301,"1 twin bed, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Duplex Studio N105,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Apartment with View N802,2 twin beds | 1 sofa bed,4,0,0,0,1,1,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Three-Bedroom Apartment - High Floor N1004,1 queen bed | 1 queen bed | 1 queen bed,6,0,1,0,0,0,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Studio with Terrace N1005,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Apartment - Split Level N101,"1 queen bed | 1 twin bed, 2 queen beds | 1 sofa bed",6,0,1,0,1,1,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Duplex Studio N104,"1 twin bed, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+14038325,Ahmed Elbadawy-Nile Building,Cairo,Family Studio N1007,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+12604786,Skyscraper apartment with Nile & Pyramids view,Giza,Two-Bedroom Apartment,"1 twin bed, 1 full bed | 1 king bed",5,1,0,1,1,0,0,0,0,0,0
+7050547,Comfy 2 Bedrooms Apartment in Cairo 98-4,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,9,0,1,0,1,1,0,0,0,0,0
+11280199,"3-Bedroom Apartment on the Ground Floor with Pool View, Personal Garden Area, Backyard, and Free Beach Access in Sharm Hills Resort, Sharm El Sheikh (updated prices 2025)",Sharm El Sheikh,Apartment with Pool View,1 queen bed | 2 full beds | 2 full beds,6,0,1,1,0,0,0,0,0,0,0
+13589039,Spacious G-cribs Penthouse Expansive Terrace,Hurghada,Penthouse Apartment,1 twin bed | 1 king bed | 1 king bed | 2 twin beds,7,1,0,0,1,0,0,0,0,0,0
+6271479,Al Dora Resort Hurghada,Hurghada,Standard Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+6271479,Al Dora Resort Hurghada,Hurghada,Standard Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+6271479,Al Dora Resort Hurghada,Hurghada,Deluxe Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+6271479,Al Dora Resort Hurghada,Hurghada,Deluxe Family Room,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,0
+6271479,Al Dora Resort Hurghada,Hurghada,Deluxe Suite with Sea View,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,1
+15235855,Garden city apartment,Cairo,Two-Bedroom Apartment,1 king bed,5,1,0,0,0,0,0,0,0,0,0
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Deluxe, Queen or Twin Bed, Sea View","2 twin beds, 1 queen bed",3,0,1,0,1,0,0,0,0,0,1
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Superior, Queen or Twin Bed, Sea View","2 twin beds, 1 queen bed",2,0,1,0,1,0,0,0,0,0,1
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Superior, Queen or Twin Bed, Garden View","2 twin beds, 1 queen bed",2,0,1,0,1,0,0,0,0,0,0
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Deluxe, Queen or Twin Bed, Garden View","2 twin beds, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Junior Suite, Queen Bed, Pool or Sea View",1 full bed,2,0,0,1,0,0,0,0,0,0,1
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Deluxe, Queen or Twin Bed, Pool View","2 twin beds, 1 queen bed",3,0,1,0,1,0,0,0,0,0,0
+172952,Steigenberger Coraya Beach - Adults Friendly 16 Years Plus,Coraya Bay,"Superior, Queen or Twin Bed, Pool View","2 twin beds, 1 queen bed",2,0,1,0,1,0,0,0,0,0,0
+13597055,Blue Studio - Luxury apartments in Cairo,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,4,0,0,1,1,0,0,0,0,0,0
+6386212,Prime Select The Village Gate,Cairo,Two-Bedroom Apartment,1 full bed | 2 twin beds,6,0,0,1,1,0,0,0,0,0,0
+11707931,Florenza khamsin compound unit g4,Hurghada,Studio with Pool View,"1 sofa bed, 1 queen bed",4,0,1,0,0,1,0,0,0,0,0
+10897943,la bonita 2,Hurghada,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13499703,Beautiful apartment in the heart of cairo,Cairo,Apartment,"1 full bed, 2 sofa beds | 2 twin beds",6,0,0,1,1,1,0,0,0,0,0
+11806710,Brand new duplex in Porto Cairo,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,6,0,1,0,1,1,0,0,0,0,0
+11893071,Salvatore Room With Simple Breakfast- Al Dokki,Cairo,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+11893071,Salvatore Room With Simple Breakfast- Al Dokki,Cairo,Budget Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+11893071,Salvatore Room With Simple Breakfast- Al Dokki,Cairo,Budget Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10696273,Modern Chalet Steps Away from the Beach,Cairo,Chalet,1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,0,0
+5441398,GTS Nile Cruise Luxor Aswan every monday from Luxor friday from Aswan,Luxor,Superior Single Room with Lake View,1 twin bed,2,0,0,0,1,0,0,0,0,0,0
+5441398,GTS Nile Cruise Luxor Aswan every monday from Luxor friday from Aswan,Luxor,Deluxe Double or Twin Room with Lake View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+5441398,GTS Nile Cruise Luxor Aswan every monday from Luxor friday from Aswan,Luxor,Triple Room with Lake View,3 twin beds,4,0,0,0,1,0,0,0,0,0,0
+13549179,"Premium Stay l One Kattamya, Nasr City ""2""",Cairo,Two-Bedroom Apartment,1 queen bed | 2 full beds | 1 sofa bed,4,0,1,1,0,1,0,0,0,0,0
+13109012,Ghaly's 1,Cairo,Studio,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+12138854,Apartment 3 bedrooms - Nile view with delicious breakfast,Cairo,Three-Bedroom Apartment,1 king bed | 1 twin bed | 1 twin bed | 1 sofa bed,6,1,0,0,1,1,0,0,0,0,0
+16174,Cairo Marriott Hotel,Cairo,"Deluxe Room, 1 King, Balcony",1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Executive Level Room, 1 King, Balcony",1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Diplomatic Suite, 1 King, Balcony",1 king bed,3,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Deluxe Nile View Room, 1 King, Balcony",1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Presidential Suite, Executive lounge access, 1 King, Balcony",1 king bed,3,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,Executive King Suite,2 queen beds,3,0,1,0,0,0,0,0,0,0,0
+16174,Cairo Marriott Hotel,Cairo,"Ambassador Suite, 1 King, Balcony",1 king bed,3,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Deluxe Garden Room, 1 King, Balcony",1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Standard Limited View, Guest room, 1 King, 1st or 2nd Floor, Balcony",1 king bed,2,1,0,0,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Deluxe Room, 2 Double, Balcony",2 full beds,2,0,0,1,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Executive Level Room, 2 Double, Balcony",2 full beds,2,0,0,1,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Deluxe Nile View Room, 2 Double, Balcony",2 full beds,2,0,0,1,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Standard Limited View, Guest room, 2 Double, 1st or 2nd Floor, Balcony",2 full beds,2,0,0,1,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Deluxe Garden Room, 2 Double, Balcony",2 full beds,2,0,0,1,0,0,0,0,0,1,0
+16174,Cairo Marriott Hotel,Cairo,"Royal Suite, Executive lounge access, 2 Bedroom Suite, Balcony",1 king bed,4,1,0,0,0,0,0,0,0,1,0
+12799108,Amazing private studio at TenTon Zamalek T203,Cairo,One-Bedroom Apartment,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+10703930,Gouna 1bd Beach & Pool Access Mangroovy 2 bathrooms,Cairo,One-Bedroom House,1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,0,0
+11983959,Marassi Marina West 2 bedrooms,El Alamein,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+11732105,2A Rawdet zayed,Sheikh Zayed,One-Bedroom Apartment,"2 twin beds, 1 king bed | 2 sofa beds",5,1,0,0,1,1,0,0,0,0,0
+13601244,Nile Moon,Aswan,Quadruple Room with Sea View,"2 twin beds, 1 full bed",4,0,0,1,1,0,0,0,0,0,1
+13601244,Nile Moon,Aswan,Family Room with Sea View,3 twin beds,3,0,0,0,1,0,0,0,0,0,1
+12529200,Green Paradise Compound Group 05,Alexandria,Two-Bedroom Apartment,2 twin beds | 1 full bed | 2 sofa beds,6,0,0,1,1,1,0,0,0,0,0
+8484511,2BR Twin House With Private Heated Pool at El-Gouna,Cairo,Two-Bedroom Villa,"1 full bed, 1 king bed, 1 sofa bed",6,1,0,1,0,1,0,0,0,0,0
+12376073,Villa Vovan,Dahab,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+12376073,Villa Vovan,Dahab,Studio with Garden View,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12376073,Villa Vovan,Dahab,Studio with Balcony,1 queen bed,2,0,1,0,0,0,0,0,0,1,0
+12376073,Villa Vovan,Dahab,Family Room with Garden View,"2 twin beds, 1 sofa bed, 1 queen bed",5,0,1,0,1,1,0,0,0,0,0
+11755713,Open 1st View,Alexandria,One-Bedroom Apartment,"3 twin beds, 1 full bed | 1 sofa bed",5,0,0,1,1,1,0,0,0,0,0
+11094516,LuxuryGetaway2 / Brand New 2BR / Fully Furnished / Wi-Fi / Full Kitchen,Sharm El Sheikh,Two-Bedroom Apartment,1 full bed | 1 queen bed | 1 sofa bed,5,0,1,1,0,1,0,0,0,0,0
+13489720,SunShine Mangroovy-M10,Hurghada,One-Bedroom Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13474465,Luxurious 3 bedrooms apartment with a Hotel experience,Cairo,Three-Bedroom Apartment,1 queen bed | 2 twin beds | 2 twin beds,6,0,1,0,1,0,0,0,0,0,0
+12313285,Private house Sheikh Zayed Egypt,6th of October,Two-Bedroom House,1 king bed | 2 twin beds | 1 sofa bed,5,1,0,0,1,1,0,0,0,0,0
+4772778,One bedroom Apt at The View - B104,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,2,0,0,1,0,1,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,Azur Garden View Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,Azur Pool View Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,One-Bedroom Bungalow (3 Adults),1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,Two-Bedroom Bungalow (5 Adults),2 twin beds | 1 queen bed | 1 sofa bed,5,0,1,0,1,1,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,One-Bedroom Bungalow (2 Adults),1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,Two-Bedroom Bungalow (4 Adults),2 twin beds | 1 queen bed | 1 sofa bed,5,0,1,0,1,1,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,Economy Room - Adults Only,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+175363,Pharaoh Azur Resort,Hurghada,Family Room with Garden View,1 queen bed,4,0,1,0,0,0,0,0,0,0,0
+12396767,Nile view panoramic balcony,Cairo,Apartment,1 queen bed | 2 twin beds | 2 twin beds,8,0,1,0,1,0,0,0,0,0,0
+13212041,Luxor Sapphire,Luxor,Double Room with Patio,2 full beds,4,0,0,1,0,0,0,0,0,0,0
+13212041,Luxor Sapphire,Luxor,Queen Room with Pool View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+13212041,Luxor Sapphire,Luxor,Studio with Pool View,"1 king bed, 1 futon bed",3,1,0,0,0,0,0,0,0,0,0
+13212041,Luxor Sapphire,Luxor,Studio with Pool View,"1 sofa bed, 1 queen bed",3,0,1,0,0,1,0,0,0,0,0
+11206831,Apartment Sahl Hasheesh 1+1,Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+4965808,Kanaba House - Couch on rooftop,Dahab,Single Bed in Dormitory Room,1 sofa bed,1,0,0,0,0,1,0,0,0,0,0
+13941356,Chic Cozy Retreat with Jacuzzi next to AUC,Cairo,Three-Bedroom Apartment,1 king bed | 1 queen bed | 2 twin beds | 2 sofa beds,6,1,1,0,1,1,0,0,0,0,0
+9324661,Palma Resort Hurghda,Hurghada,Studio with Pool View,"2 sofa beds, 1 queen bed",5,0,1,0,0,1,0,0,0,0,0
+9324661,Palma Resort Hurghda,Hurghada,Apartment - Ground Floor,2 twin beds | 1 sofa bed,5,0,0,0,1,1,0,0,0,0,0
+9324661,Palma Resort Hurghda,Hurghada,King Suite with Pool View,"1 sofa bed, 1 queen bed | 1 sofa bed",5,0,1,0,0,1,0,0,0,0,0
+9324661,Palma Resort Hurghda,Hurghada,Studio,"2 twin beds, 1 sofa bed",5,0,0,0,1,1,0,0,0,0,0
+9324661,Palma Resort Hurghda,Hurghada,Studio,"2 twin beds, 1 sofa bed",4,0,0,0,1,1,0,0,0,0,0
+12809036,Modern Cozy 2BR in El Nozha by Kemetland,Cairo,Two-Bedroom Apartment,1 king bed | 1 twin bed,3,1,0,0,1,0,0,0,0,0,0
+11736428,Amnesia Residence in Naama Bay - Downtown,Sharm El Sheikh,Loft,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+11736428,Amnesia Residence in Naama Bay - Downtown,Sharm El Sheikh,Two-Bedroom Apartment,1 king bed | 1 king bed | 2 sofa beds,4,1,0,0,0,1,0,0,0,0,0
+11736428,Amnesia Residence in Naama Bay - Downtown,Sharm El Sheikh,One-Bedroom Apartment,1 king bed | 1 sofa bed,3,1,0,0,0,1,0,0,0,0,0
+11652205,The Pyramids Horizon Studio w Bathtub,Giza,Studio,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+10993112,The Zen Wellness Resort,Aswan,Winji Nile View Room,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+10993112,The Zen Wellness Resort,Aswan,Superior Nile View,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+10993112,The Zen Wellness Resort,Aswan,Unatti Villa Panorama View,1 king bed | 2 twin beds | 1 queen bed,8,1,1,0,1,0,0,0,0,0,0
+10993112,The Zen Wellness Resort,Aswan,Deluxe Nile View,1 king bed,3,1,0,0,0,0,0,0,0,0,0
+10993112,The Zen Wellness Resort,Aswan,Sela Villa Panorama View,1 queen bed | 2 twin beds | 1 king bed,8,1,1,0,1,0,0,0,0,0,0
+10993112,The Zen Wellness Resort,Aswan,Duo Retreat Garden View Family Room,2 queen beds,4,0,1,0,0,0,0,0,0,0,0
+10428424,Princess Resort (Rayan),Hurghada,One-Bedroom Apartment,1 full bed | 1 sofa bed,3,0,0,1,0,1,0,0,0,0,0
+8976358,Dahab Residence,Dahab,King Studio with Sofa Bed,"1 full bed, 1 sofa bed",4,0,0,1,0,1,0,0,0,0,0
+8976358,Dahab Residence,Dahab,Studio with Pool View,"2 sofa beds, 1 queen bed",5,0,1,0,0,1,0,0,0,0,0
+8976358,Dahab Residence,Dahab,Three-Bedroom Apartment,1 full bed | 2 twin beds | 1 full bed | 2 sofa beds,9,0,0,1,1,1,0,0,0,0,0
+13305872,New Geisum Resort,Hurghada,Single Room with Balcony,1 twin bed,1,0,0,0,1,0,0,0,0,1,0
+13305872,New Geisum Resort,Hurghada,Double Room with Garden View,"2 twin beds, 1 queen bed",2,0,1,0,1,0,0,0,0,0,0
+13305872,New Geisum Resort,Hurghada,Triple Room with Pool View,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14350544,Zahra El-Alamein Sidi Abd-Elrahman,El Alamein,Two-Bedroom Apartment,2 twin beds | 2 twin beds,4,0,0,0,1,0,0,0,0,0,0
+4200139,Enjoy Luxor,Luxor,Two-Bedroom Apartment,2 twin beds | 1 queen bed,5,0,1,0,1,0,0,0,0,0,0
+4200139,Enjoy Luxor,Luxor,Studio Apartment,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+4200139,Enjoy Luxor,Luxor,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+4200139,Enjoy Luxor,Luxor,Studio with Garden View,"1 twin bed, 1 full bed",3,0,0,1,1,0,0,0,0,0,0
+4200139,Enjoy Luxor,Luxor,Deluxe Double Room,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+4200139,Enjoy Luxor,Luxor,Deluxe Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+12054049,Luxury apartment perfect location pool view,Sharm El Sheikh,One-Bedroom Apartment,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+13297139,2 bedroom apartment in rehab cityy,Cairo,Two-Bedroom Apartment,1 king bed | 1 full bed | 2 sofa beds,4,1,0,1,0,1,0,0,0,0,0
+1935178,Rasli Hurghada private Villa,Hurghada,Villa with Private Pool,1 queen bed | 3 twin beds | 2 twin beds | 2 twin beds | 1 queen bed,11,0,1,0,1,0,0,0,0,0,0
+13495883,Royal palace,Cairo,Three-Bedroom Apartment,"2 king beds | 1 twin bed, 1 full bed, 1 sofa bed | 2 twin beds",13,1,0,1,1,1,0,0,0,0,0
+558043,Pharaohs Hotel,Luxor,Standard Double or Twin Room,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+558043,Pharaohs Hotel,Luxor,Triple Room,3 twin beds,4,0,0,0,1,0,0,0,0,0,0
+558043,Pharaohs Hotel,Luxor,Double or Twin Room with Terrace,2 twin beds,3,0,0,0,1,0,0,0,0,0,0
+11304359,Exceptional Apartment in Soma Bay 4pax,Hurghada,Apartment with Terrace,1 king bed | 1 sofa bed,4,1,0,0,0,1,0,0,0,0,0
+13676906,Modern APT in downtown,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds | 1 sofa bed,4,0,1,0,1,1,0,0,0,0,0
+15040421,Central Cairo Garden View,Cairo,Three-Bedroom Apartment,"1 queen bed | 1 twin bed, 1 queen bed | 1 sofa bed",7,0,1,0,1,1,0,0,0,0,0
+10200321,"Madinaty, Elite apartment for families and couples only",Madinaty,Three-Bedroom Apartment,1 queen bed | 1 king bed | 1 queen bed | 1 sofa bed,6,1,1,0,0,1,0,0,0,0,0
+13663783,Beachfront Bliss - Your Hurghada Escape Awaits,Hurghada,Two-Bedroom Apartment with Balcony,1 queen bed | 1 full bed,4,0,1,1,0,0,0,0,0,1,0
+11779147,HRG Hurghada Aparthotel Aqua park A100 - By MAMO Property,Hurghada,Apartment,"1 king bed, 1 sofa bed",4,1,0,0,0,1,0,0,0,0,0
+14948597,Blue Sky Apartments & Restaurant,Luxor,Two-Bedroom Apartment with View,1 full bed | 1 full bed | 2 sofa beds,4,0,0,1,0,1,0,0,0,0,0
+14948597,Blue Sky Apartments & Restaurant,Luxor,Two-Bedroom Apartment with Balcony and Terrace,1 full bed | 1 full bed | 1 sofa bed,4,0,0,1,0,1,0,0,0,1,0
+14948597,Blue Sky Apartments & Restaurant,Luxor,Two-Bedroom Apartment with River View,1 full bed | 2 twin beds | 1 sofa bed,4,0,0,1,1,1,0,0,0,0,0
+12054536,1 Bed Apartment Sleeps 2 - Communal Pool - Parking,Hurghada,Apartment,1 queen bed | 1 sofa bed,4,0,1,0,0,1,0,0,0,0,0
+8347064,Marassi North Coast Villa Veneto with Garden 170,El Alamein,Three-Bedroom Villa,"4 twin beds, 1 king bed",6,1,0,0,1,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Twin Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Deluxe Suite,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Family Room with Terrace,3 king beds,6,1,0,0,0,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Single Room,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,King Suite with Balcony,1 king bed | 1 twin bed | 1 twin bed | 1 sofa bed,4,1,0,0,1,1,0,0,0,1,0
+14089515,Elite hotel,Sheikh Zayed,Standard Family Room,4 king beds,7,1,0,0,0,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Superior Family Room,"7 twin beds, 2 king beds",11,1,0,0,1,0,0,0,0,0,0
+14089515,Elite hotel,Sheikh Zayed,Double Room,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+13119616,Three-Bedroom Apartment,Cairo,Three-Bedroom Apartment with Balcony,1 twin bed | 1 twin bed | 1 full bed | 1 sofa bed,6,0,0,1,1,1,0,0,0,1,0
+7527694,nora's apartment,Cairo,Three-Bedroom Apartment,1 king bed | 1 twin bed | 1 twin bed,4,1,0,0,1,0,0,0,0,0,0
+12687444,Farah Guest House,Aswan,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+12596259,"Hacienda bay, El Alamein (updated prices 2025)",El Alamein,Chalet,1 full bed | 3 twin beds | 2 twin beds | 2 twin beds,8,0,0,1,1,0,0,0,0,0,0
+11639928,Studio with pool view at Bella Vista resort sokhna,Ain Sokhna,Studio with Pool View,"1 twin bed, 1 sofa bed, 1 queen bed",5,0,1,0,1,1,0,0,0,0,0
+5704572,Jaz Imperial Nile Imperial Cruise - Every Thursday from Luxor- Aswan- Luxor for 07 Nights,Luxor,Standard Cabin for Single-Use,1 twin bed,1,0,0,0,1,0,0,0,0,0,0
+5704572,Jaz Imperial Nile Imperial Cruise - Every Thursday from Luxor- Aswan- Luxor for 07 Nights,Luxor,Standard Twin Cabin,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+5704572,Jaz Imperial Nile Imperial Cruise - Every Thursday from Luxor- Aswan- Luxor for 07 Nights,Luxor,Suite,1 queen bed,3,0,1,0,0,0,0,0,0,0,0
+5704572,Jaz Imperial Nile Imperial Cruise - Every Thursday from Luxor- Aswan- Luxor for 07 Nights,Luxor,Standard Double Cabin,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+14150207,"amazing furnished villa in north coast - fouka bay CL1-V29, Marsa Matruh (updated prices 2025)",Marsa Matruh,Apartment,1 king bed,15,1,0,0,0,0,0,0,0,0,0
+13165569,"amazing 3 rooms with garden, 6th Of October (updated prices 2025)",6th of October,Three-Bedroom Apartment,1 queen bed | 1 queen bed | 2 sofa beds,8,0,1,0,0,1,0,0,0,0,0
+13298139,"Cozy and spacious apartment for family , view sea",Hurghada,Studio with Pool View,1 queen bed,2,0,1,0,0,0,0,0,0,0,0
+12494702,Sea View Beach Access Princess Resort Hurghada,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 full beds,5,0,1,1,0,0,0,0,0,0,0
+12494702,Sea View Beach Access Princess Resort Hurghada,Hurghada,Studio with Ocean View,"2 sofa beds, 1 queen bed",2,0,1,0,0,1,0,0,0,0,0
+12704479,Chalet in Golf Porto Marina VIP Area,El Alamein,One-Bedroom Chalet,2 full beds,3,0,0,1,0,0,0,0,0,0,0
+11337777,Velký apartmán Princess Resort Hurghada,Hurghada,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+10854778,Perry’s Island Camp Al Mezina,Nuweiba,Single Room,"1 twin bed, 1 full bed, 1 king bed",3,1,0,1,1,0,0,0,0,0,0
+10854778,Perry’s Island Camp Al Mezina,Nuweiba,Double Room,1 full bed,2,0,0,1,0,0,0,0,0,0,0
+10854778,Perry’s Island Camp Al Mezina,Nuweiba,Triple Room,3 twin beds,3,0,0,0,1,0,0,0,0,0,0
+14824438,Ultra Super Lux Apartments - Al-Haram Street,Cairo,Two-Bedroom Apartment with Balcony,1 king bed | 1 queen bed | 2 sofa beds | 2 sofa beds,4,1,1,0,0,1,0,0,0,1,0
+14184216,"NEXT STAY, Lagoon Townhouse, El Gouna",Hurghada,Three-Bedroom House,2 twin beds | 2 twin beds,11,0,0,0,1,0,0,0,0,0,0
+12103242,Sokón Residence - Cairo- New Cairo - Madinaty - B10,Cairo,Two-Bedroom Apartment,2 twin beds | 1 full bed,4,0,0,1,1,0,0,0,0,0,0
+8161229,Elredy's Appartments,Cairo,Two-Bedroom Apartment,1 queen bed | 2 twin beds,4,0,1,0,1,0,0,0,0,0,0
+4162867,Chalet Palmera resort only for family ain Sukhna-egypt,Ain Sokhna,Apartment with Pool View,2 full beds | 2 twin beds,9,0,0,1,1,0,0,0,0,0,0
+8252393,Le Fayan Nile Cruise - Till 17-9 Sat From Luxor for 4&7 Nights Wed From Aswan for 3&7 Nights - 18-9 to 20-11 Thu from Luxor for 4&7 Nights Mon From Aswan for 3&7 Nights - 22-12 Mon from Luxor for 4&7 Nights Fri From Aswan,Luxor,Deluxe Double Room,2 twin beds,2,0,0,0,1,0,0,0,0,0,0
+8252393,Le Fayan Nile Cruise - Till 17-9 Sat From Luxor for 4&7 Nights Wed From Aswan for 3&7 Nights - 18-9 to 20-11 Thu from Luxor for 4&7 Nights Mon From Aswan for 3&7 Nights - 22-12 Mon from Luxor for 4&7 Nights Fri From Aswan,Luxor,Deluxe Junior Suite,1 king bed,2,1,0,0,0,0,0,0,0,0,0
+8252393,Le Fayan Nile Cruise - Till 17-9 Sat From Luxor for 4&7 Nights Wed From Aswan for 3&7 Nights - 18-9 to 20-11 Thu from Luxor for 4&7 Nights Mon From Aswan for 3&7 Nights - 22-12 Mon from Luxor for 4&7 Nights Fri From Aswan,Luxor,Family Suite,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0
+8252393,Le Fayan Nile Cruise - Till 17-9 Sat From Luxor for 4&7 Nights Wed From Aswan for 3&7 Nights - 18-9 to 20-11 Thu from Luxor for 4&7 Nights Mon From Aswan for 3&7 Nights - 22-12 Mon from Luxor for 4&7 Nights Fri From Aswan,Luxor,Presidential Suite,"2 twin beds, 1 king bed",4,1,0,0,1,0,0,0,0,0,0

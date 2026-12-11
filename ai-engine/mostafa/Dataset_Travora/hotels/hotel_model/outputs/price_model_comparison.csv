@@ -1,0 +1,3 @@
+model,CV_MAE,best_parameters
+RandomForest,814.1298791239839,"{'regressor__model__max_depth': 8, 'regressor__model__min_samples_leaf': 4, 'regressor__model__n_estimators': 100}"
+XGBoost,819.1949522324331,"{'regressor__model__learning_rate': 0.03, 'regressor__model__max_depth': 3, 'regressor__model__n_estimators': 100}"

@@ -1,0 +1,7 @@
+request_id,request,returned,constraints_pass,entry_points_match
+1,"{""city"": ""Aswan"", ""budget"": 2800, ""guests"": 3, ""facilities"": [""wifi""], ""preferences"": ""garden""}",5,True,True
+2,"{""city"": ""Dahab"", ""budget"": 3200, ""guests"": 3, ""facilities"": [""wifi""], ""preferences"": ""quiet""}",5,True,True
+3,"{""city"": ""Sharm El Sheikh"", ""budget"": 6000, ""guests"": 4, ""facilities"": [""pool""], ""preferences"": ""sea view""}",5,True,True
+4,"{""city"": ""Giza"", ""budget"": 2200, ""guests"": 2, ""facilities"": [""wifi""], ""preferences"": ""pyramids view""}",5,True,True
+5,"{""city"": ""All"", ""budget"": 1800, ""guests"": 1, ""facilities"": [""wifi""], ""min_rating"": 9}",5,True,True
+6,"{""city"": ""Cairo"", ""budget"": 1, ""guests"": 2, ""preferences"": ""quiet""}",0,True,True

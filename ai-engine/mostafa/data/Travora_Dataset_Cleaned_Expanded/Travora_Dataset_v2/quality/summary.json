@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-09T19:02:17+00:00",
+  "original_content_records": 3124,
+  "original_profiles": 100,
+  "osm_raw_elements": 30995,
+  "osm_retained_named_places": 10287,
+  "osm_excluded_elements": 20708,
+  "osm_localities": 244,
+  "catalog_source_identity_merges": 633,
+  "catalog_rows": 12710,
+  "model_content_places": 10715,
+  "retrieval_documents_including_recipes": 10783,
+  "field_changes_logged": 23748,
+  "issues_to_review": 1145,
+  "possible_duplicate_pairs": 1617,
+  "added_source_counts": {
+    "attraction": 2002,
+    "accommodation": 2240,
+    "food_service": 3756,
+    "religious_site": 1650,
+    "culture": 112,
+    "nature_recreation": 494,
+    "wellness_site": 33
+  },
+  "snapshot": {
+    "timestamp_osm_base": "2026-09-09T15:42:36Z",
+    "timestamp_areas_base": "2026-09-08T17:15:46Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "known_limitations": [
+    "No real interaction labels were generated.",
+    "OSM retrieval confirms source content, not ground truth or current availability.",
+    "All original undated prices remain unverified.",
+    "Clinical claims are held outside model inputs.",
+    "Original branch coordinates require validation.",
+    "Country area query and broad coordinate validation are not polygon or entrance verification.",
+    "A single representative of each candidate entity group is used in retrieval inputs; the full catalog retains candidates."
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "scope": "structural_and_provenance_checks_not_factual_accuracy_or_model_benchmark",
+  "passed": 92,
+  "failed": 0,
+  "checks": [
+    {
+      "check": "cleaned/attractions.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/attractions.csv:json:opening_days_1",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/attractions.csv:json:opening_days_2",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/attractions.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "cleaned/attraction_opening_hours.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/attraction_opening_hours.csv:json:days_of_week",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/attraction_prices.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/hotels.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/hotels.csv:json:availability",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/hotels.csv:json:house_rules",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/hotels.csv:json:images",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/hotels.csv:json:manager_language_spoken",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/hotels.csv:json:most_popular_facilities",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/hotels.csv:json:popular_facilities",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/hotels.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "cleaned/recipes.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/recipes.csv:json:categories",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/recipes.csv:json:ingredients",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/recipes.csv:json:instructions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/recipes.csv:json:serving_suggestions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/restaurants.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/restaurants.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "review/religious_unverified_attributes.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "examples/supplied_user_profiles_normalized.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "examples/supplied_user_profiles_normalized.csv:json:interests",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "cleaned/wellness_places.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/wellness_places.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "review/wellness_unverified_claims.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expanded/osm_places.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expanded/osm_places.csv:json:cuisines",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "expanded/osm_places.csv:json:raw_tags",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "expanded/osm_places.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "review/osm_excluded_records.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "review/osm_excluded_records.csv:json:reason_codes",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "expanded/egypt_localities.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expanded/egypt_localities.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "cleaned/religious_sites.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/religious_sites.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "catalog/places.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "catalog/places.csv:json:alias_source_urls",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "catalog/places.csv:json:cuisines",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "catalog/places.csv:json:name_aliases",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "catalog/places.csv:json:source_record_ids",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "catalog/places.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "catalog/source_record_links.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "review/possible_duplicate_entities.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "model_input/places_content.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "model_input/places_content.csv:json:alias_source_urls",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "model_input/places_content.csv:json:name_aliases",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "model_input/places_content.csv:coordinate_numeric_ranges",
+      "passed": true,
+      "detail": "Range check only; country membership and entrance position are not independently verified."
+    },
+    {
+      "check": "feedback/users.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feedback/interactions.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feedback/trip_requests.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feedback/relevance_judgments.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "quality/input_inventory.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "quality/field_changes.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "quality/field_changes.csv:json:new_value",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "quality/field_changes.csv:json:old_value",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "review/issues.csv:schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/attractions.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/hotels.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/recipes.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/restaurants.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/religious_sites.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/wellness_places.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expanded/osm_places.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expanded/egypt_localities.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "catalog/places.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "model_input/places_content.csv:unique_nonempty_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unrated_hotels_have_no_active_score",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "cleaned/hotels.csv:price_range_order",
+      "passed": true,
+      "detail": "Does not verify reported prices."
+    },
+    {
+      "check": "cleaned/restaurants.csv:price_range_order",
+      "passed": true,
+      "detail": "Does not verify reported prices."
+    },
+    {
+      "check": "cleaned/recipes.csv:price_range_order",
+      "passed": true,
+      "detail": "Does not verify reported prices."
+    },
+    {
+      "check": "cleaned/wellness_places.csv:price_range_order",
+      "passed": true,
+      "detail": "Does not verify reported prices."
+    },
+    {
+      "check": "attraction_no_unparsed_hours",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "last_entry_not_promoted_to_closing",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "religious_csv_geojson_same_records_values_coordinates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all_expanded_places_trace_to_downloaded_osm_objects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "raw_osm_accounted_for",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "expanded_places_named_and_not_explicitly_restricted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "model_foreign_keys_and_eligibility",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "one_model_row_per_candidate_entity_group",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "known_conflict_and_unverified_original_branches_excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "model_has_no_clinical_advice_fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "source_links_resolve",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "retrieval_documents_unique_nonempty",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "feedback_templates_do_not_fabricate_users_or_labels",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "example_profiles_not_real_feedback",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_preserved:Egypt_Hotels.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_preserved:Egypt_Attractions.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_preserved:Egypt_Food_Recipe_Data.csv",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "original_preserved:Egyptian_Restaurants.csv",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

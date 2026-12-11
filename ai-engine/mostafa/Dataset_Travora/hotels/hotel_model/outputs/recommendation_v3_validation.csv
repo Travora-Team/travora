@@ -1,0 +1,8 @@
+Scenario,Expected,Actual,Correct Results,Unique Hotels,Score Range,Correct Ranking,Status
+Basic Cairo Search,236,236,True,True,True,True,Passed
+Family with King Bed,150,150,True,True,True,True,Passed
+Private Bathroom,24,24,True,True,True,True,Passed
+Sea View,38,38,True,True,True,True,Passed
+Alexandria Beachfront,4,4,True,True,True,True,Passed
+Hurghada Resort,13,13,True,True,True,True,Passed
+Impossible Room Combination,0,0,True,True,True,True,Passed

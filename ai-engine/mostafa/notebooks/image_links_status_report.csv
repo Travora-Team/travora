@@ -1,0 +1,121 @@
+﻿place_id,place_name,url,status,is_valid
+EAS_001,Giza Pyramids and The Sphinx,https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Sphinx_with_the_third_pyramid.jpg/1280px-Sphinx_with_the_third_pyramid.jpg,200,True
+EAS_002,Luxor Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_01.jpg/1280px-Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_01.jpg,200,True
+EAS_003,Karnak Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_01.jpg/1280px-Templo_de_Luxor%2C_Luxor%2C_Egipto%2C_2022-04-01%2C_DD_01.jpg,200,True
+EAS_004,Hatshepsut Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Temple_de_Louxor_68.jpg/1280px-Temple_de_Louxor_68.jpg,429,False
+EAS_005,Abu Simbel Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg/1280px-Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg,200,True
+EAS_006,Dendera Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/1280px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg,200,True
+EAS_007,Deir El Medina,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Dendera_7_977.PNG/1280px-Dendera_7_977.PNG,429,False
+EAS_008,Pashedu Tomb,https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Deir_el-Medina%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_18.jpg/1280px-Deir_el-Medina%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_18.jpg,429,False
+EAS_009,Valley Of Kings,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg/1280px-Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg,200,True
+EAS_010,Temple of Khnum/Esna Temple,https://upload.wikimedia.org/wikipedia/commons/0/0c/Luxor%2C_Tal_der_K%C3%B6nige_%281995%2C_860x605%29.jpg,429,False
+EAS_011,The Temple of Medinet Habu,https://media.istockphoto.com/id/2201345738/photo/temple-of-hathor-at-dendera-near-qena-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=gkSyfUuvHG0Vj92MUSYa7lH5xW1uj3Jr0gOM4qSnz8U=,200,True
+EAS_012,Philae Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg/1280px-Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg,429,False
+EAS_013,Kom Ombo Temple,https://d3rr2gvhjw0wwy.cloudfront.net/uploads/mandators/49581/file-manager/egypt-philae-temple.jpg,200,True
+EAS_014,The Ramesseum; The Temple of Ramses II,https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Kom_Ombo_Portal_04.jpg/1280px-Kom_Ombo_Portal_04.jpg,429,False
+EAS_015,Saqqara pyramid,https://media.istockphoto.com/id/1301908727/photo/ramesseum-temple.webp?a=1&b=1&s=612x612&w=0&k=20&c=4jalhgHWpWxaSsNQnjzBCxpnc0VUJHBEDopRER2XZHw=,200,True
+EAS_016,Noble Tombs + New Kingdom Tombs,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Saqqara_pyramid_ver_2.jpg/1280px-Saqqara_pyramid_ver_2.jpg,429,False
+EAS_017,Serapeum,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg/1280px-Tomb_TT3_of_Pashedu_%28Kairoinfo4u%29.jpg,429,False
+EAS_018,Tomb of Mereruka,https://media.istockphoto.com/id/2191873538/photo/serapeum-catacombs-ancient-burial-site.webp?a=1&b=1&s=612x612&w=0&k=20&c=SIctk8i3WcWqMGiWkt1haZy6ZXyJJlw5iHpdiSOsZGY=,200,True
+EAS_019,Pyramid of Djoser,https://plus.unsplash.com/premium_photo-1694475180783-687c2ffcd17e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8UHlyYW1pZCUyMG9mJTIwRGpvc2VyfGVufDB8fDB8fHww,200,True
+EAS_020,The Southern Tomb,https://media.istockphoto.com/id/486978570/photo/step-pyramid.webp?a=1&b=1&s=612x612&w=0&k=20&c=pieTr8hpzj-AYMcG-0V9w8HErMaYxjBK0JovRPl8aN0=,200,True
+EAS_021,Menkaure Pyramid,https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Cairo%2C_Gizeh%2C_Pyramid_of_Menkaure%2C_Egypt%2C_Oct_2005.jpg/1280px-Cairo%2C_Gizeh%2C_Pyramid_of_Menkaure%2C_Egypt%2C_Oct_2005.jpg,429,False
+EAS_022,Great Pyramid,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/1280px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg,429,False
+EAS_023,Mars Ankh Tomb: Tomb of Queen Meresankh III,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Queen_Ahmose-Nefertari_Neues_Museum_26042018_2.jpg/1280px-Queen_Ahmose-Nefertari_Neues_Museum_26042018_2.jpg,429,False
+EAS_024,Dendera Panorama,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB1Lfh8W77yXLEfghxpHykiXjQubR5vie_zQ&s,200,True
+EAS_025,Dandera Catacombs,https://www.happyegypt.com/storage/images/91a554345be1be11a395f2b68031c5e7.jpg,ReadTimeout,False
+EAS_026,Tutankhamun Tomb,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Inside_Pharaoh_Tutankhamun%27s_tomb%2C_18th_dynasty.jpg/1280px-Inside_Pharaoh_Tutankhamun%27s_tomb%2C_18th_dynasty.jpg,429,False
+EAS_027,Ramesses V&VI Tomb,https://images.unsplash.com/photo-1632944398987-494eebe663be?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8UmFtZXNzZXMlMjBWJTI2VkklMjBUb21ifGVufDB8fDB8fHww,200,True
+EAS_028,Tomb of Seti I,https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Valley_of_the_Kings%2C_Egypt_%2849846343021%29.jpg/1280px-KV17%2C_the_tomb_of_Pharaoh_Seti_I_of_the_Nineteenth_Dynasty%2C_Valley_of_the_Kings%2C_Egypt_%2849846343021%29.jpg,429,False
+EAS_029,Philae Panorama,https://media.istockphoto.com/id/2241363898/photo/panoramic-view-of-the-ancient-philae-temple-from-the-nile-river-in-aswan-egypt-travel-header.webp?a=1&b=1&s=612x612&w=0&k=20&c=ZZzd5apAPRkMtBBJhyzAbDR9r5T57QeaxMwCqGG0eDU=,200,True
+EAS_030,Edfu Temple,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Temple_Edfou_Egypte.jpg/1280px-Temple_Edfou_Egypte.jpg,429,False
+EAS_031,Rekhmire & Senn Tombs,https://media.istockphoto.com/id/481930032/photo/al-bagawat-kharga-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=HKZIu7Shny-hj89hVjezUs_nGidpPklX0ssLGZMU0O4=,200,True
+EAS_032,Nakht & Menna Tombs,https://www.etltravel.com/wp-content/uploads/2021/10/menna-tomb-luxor-egypt-050.jpg,200,True
+EAS_033,Khonsu Tombs,https://media.istockphoto.com/id/476795670/photo/the-great-hypostyle-hall-of-the-temple-of-karnak-luxor-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=Bx2GKwf30ierzUWn16CbgDHB7ICsa4mLzG4vkSI5OL8=,200,True
+EAS_034,Qurnet Murai Tombs,https://media.istockphoto.com/id/176841538/photo/village-of-qurnet-murai-luxor-egypt.jpg?s=612x612&w=0&k=20&c=E5kwOir-dGw8rgkRlyoq3OEJNpgrN6In5JTUlqcdltE=,200,True
+EAS_035,Ramose Tombs,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Vezir_Ramose_and_spose_Merit-Ptah.jpg/1280px-Vezir_Ramose_and_spose_Merit-Ptah.jpg,429,False
+EAS_036,El Khokha Tombs,https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/El-Khokha_necropolis.JPG/1280px-El-Khokha_necropolis.JPG,429,False
+EAS_037,Abo Naga Arm South Tombs,https://exploreluxor.org/wp-content/uploads/2023/12/drabauelnaga-.jpg,200,True
+EAS_038,Abo Naga Arm North Tombs,https://i0.wp.com/the-past.com/wp-content/uploads/2024/08/post-1_image10-3.jpg?resize=1024%2C533&ssl=1,200,True
+EAS_039,Temple of Seti I,https://upload.wikimedia.org/wikipedia/commons/3/33/AbydosFacade.jpg,429,False
+EAS_040,The Unfinished Obelisk,https://media.istockphoto.com/id/1496623559/photo/the-unfinished-obelisk-in-aswan-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=8jYcabf1Zk6psALs5p7L2ff5D7rTrvsBUS_ofK7J8vA=,200,True
+EAS_041,Valley Of The Queens,https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Valley_of_the_Queens_by_Zureks.jpg/1280px-Valley_of_the_Queens_by_Zureks.jpg,429,False
+EAS_042,Serapeum of Alexandria,https://media.istockphoto.com/id/1368012365/photo/ancient-column-and-sphinx-on-hill-alexandria-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=KirzR14v4fieguyC7i-ojCDPYCJPtwdnWd0_oUCuavA=,200,True
+EAS_043,Catacombs of Kom el Shoqafa,https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/...Catacombsa.jpg/1280px-...Catacombsa.jpg,429,False
+EAS_044,Ancient Roman Theatre,https://media.istockphoto.com/id/1441994352/photo/ancient-city-of-hierapolis.webp?a=1&b=1&s=612x612&w=0&k=20&c=r3MhJ54QkSXXzN5fQMJGXHxx7rH_K6CvWI7vqCvFlqQ=,200,True
+EAS_045,Mernpetah Tomb,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/MERENPTAH_tomb_KV8.jpeg/250px-MERENPTAH_tomb_KV8.jpeg,429,False
+EAS_046,Deir El-shelwit Temple,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDXP9F8o8AUr_NtlCmwLoTzHovIiwJI48tdA&s,200,True
+EAS_047,Dahshur Pyramid,https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG/1280px-Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG,429,False
+EAS_048,Memphis and its Necropolis,https://media.istockphoto.com/id/184988971/photo/sphinx-and-pyramids.webp?a=1&b=1&s=612x612&w=0&k=20&c=95ZJs-PD5q_NUTupKO7jaiVEH_jm8U7SbR6h8TBGgs0=,200,True
+EAS_049,Temple Of Amada,https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Amada_Front.JPG/1280px-Amada_Front.JPG,429,False
+EAS_050,Temple Of Wadi El-Sebua,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/The_Wadi_es-Sebua_Temple_by_Dennis_G._Jarvis.jpg/1280px-The_Wadi_es-Sebua_Temple_by_Dennis_G._Jarvis.jpg,429,False
+EAS_051,Temple of Kalabsha,https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/The_Temple_of_Kalabsha_by_Dennis_G._Jarvis.jpg/1280px-The_Temple_of_Kalabsha_by_Dennis_G._Jarvis.jpg,429,False
+EAS_052,Elkab Tombs,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/El-Kab_Necheb_1_P1120570.jpg/1280px-El-Kab_Necheb_1_P1120570.jpg,429,False
+EAS_053,The Monastery of Anba Simeon,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9lmuWuGKoTwRMMMQg901nTMXoApAgRm7yVA&s,200,True
+EAS_054,Qubbat Al-Hawa Cemetery,https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Panoramic_view_of_Aswan%2C_Egypt.jpg/1280px-Panoramic_view_of_Aswan%2C_Egypt.jpg,429,False
+EAS_055,Elephantine Island,https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Aswan%2C_Elephantine%2C_west_bank%2C_Egypt%2C_Oct_2004.jpg/1280px-Aswan%2C_Elephantine%2C_west_bank%2C_Egypt%2C_Oct_2004.jpg,429,False
+EAS_056,Sehel Island,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Seheil_Island%2C_Aswan%2C_AG%2C_EGY_%2848025429186%29.jpg/1280px-Seheil_Island%2C_Aswan%2C_AG%2C_EGY_%2848025429186%29.jpg,429,False
+EAS_057,The Pyramids of Meidum,https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Meidoum03.jpg/1280px-Meidoum03.jpg,429,False
+EAS_058,Fraser Tombs,https://upload.wikimedia.org/wikipedia/commons/a/a1/FraserNekaAnkh1Inside.jpg,429,False
+EAS_059,Zawyet Sultan,https://i0.wp.com/landioustravel.com/wp-content/uploads/2022/05/Zawyet-El-Mitin-e1652529922169.jpg?fit=1200%2C675&ssl=1,200,True
+EAS_060,Amarna,https://upload.wikimedia.org/wikipedia/commons/6/64/Small_aten_temple.jpg,200,True
+EAS_061,Royal Tomb of Akhenaten,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF5_HCUJ3J5Z_cdj6D7-sf5ZL7PkoGo54Z9w&s,200,True
+EAS_062,Meir Monumental Tombs,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtay9zjEFnSICg-g-xbxNPH7cMG-EX08Z3ZA7O72plDdRqNnpHYHK_FZQXtATSu8qddkU&usqp=CAU,200,True
+EAS_063,El Hawawish,https://upload.wikimedia.org/wikipedia/commons/2/27/HawawishRockTombs.jpg,429,False
+EAS_064,Merit Amun Temple,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv9SHo0DWkLz2LIu8IHDBjH3kGXcf5ogA9og&s,200,True
+EAS_065,El Sheikh Hamad (Athribis),https://upload.wikimedia.org/wikipedia/commons/e/e2/AthribisViewToNW.jpg,429,False
+EAS_066,Abydos Temple,https://upload.wikimedia.org/wikipedia/commons/3/33/AbydosFacade.jpg,429,False
+EAS_067,The tomb of Amenemhat,https://media.istockphoto.com/id/1192072727/photo/pyramid-of-amenemhat-iii-dahshur-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=wSATqXLJ0DvPJ979FWA6TgZhdE4gWmJNWcEt08mbcis=,200,True
+EAS_068,El Assasif,https://media.istockphoto.com/id/1225362975/photo/tomb-of-mentuemhat-or-montuemhat-in-el-assasif-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=2_HaIZPK8uV4ZYe5bGluoFUVI1wp8PPNGz04LOdLVqU=,200,True
+EAS_069,Tomb of pabasa,https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/The_sarcophagus_of_the_great_Steward_Pa-ba-sa_at_the_Kelvingrove_Art_Gallery_and_Museum%2C_Glasgow..JPG/1280px-The_sarcophagus_of_the_great_Steward_Pa-ba-sa_at_the_Kelvingrove_Art_Gallery_and_Museum%2C_Glasgow..JPG,429,False
+EAS_070,El-Tod Temple,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYMj-ldSuo-gPIAr3LLzp48fTtYGwZESL0cg&s,200,True
+EAS_071,Al-Moalla Tombs,https://media.istockphoto.com/id/471248751/photo/rock-cut-tombs-in-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=hPOtkXud8YO_52YPIH0cRahjyyhgzHyeLitMz98rFvY=,200,True
+EAS_072,Mut Temple,https://media.istockphoto.com/id/2209870871/photo/karnak-temple-is-dedicated-to-the-temple-complex-of-ancient-egypt-in-honor-of-the-god-amun-ra.webp?a=1&b=1&s=612x612&w=0&k=20&c=aISmXOdzuHS1TdZm-Mhq_7mki9Bmmx9NVxCS1H3Yxuk=,200,True
+EAS_073,Gebel al-Silsila,https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Rio_nilo-aswan-2007_%282%29.JPG/1280px-Rio_nilo-aswan-2007_%282%29.JPG,429,False
+EAS_074,Tuna el-Gebel,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR15mjAm7vd4a2YXafoTta7XLskjPzwE8iP2A&s,200,True
+EAS_075,Mary’s Tree,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCIU2rJOXm1r2iM0UhPG37w_KR-VR4Wg6yTg&s,200,True
+EAS_076,Rawda Island Nilometer,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST0IoThVfZIg-B4hYLaexsiGJC7rUHDB-Gfg&s,200,True
+EAS_077,kom El-dikka,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW2G0zcikMOP4SRXxgTvQXi94CV8DK9-vR6Q&s,200,True
+EM_001,Egyptian Museum,https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/The_Egyptian_Museum.jpg/1280px-The_Egyptian_Museum.jpg,429,False
+EM_002,Sharm El Sheikh Museum,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Sharm_El_Sheikh_Panoramic.jpg/1280px-Sharm_El_Sheikh_Panoramic.jpg,429,False
+EM_003,Hurghada Museum,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNywU2V1o6KqkkBB3xP547qoKnuBXdB7w__Q&s,200,True
+EM_004,Coptic Museum,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Kairo_-_Altkairo_05.jpg/1280px-Kairo_-_Altkairo_05.jpg,429,False
+EM_005,Luxor Museum,https://images.squarespace-cdn.com/content/v1/56c13cc00442627a08632989/1589746912759-432VX8VROXSZ5G2P1JS3/luxormuseum2.jpg?format=1500w,200,True
+EM_006,Mummification museum,https://media.istockphoto.com/id/136297196/photo/egyptian-sarcophagus-used-for-ancient-pharaohs.webp?a=1&b=1&s=612x612&w=0&k=20&c=AnDfXHXFij27KlxDJy5igb5g7v16OKONHE9ICKfkGCg=,200,True
+EM_007,Museum of Islamic Art,https://upload.wikimedia.org/wikipedia/en/thumb/c/c7/Museum_of_Islamic_Art_in_Doha%2C_Qatar_%2832673171432%29.jpg/1280px-Museum_of_Islamic_Art_in_Doha%2C_Qatar_%2832673171432%29.jpg,429,False
+EM_008,Nubia Museum,https://archidatum.com/media/6516/nubian-museum_mahmoud-el-hakim-17.jpg,200,True
+EM_009,Alexandria National Museum,https://www.sharm-club.com/assets/images/cities/alexandria/national-museum/alexandria-national-museum.jpg,200,True
+EM_010,Royal Jewelry Museum,https://upload.wikimedia.org/wikipedia/commons/f/f6/AlexRoyalJewelleryMusLeft.jpg,200,True
+EM_011,National Museum of Egyptian Civilization,https://egymonuments.com/storage/events/May2024/gcU6mzsf0ois5JU5jefF.png,SSLError,False
+EM_012,The Royal Carriages Museum,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Yu2DxrO1yN3MUttDZWijndO-dkvd--ZUOA&s,200,True
+EM_013,Graeco-Roman Museum,https://upload.wikimedia.org/wikipedia/commons/3/3d/Fassade_des_griechisch-r%C3%B6mischen_Museums_in_Alexandria%2C_%C3%84gypten.jpg,429,False
+EM_014,Carter House,https://media.istockphoto.com/id/1319915820/photo/house-of-the-howard-carter-in-luxor-english-archaeologist-and-egyptologist.webp?a=1&b=1&s=612x612&w=0&k=20&c=CPeXYh3Tt8fbsIjR1i1P079liUgMP33L-1dWsB-cWkk=,200,True
+EM_015,Al-Mu'izz Street,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cairo%2C_madrasa_del_sultano_qalaun%2C_02.JPG/1280px-Cairo%2C_madrasa_del_sultano_qalaun%2C_02.JPG,429,False
+EM_016,Bab Zuwayla,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bab_Zuwayla_Cairo_12_0864.jpg/1280px-Bab_Zuwayla_Cairo_12_0864.jpg,429,False
+EM_017,House of suhaymi,https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Flickr_-_Gaspa_-_Cairo%2C_Bayt_es-Suhaimi.jpg/1280px-Flickr_-_Gaspa_-_Cairo%2C_Bayt_es-Suhaimi.jpg,429,False
+EM_018,House of Sitt Wasila,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKQ0uBx-z_6Jm9Jw-PQsQjqb-gOfRcrI0jBQ&s,200,True
+EM_019,House of al-Harrawi,https://media.istockphoto.com/id/1317608191/photo/mor-gabriel-syriac-monastery-mardin-turkey-country.webp?a=1&b=1&s=612x612&w=0&k=20&c=mrs2P8SgfRj2jGtC4nYZ7Th1Tm6UKLeTLG3K-5KcfWI=,200,True
+EM_020,Sabil-kuttab of Nafisa al-Bayda,https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cairo%2C_madrasa_del_sultano_qalaun%2C_02.JPG/1280px-Cairo%2C_madrasa_del_sultano_qalaun%2C_02.JPG,429,False
+EM_021,House of Gamal al-Din al-Dhahabi,https://egymonuments.gov.eg//media/5508/%D8%AC%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A0.jpeg?anchor=center&mode=crop&width=1200&height=630&rnd=134127838050000000,200,True
+EM_022,Sultan al-Ghuri Complex,https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D9%82%D9%86%D8%B5%D9%88%D9%87_%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A.jpg/1280px-%D9%85%D8%B3%D8%AC%D8%AF_%D9%88%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D9%82%D9%86%D8%B5%D9%88%D9%87_%D8%A7%D9%84%D8%BA%D9%88%D8%B1%D9%8A.jpg,429,False
+EM_023,Al-Ghuri’s wikala,"https://lp-cms-production.imgix.net/2023-07/iStock-1291691352.jpg?auto=format,compress&q=72&fit=crop&ar=1:1",200,True
+EM_024,Gayer Anderson Museum,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kairo_Gayer_Anderson_Museum_BW_3.jpg/1280px-Kairo_Gayer_Anderson_Museum_BW_3.jpg,429,False
+EM_025,Sohag National Museum,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Kairo_Gayer_Anderson_Museum_BW_3.jpg/1280px-Kairo_Gayer_Anderson_Museum_BW_3.jpg,429,False
+EM_026,The National Museum of Suez,https://www.arabcont.com/Images/ProjectImage/SuezCanalMuseum-02.jpg,200,True
+EM_027,Kafr El-Sheikh Museum,https://www.happyegypt.com/storage/17135/conversions/Sharm-El-Sheikh-Museum-webp.webp,200,True
+EM_028,Grand Egyptian Museum,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxDrujdRp_POu12eSb8p52l5Nou8p_ARsqGw&s,200,True
+EM_029,Marsa Matrouh Museum,https://english.ahram.org.eg/Media/News/2018/3/1/2018-636555169124888844-488.jpg,200,True
+EM_031,National Military Museum,https://english.ahram.org.eg/media/news/2021/10/12/2021-637696575295834778-583.jpeg,200,True
+EM_032,Helwan Corner Museum,https://egymonuments.gov.eg/media/8069/%D9%82%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%A5%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84.jpg,200,True
+EM_033,Crocodile Museum,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVJZpZ-pB7OzrdZp4lhkoWu1jaqfvecavQrA&s,200,True
+EM_034,National Police Museum,"https://egymonuments.gov.eg//media/7662/1.jpg?center=0.6333333333333333,0.55555555555555558&mode=crop&width=1200&height=630&rnd=134115693750000000",200,True
+EM_035,Cairo International Airport Museum - Terminal 2,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Sphinx_International_Airport_01.jpg/1280px-Sphinx_International_Airport_01.jpg,429,False
+EM_036,Cairo International Airport Museum - Terminal 3,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Sphinx_International_Airport_01.jpg/1280px-Sphinx_International_Airport_01.jpg,429,False
+EM_037,Imhotep Museum,https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Imhotep-Museum_%28Sakkara%29_02.jpg/1280px-Imhotep-Museum_%28Sakkara%29_02.jpg,429,False
+EC_001,Salah Eldin Citadel,https://media.istockphoto.com/id/1455523750/photo/the-great-mosque-of-muhammad-ali-pasha-or-alabaster-mosque-in-citadel-of-cairo-the-main.webp?a=1&b=1&s=612x612&w=0&k=20&c=f8SqNDv-vEHX5phrDZOXAOOiGc-ibXfCyEoHijCE1Ro=,200,True
+EC_002,Qaitbay Citadel,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/QaitbeyCitadel.jpg/1280px-QaitbeyCitadel.jpg,429,False
+EC_003,Mosque and Madrasa of Sultan Hasan,https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061_%28cropped%29.jpg/1280px-Flickr_-_archer10_%28Dennis%29_-_Egypt-13A-061_%28cropped%29.jpg,200,True
+EP_001,Baron Empain Palace,https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Baron_Palace.jpg/1280px-Baron_Palace.jpg,429,False
+EP_002,Baron Empain Palace Panorama,https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_Baron_Palace.JPG/1280px-The_Baron_Palace.JPG,429,False
+EP_003,Prince Mohamed Ali Palace,https://media.istockphoto.com/id/535795214/photo/muhammad-alis-mosque-cairo-egypt.webp?a=1&b=1&s=612x612&w=0&k=20&c=cdEj4h_8KxD4EUy4hbARFyQz-WsdMkszV_nrsHlprLE=,200,True
+EP_004,Prince Youssef Palace,https://sis.gov.eg//media/221388/65851-prince-youssef-kamael-2.jpg,SSLError,False

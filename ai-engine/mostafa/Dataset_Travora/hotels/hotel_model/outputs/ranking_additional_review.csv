@@ -1,0 +1,11 @@
+﻿query_id,hotel_id,title,relevance,review_notes,reviewer_type,scope
+D03,6033843,AL ASAFRA DAHAB - families only,3,Explicit sea views and WiFi support the request.,assistant,post_update_retrospective
+D04,14118248,Villa Kayan,2,Garden and WiFi are explicit. Quietness is unconfirmed.,assistant,post_update_retrospective
+D08,12604786,Skyscraper apartment with Nile & Pyramids view,1,"Pyramids view appears only in the name. Description lists mountain and sea views for a Cairo property, creating uncertainty.",assistant,post_update_retrospective
+H01,10750386,King Khafren View INN,3,"All units described as soundproof, with WiFi.",assistant,post_update_retrospective
+H01,1536277,Le Royal Residence 1,3,Description explicitly states soundproofing and WiFi.,assistant,post_update_retrospective
+H01,14824438,Ultra Super Lux Apartments - Al-Haram Street,3,Description explicitly states soundproofing and WiFi.,assistant,post_update_retrospective
+H01,10411367,Aqua Maadi Degla Group Heart of Maadi Degla,3,Description explicitly states soundproof accommodation and WiFi.,assistant,post_update_retrospective
+H02,13808797,Apartment Aldau,3,Explicit sea views and rooftop pool support the preference and required service.,assistant,post_update_retrospective
+H02,8512458,Mangroovy Gouna 1 BR apartment,3,Explicit terrace sea views and outdoor swimming pool.,assistant,post_update_retrospective
+H02,13489720,SunShine Mangroovy-M10,3,Explicit sea views from balcony and year-round outdoor pool.,assistant,post_update_retrospective

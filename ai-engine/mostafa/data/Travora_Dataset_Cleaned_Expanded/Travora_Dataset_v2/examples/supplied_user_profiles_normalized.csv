@@ -1,0 +1,101 @@
+﻿user_id,preferred_religion,interest_type,max_visit_duration_min,preferred_region,pilgrimage_interest,preferred_religion_original,religion_filter_mode,interests,region_filter_mode,profile_origin,use_as_real_training_feedback
+USER_001,Islam,architecture,30,Delta & Coast,true,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_002,,quick_visit,30,Sinai,false,Heritage,any,"[""heritage"",""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_003,,architecture,90,Greater Cairo,false,All,any,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_004,Christianity,history,60,Delta & Coast,false,Christianity,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_005,Islam,quick_visit,60,Delta & Coast,true,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_006,Islam,history,30,Sinai,true,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_007,Islam,quick_visit,120,Greater Cairo,true,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_008,,quick_visit,60,Sinai,false,All,any,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_009,Christianity,spirituality,120,Greater Cairo,true,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_010,,history,60,,false,All,any,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_011,Islam,architecture,120,Upper Egypt,true,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_012,,architecture,90,Upper Egypt,false,Heritage,any,"[""heritage"",""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_013,,history,120,Upper Egypt,false,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_014,Islam,architecture,90,Sinai,false,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_015,Islam,architecture,90,,true,Islam,specific,"[""architecture""]",any,supplied_example_no_behavioral_evidence,false
+USER_016,Islam,history,120,Greater Cairo,false,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_017,Islam,quick_visit,90,Delta & Coast,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_018,Christianity,history,30,Greater Cairo,true,Christianity,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_019,Christianity,quick_visit,90,Delta & Coast,true,Christianity,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_020,Islam,architecture,60,Greater Cairo,false,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_021,Christianity,architecture,120,,false,Christianity,specific,"[""architecture""]",any,supplied_example_no_behavioral_evidence,false
+USER_022,Islam,architecture,30,Delta & Coast,true,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_023,Islam,spirituality,120,Sinai,false,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_024,Islam,quick_visit,60,Greater Cairo,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_025,Christianity,spirituality,60,Greater Cairo,false,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_026,,spirituality,60,Delta & Coast,true,All,any,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_027,Islam,history,90,Sinai,true,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_028,Christianity,spirituality,90,Sinai,true,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_029,Christianity,history,120,,false,Christianity,specific,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_030,Islam,history,120,Sinai,false,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_031,Christianity,spirituality,30,Sinai,true,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_032,Islam,quick_visit,30,Sinai,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_033,Islam,quick_visit,120,Upper Egypt,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_034,,quick_visit,90,,true,Heritage,any,"[""heritage"",""quick_visit""]",any,supplied_example_no_behavioral_evidence,false
+USER_035,,quick_visit,60,Greater Cairo,true,Heritage,any,"[""heritage"",""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_036,,quick_visit,120,Delta & Coast,true,All,any,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_037,Islam,spirituality,30,Greater Cairo,false,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_038,Islam,spirituality,90,,false,Islam,specific,"[""spirituality""]",any,supplied_example_no_behavioral_evidence,false
+USER_039,Christianity,architecture,120,Delta & Coast,false,Christianity,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_040,Christianity,quick_visit,120,,false,Christianity,specific,"[""quick_visit""]",any,supplied_example_no_behavioral_evidence,false
+USER_041,Islam,spirituality,90,Sinai,false,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_042,Christianity,architecture,120,Delta & Coast,false,Christianity,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_043,Islam,quick_visit,90,Sinai,true,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_044,,history,60,Greater Cairo,false,Heritage,any,"[""heritage"",""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_045,Islam,architecture,90,Greater Cairo,true,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_046,Christianity,spirituality,90,Delta & Coast,true,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_047,Islam,history,90,Delta & Coast,true,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_048,Christianity,history,120,,true,Christianity,specific,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_049,Christianity,history,120,,true,Christianity,specific,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_050,Islam,architecture,90,Sinai,true,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_051,,spirituality,120,Delta & Coast,false,Heritage,any,"[""heritage"",""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_052,,history,30,Greater Cairo,true,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_053,,quick_visit,30,,true,Heritage,any,"[""heritage"",""quick_visit""]",any,supplied_example_no_behavioral_evidence,false
+USER_054,,history,120,,false,All,any,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_055,Christianity,history,120,Greater Cairo,false,Christianity,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_056,,architecture,90,,true,Heritage,any,"[""heritage"",""architecture""]",any,supplied_example_no_behavioral_evidence,false
+USER_057,Islam,architecture,60,Sinai,false,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_058,Islam,spirituality,120,Delta & Coast,false,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_059,Islam,quick_visit,30,Greater Cairo,true,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_060,Islam,architecture,90,Delta & Coast,false,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_061,Islam,history,120,,false,Islam,specific,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_062,Islam,spirituality,30,,true,Islam,specific,"[""spirituality""]",any,supplied_example_no_behavioral_evidence,false
+USER_063,,history,30,Greater Cairo,true,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_064,Islam,history,60,Sinai,false,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_065,Islam,architecture,90,Upper Egypt,false,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_066,Christianity,spirituality,90,Greater Cairo,false,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_067,Islam,quick_visit,60,Upper Egypt,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_068,,quick_visit,60,Upper Egypt,false,All,any,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_069,Islam,architecture,90,Sinai,false,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_070,,architecture,90,Upper Egypt,false,Heritage,any,"[""heritage"",""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_071,,spirituality,120,Upper Egypt,false,All,any,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_072,Islam,quick_visit,120,Sinai,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_073,Islam,quick_visit,60,Upper Egypt,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_074,,quick_visit,120,Upper Egypt,false,All,any,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_075,,history,30,Upper Egypt,false,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_076,,quick_visit,120,Greater Cairo,true,All,any,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_077,,history,120,Greater Cairo,false,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_078,Islam,spirituality,30,Greater Cairo,false,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_079,Islam,history,60,Sinai,false,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_080,Islam,spirituality,30,,false,Islam,specific,"[""spirituality""]",any,supplied_example_no_behavioral_evidence,false
+USER_081,,quick_visit,120,Upper Egypt,false,All,any,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_082,Christianity,quick_visit,60,Upper Egypt,true,Christianity,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_083,Islam,spirituality,120,Sinai,true,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_084,Islam,architecture,30,Upper Egypt,true,Islam,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_085,Islam,spirituality,30,Greater Cairo,false,Islam,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_086,Islam,architecture,120,,true,Islam,specific,"[""architecture""]",any,supplied_example_no_behavioral_evidence,false
+USER_087,,history,90,Delta & Coast,false,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_088,Christianity,history,90,Upper Egypt,true,Christianity,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_089,,history,30,Greater Cairo,false,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_090,Christianity,quick_visit,30,Delta & Coast,false,Christianity,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_091,Islam,history,90,,false,Islam,specific,"[""history""]",any,supplied_example_no_behavioral_evidence,false
+USER_092,,architecture,90,Delta & Coast,true,All,any,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_093,,history,120,Greater Cairo,true,All,any,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_094,Christianity,spirituality,120,Delta & Coast,false,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_095,,spirituality,90,Sinai,false,All,any,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_096,Christianity,quick_visit,120,Delta & Coast,true,Christianity,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false
+USER_097,Christianity,spirituality,120,Upper Egypt,false,Christianity,specific,"[""spirituality""]",specific,supplied_example_no_behavioral_evidence,false
+USER_098,Christianity,architecture,60,Upper Egypt,true,Christianity,specific,"[""architecture""]",specific,supplied_example_no_behavioral_evidence,false
+USER_099,Islam,history,120,Sinai,false,Islam,specific,"[""history""]",specific,supplied_example_no_behavioral_evidence,false
+USER_100,Islam,quick_visit,30,Greater Cairo,false,Islam,specific,"[""quick_visit""]",specific,supplied_example_no_behavioral_evidence,false

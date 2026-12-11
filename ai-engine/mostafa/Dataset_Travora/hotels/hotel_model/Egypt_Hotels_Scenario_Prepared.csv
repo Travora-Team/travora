@@ -1,0 +1,713 @@
+﻿hotel_id,city,property_type_enriched,has_rating,review_score,number_of_reviews,facility_count,wifi,swimming_pool,gym,star_rating,sea_view,metro_distance_m,scenario_room_type,scenario_room_capacity,room_area_sqm,scenario_guest_count,scenario_booking_lead_days,scenario_season,scenario_occupancy_rate,scenario_nightly_price_egp
+259689,Cairo,Hostel,1,8.5,700,9,1,0,0,,0,1505,Bed in 6-Bed Mixed Dormitory Room (Non Egyptian & Arab Nationals),1,19,1,45,off_peak,0.40,1382
+15050550,Hurghada,Apartment,1,10.0,1,10,1,1,0,,0,,One-Bedroom Apartment,3,51,1,66,off_peak,0.33,2320
+4480265,Hurghada,Chalet,1,8.2,30,10,1,1,1,,1,,Vacation Home,4,62,4,68,off_peak,0.58,3266
+8225093,6th of October,Apartment,1,9.3,29,3,1,0,0,,0,,Two-Bedroom Apartment,4,52,4,7,peak,0.54,3753
+14858011,Cairo,Apartment,1,9.0,1,4,1,0,0,,0,1641,Apartment,3,39,1,39,peak,0.77,2932
+13795027,Sharm El Sheikh,Hotel,1,7.7,10,6,1,1,0,3,0,,Suite with Garden View,5,67,3,44,peak,0.71,3461
+11023659,Hurghada,Apartment,1,8.7,20,7,1,1,0,,0,,Apartment,2,28,2,51,off_peak,0.46,2603
+13585237,Cairo,Apartment,1,8.0,1,6,1,0,0,,0,1118,Two-Bedroom Apartment with Balcony,5,58,4,22,peak,0.55,3026
+9349291,Hurghada,Apartment,1,10.0,4,8,1,1,1,,0,,Apartment,2,36,2,62,off_peak,0.69,3205
+12144890,El Alamein,Chalet,0,,0,3,1,1,0,,1,,Three-Bedroom House,6,67,1,75,peak,0.78,3872
+10959652,Hurghada,Apartment,1,9.6,5,5,1,1,0,,0,,Two-Bedroom Apartment,4,41,4,40,off_peak,0.56,2947
+13708167,Cairo,Apartment,0,,0,7,1,1,0,,0,1146,Three-Bedroom Premium Apartment with Balcony,6,69,4,12,off_peak,0.38,4402
+12900846,Giza,Villa,0,,0,6,1,1,0,,0,1649,Villa with Private Pool,12,103,5,25,off_peak,0.37,4124
+12570420,Hurghada,Resort,1,1.0,1,10,1,1,1,2,0,,One-Bedroom Apartment,3,43,1,9,off_peak,0.36,2123
+12613361,Cairo,Apartment,1,5.5,2,2,1,0,0,,0,1380,Apartment,7,87,3,27,off_peak,0.55,3186
+12959919,Giza,Apartment,0,,0,4,1,0,0,,0,1775,One-Bedroom Apartment,3,50,1,21,peak,0.71,3664
+9315999,Cairo,Hotel,1,7.0,127,10,1,0,0,4,0,1352,Economy Double Room,2,23,2,75,peak,0.73,3380
+237821,Hurghada,Hotel,1,9.1,911,10,1,1,1,3,0,,Superior Room,4,35,4,7,off_peak,0.59,3355
+13144878,Cairo,Guesthouse,0,,0,4,0,0,0,,0,1323,Double Room with Private Bathroom,2,22,1,60,peak,0.63,2421
+11430205,Cairo,Apartment,1,10.0,1,1,1,0,0,,0,1820,Three-Bedroom Apartment,6,68,2,56,peak,0.85,5862
+14389829,Cairo,Aparthotel,1,9.2,59,10,1,1,1,4,0,1063,Two-Bedroom Deluxe Apartment with Balcony,6,68,3,70,off_peak,0.56,5649
+8578003,Cairo,Villa,1,9.1,20,8,1,1,0,,0,2225,Villa,16,130,4,75,off_peak,0.46,5486
+4411100,Cairo,Hotel,1,9.5,1767,10,1,1,1,4,0,634,"Capital Apartment, 3 Bedroom Apartment, The Nile view",6,58,5,73,off_peak,0.60,4845
+3324026,Ain Sokhna,Chalet,1,8.7,17,7,1,1,0,,0,,Chalet,7,71,1,70,peak,0.75,5801
+14925991,Alexandria,Aparthotel,1,7.2,6,3,1,0,0,2,1,,Studio with Sea View,2,39,2,72,off_peak,0.50,3941
+8316272,Cairo,Apartment,1,7.7,46,3,1,0,0,,0,1861,Standard Apartment,4,53,2,41,off_peak,0.48,5437
+13814970,Cairo,Apartment,0,,0,4,1,0,0,,0,1095,Apartment,6,76,1,66,off_peak,0.54,3484
+14983696,Cairo,Apartment,1,10.0,2,6,1,1,0,,0,2100,Three-Bedroom Premium Apartment with Resort View,5,51,1,21,peak,0.82,3279
+319097,Hurghada,Resort,1,8.6,4109,10,1,1,1,4,0,,Standard Double Room with Pool View,2,33,1,9,off_peak,0.59,4577
+12593042,Cairo,Apartment,0,,0,5,1,0,0,,0,972,Three-Bedroom Apartment,6,67,2,70,peak,0.61,4652
+13702229,Luxor,Resort,1,8.8,21,6,1,1,0,4,0,,Deluxe Suite,4,47,3,5,off_peak,0.44,5639
+14052380,Cairo,Apartment,1,10.0,1,5,1,0,1,,0,1412,Apartment,2,35,2,63,off_peak,0.73,4939
+8030483,Alexandria,Hotel,1,6.6,408,9,1,0,0,4,1,,Deluxe Single Room with Sea View,1,23,1,62,off_peak,0.44,3471
+16478,Cairo,Unknown,1,8.7,2498,10,1,1,1,,0,1530,Dusit Suite,4,47,4,50,off_peak,0.70,5084
+14418416,Cairo,Apartment,1,10.0,1,10,1,1,1,,0,508,Two-Bedroom Apartment,4,51,2,67,off_peak,0.59,4048
+7278449,Luxor,Hotel,1,8.9,494,10,1,0,1,4,0,,Deluxe Double Room,3,42,1,20,peak,0.67,3891
+12855665,Cairo,Apartment,0,,0,5,1,0,0,,0,1879,Three-Bedroom Apartment,6,66,4,37,peak,0.63,5003
+350841,Luxor,Hotel,1,7.8,135,7,1,0,0,2,0,,Standard Triple Room,3,37,1,66,peak,0.67,3532
+10769451,Aswan,Guesthouse,1,8.9,61,6,1,0,0,,0,,King Room with Lake View,3,28,2,63,off_peak,0.78,5473
+12893891,Cairo,Apartment,1,9.8,4,1,1,0,0,,0,1193,Two-Bedroom Apartment,4,53,4,32,peak,0.75,3318
+7108634,Hurghada,Apartment,1,7.4,19,8,1,1,0,,0,,Two-Bedroom Apartment,4,54,2,10,off_peak,0.50,3410
+15009703,Cairo,Hostel,1,8.6,61,10,1,0,0,,0,1468,Budget Double Room,2,30,2,61,off_peak,0.75,5530
+13987630,Hurghada,Apartment,1,10.0,1,6,1,1,0,,1,,One-Bedroom Apartment,3,43,1,18,off_peak,0.46,3183
+10019963,Alexandria,Apartment,1,9.1,23,2,1,1,0,,0,,Apartment,12,116,7,46,off_peak,0.60,5875
+13501935,Cairo,Apartment,0,,0,10,1,0,1,,0,1829,Two-Bedroom Apartment,4,45,3,0,peak,0.84,5147
+771920,Cairo,Unknown,1,9.0,62,4,1,0,0,,0,1200,Deluxe King Studio,2,31,2,36,off_peak,0.74,2774
+10024401,Alexandria,Apartment,1,8.5,106,7,1,0,0,,1,,Two-Bedroom Apartment with Balcony and Sea View,6,69,2,34,off_peak,0.46,5507
+14126910,Hurghada,Apartment,1,10.0,1,7,1,1,0,,0,,Studio Apartment with King Bed,2,48,1,29,off_peak,0.57,5902
+12487760,Cairo,Apartment,1,10.0,1,4,1,0,0,,0,572,Three-Bedroom Apartment,5,60,2,7,peak,0.64,2622
+11389278,Cairo,Hotel,1,9.2,868,10,1,1,1,4,0,1364,Double Room with Terrace,2,22,2,57,peak,0.82,6328
+12975696,Cairo,Apartment,1,6.6,7,4,1,1,0,,0,1406,Apartment,4,58,4,15,peak,0.40,3965
+12561241,Hurghada,Apartment,1,8.3,11,5,1,0,0,,0,,Two-Bedroom Apartment,5,62,3,59,off_peak,0.47,4803
+13215183,Dahab,Vacation home,0,,0,4,1,1,0,,0,,One-Bedroom House,5,54,4,57,off_peak,0.49,4528
+12868101,Alexandria,Apartment,1,9.1,350,4,1,0,0,,0,,Deluxe Studio,2,40,1,8,off_peak,0.54,2938
+12736827,Hurghada,Apartment,1,9.6,9,10,1,1,1,,1,,One-Bedroom Apartment,2,40,2,41,off_peak,0.68,6564
+10540725,Hurghada,Apartment,1,9.8,5,10,1,0,1,,0,,One-Bedroom Apartment,4,48,4,54,off_peak,0.68,3711
+10817712,Cairo,Hotel,1,8.2,728,10,1,0,0,4,0,1610,Deluxe Family Suite,4,47,1,2,off_peak,0.53,5502
+12749513,Sharm El Sheikh,Resort,1,5.5,4,10,1,1,1,3,0,,Triple Room,3,26,1,48,peak,0.76,5675
+15264350,Giza,Bed and breakfast,0,,0,4,1,0,0,,0,2104,Suite with Mountain View,2,35,2,52,off_peak,0.42,3939
+13008921,Hurghada,Apartment,0,,0,3,1,1,0,,0,,One-Bedroom Apartment,3,40,1,59,off_peak,0.47,4799
+8050659,Aswan,Hotel,1,9.3,699,9,1,0,1,4,0,,Deluxe Room with Nile View,2,27,2,41,off_peak,0.50,2979
+15323948,Giza,Apartment,0,,0,2,1,0,0,,0,1667,Two-Bedroom Apartment,6,67,6,9,off_peak,0.57,5798
+14978780,Sharm El Sheikh,Apartment,1,10.0,2,3,1,1,0,,0,,One-Bedroom Apartment,4,54,4,35,off_peak,0.38,5733
+15170189,Cairo,Apartment,0,,0,2,1,0,0,,0,1309,Three-Bedroom Apartment,6,63,1,12,peak,0.46,5939
+14752404,Cairo,Apartment,0,,0,2,1,0,0,,0,1958,One-Bedroom Apartment,5,56,4,6,peak,0.60,4980
+12028379,El Alamein,Villa,0,,0,3,1,0,0,,0,,Villa,14,122,6,75,off_peak,0.40,2949
+12621707,El Alamein,Hotel,1,8.0,1,8,1,1,0,3,0,,One-Bedroom Apartment,3,32,1,17,off_peak,0.48,3965
+13281680,Cairo,Unknown,1,3.0,1,5,1,0,0,,0,1871,Three-Bedroom Apartment,6,56,3,13,off_peak,0.32,4549
+14250879,El Alamein,Apartment,1,8.8,18,4,1,1,0,,0,,Three-Bedroom Apartment,7,79,4,56,off_peak,0.41,3543
+5262710,Giza,Guesthouse,1,8.8,114,10,1,0,0,,0,1455,Double or Twin Room with City View,2,32,2,44,peak,0.80,7458
+14834512,Aswan,Guesthouse,0,,0,3,1,0,0,,0,,Deluxe Twin Room,2,28,1,58,peak,0.82,3463
+10731211,Hurghada,Villa,1,7.6,5,9,1,1,0,,0,,Three-Bedroom Villa,7,75,5,31,off_peak,0.56,4974
+9762036,Hurghada,Apartment,1,9.0,3,4,1,1,0,,1,,Apartment,6,64,4,38,off_peak,0.46,4765
+12510916,Giza,Hotel,1,9.6,16,10,1,0,0,3,0,1352,Deluxe Double Room with Balcony,2,22,1,19,off_peak,0.36,4489
+14823944,Cairo,Apartment,0,,0,2,1,0,0,,0,965,Apartment,4,49,4,49,off_peak,0.45,5475
+13802957,Cairo,Apartment,1,8.0,1,5,1,1,0,,0,1011,Three-Bedroom Apartment,6,71,1,15,peak,0.63,4589
+13856831,Cairo,Apartment,1,9.0,2,5,1,0,1,,0,1344,Apartment,2,33,2,18,peak,0.68,4560
+13652385,Cairo,Apartment,1,8.0,1,5,1,0,0,,0,1570,Three-Bedroom Apartment,6,82,4,41,off_peak,0.47,6809
+13114489,Cairo,Apartment,1,10.0,1,6,1,0,0,,0,1118,Two-Bedroom Apartment,5,60,2,50,off_peak,0.49,4723
+2219748,Luxor,Hotel,1,5.4,145,10,1,1,0,4,0,,Deluxe Room (2 Adults + 1 Child),2,27,1,49,off_peak,0.30,4257
+13146937,Cairo,Apartment,1,9.6,7,4,0,0,0,,0,1472,One-Bedroom Apartment,2,48,2,64,off_peak,0.56,3633
+13577653,Cairo,Hotel,1,7.6,25,8,1,0,1,3,0,1667,Comfort Triple Room,3,35,1,12,off_peak,0.37,4000
+12405985,Cairo,Apartment,1,10.0,2,1,1,0,0,,0,387,Two-Bedroom Apartment,4,56,1,71,peak,0.88,5337
+14767503,Cairo,Apartment,1,10.0,4,10,1,0,0,,0,1239,Four-Bedroom Apartment with Balcony,8,84,7,46,peak,0.56,5310
+14723330,Giza,Hotel,1,6.8,32,10,1,1,0,4,0,2170,Deluxe Family Room,10,98,2,45,off_peak,0.51,3417
+8393304,Hurghada,Resort,1,9.2,504,10,1,1,1,4,0,,Lagoon Swim Up Suite,4,59,4,61,off_peak,0.53,3853
+14483927,Hurghada,Resort,1,10.0,1,4,1,1,0,4,0,,One-Bedroom Apartment,4,46,1,0,off_peak,0.53,6058
+14673200,Cairo,Apartment,0,,0,8,1,1,0,,0,984,One-Bedroom Apartment,2,37,1,8,peak,0.68,3780
+10561558,Cairo,Guesthouse,1,8.1,29,5,1,0,0,,0,2123,Standard Twin Room with Mountain View,2,25,2,48,off_peak,0.51,3616
+2971389,Cairo,Hotel,1,8.5,31,9,1,1,0,2,0,1509,Single Room,1,14,1,10,peak,0.55,2909
+3017692,Aswan,Guesthouse,1,6.0,28,9,1,0,0,,0,,Triple Room with Balcony,4,33,4,33,peak,0.68,4821
+8105786,Sharm El Sheikh,Hotel,1,8.2,1280,10,1,1,1,4,0,,Junior Suite with Pool View,3,41,2,34,off_peak,0.53,5854
+13658754,Siwa,Unknown,1,9.5,7,7,1,1,1,,0,,Deluxe Double Room with Balcony,2,25,2,40,off_peak,0.69,3379
+12748236,Hurghada,Resort,1,7.5,32,10,1,1,1,5,1,,King Suite with Sea View,5,66,4,66,off_peak,0.45,6437
+251913,Cairo,Hotel,1,8.9,102,8,1,1,1,3,0,420,Studio Room with Kitchenette,1,22,1,25,off_peak,0.76,3330
+13906008,Madinaty,Apartment,1,10.0,1,3,1,0,0,,0,,Two-Bedroom Apartment,6,66,6,48,peak,0.83,6478
+9349305,Hurghada,Apartment,1,8.6,10,7,1,1,0,,0,,Apartment,4,53,1,25,off_peak,0.49,2715
+7074953,Ain Sokhna,Apartment,1,8.0,6,5,1,1,0,,1,,Two-Bedroom Apartment (4 Adults + 2 Children ),6,69,1,21,off_peak,0.59,5280
+11857532,Cairo,Apartment,0,,0,2,1,0,0,,0,1540,Two-Bedroom Apartment,5,58,2,41,off_peak,0.49,4586
+6513734,El Alamein,Unknown,1,6.9,235,10,1,0,1,,0,,Standard Suite,3,41,3,75,off_peak,0.70,3571
+12076065,Sharm El Sheikh,Apartment,1,1.0,2,3,1,1,0,,0,,One-Bedroom Apartment,10,94,9,29,off_peak,0.45,4710
+13984459,Sharm El Sheikh,Apartment,0,,0,1,1,1,0,,0,,Two-Bedroom Apartment,4,47,4,1,off_peak,0.58,3347
+13836228,Cairo,Apartment,1,7.6,5,5,1,0,1,,0,1338,Apartment,2,43,2,12,peak,0.70,5252
+13605230,Cairo,Apartment,1,5.5,2,8,1,0,0,,0,1466,Two-Bedroom Apartment,6,68,1,64,off_peak,0.48,2105
+10466092,Hurghada,Apartment,1,7.4,64,7,1,0,1,,1,,Two-Bedroom Apartment,6,72,2,60,peak,0.98,7461
+47685,Cairo,Hotel,1,8.2,1072,10,1,1,1,4,0,785,Luxury Double Room with Two Double Beds and Panoramic Nile View,3,36,3,23,off_peak,0.58,5407
+14461535,Ras El Bar,Apartment,1,10.0,1,6,1,0,0,,0,,Three-Bedroom Superior Apartment,4,53,3,41,off_peak,0.46,2708
+11134252,Dahab,Apartment,1,9.0,1,3,1,0,0,,1,,Two-Bedroom Apartment,4,52,2,63,off_peak,0.67,4871
+1312318,Luxor,Apartment,1,7.8,53,5,1,0,0,,0,,One-Bedroom Apartment,3,43,2,6,off_peak,0.32,2813
+16390,Hurghada,Resort,1,8.7,1302,10,1,1,1,3,1,,Premium King View,3,31,1,59,off_peak,0.54,5549
+9218997,Cairo,Apartment,1,6.2,5,2,1,0,0,,0,1757,Three-Bedroom Apartment,5,61,2,68,off_peak,0.61,3932
+14673607,Hurghada,Apartment,1,9.7,3,10,1,0,0,,1,,One-Bedroom Apartment,4,45,4,35,off_peak,0.47,3473
+14428168,Giza,Unknown,1,8.5,2,10,1,1,0,,0,1229,Double Room,2,20,2,24,peak,0.66,3210
+13312407,Giza,Hotel,1,8.2,85,10,1,1,0,3,0,1139,Standard Suite With Balcony Pyramids View,2,28,1,69,off_peak,0.38,4640
+11867668,Alexandria,Apartment,0,,0,2,1,0,0,,0,,Three-Bedroom Premium Apartment with Balcony,6,68,3,39,peak,0.61,5094
+13913167,Hurghada,Resort,1,7.0,38,10,1,1,1,3,0,,Superior Queen Room,4,52,1,33,off_peak,0.49,3964
+9700278,Giza,Hostel,1,10.0,3,4,1,0,0,,0,2312,Deluxe Double Room with Balcony,2,30,2,48,off_peak,0.67,4945
+9844804,Coraya Bay,Resort,1,8.8,585,10,1,1,1,4,1,,Deluxe Double Room with Sea View,3,38,3,4,off_peak,0.53,3756
+12949213,Luxor,Guesthouse,1,10.0,8,6,1,1,0,,0,,One-Bedroom Apartment,4,41,2,59,off_peak,0.66,4596
+13065383,Giza,Hotel,1,9.4,327,10,1,0,1,3,0,2275,Family Room with Balcony,5,42,1,47,peak,0.86,5030
+7301516,Alexandria,Villa,1,7.9,35,5,1,1,0,,0,,Standard Villa,8,72,8,14,off_peak,0.56,3455
+12316101,Alexandria,Apartment,0,,0,1,1,0,0,,1,,Two-Bedroom Apartment,4,47,4,34,off_peak,0.48,3318
+10992718,Cairo,Hotel,1,7.4,526,10,1,1,0,3,0,1487,Deluxe Double Room,2,21,1,13,off_peak,0.36,4111
+15155197,El Gouna,Apartment,0,,0,3,1,1,0,,1,,Three-Bedroom Apartment,6,61,2,28,peak,0.69,4698
+15202202,Alexandria,Apartment,0,,0,1,1,0,0,,1,,Two-Bedroom Apartment,7,79,3,15,off_peak,0.75,6926
+10094035,Sharm El Sheikh,Apartment,1,10.0,3,4,1,0,0,,0,,One-Bedroom Apartment,3,42,1,19,off_peak,0.51,4571
+12477169,Ain Sokhna,Chalet,1,8.7,3,5,1,1,0,,0,,Three-Bedroom Chalet,5,60,1,67,off_peak,0.54,3691
+10576763,Sharm El Sheikh,Apartment,1,5.0,1,4,1,1,0,,0,,Two-Bedroom Apartment,3,53,3,10,off_peak,0.44,4978
+14997336,Giza,Hotel,1,10.0,3,10,1,0,0,3,0,489,Deluxe King Room,2,29,2,58,off_peak,0.38,5325
+12484191,El-Manâkh,Resort,0,,0,3,1,1,0,5,0,,Chalet,3,37,3,19,peak,0.83,6162
+13908892,Hurghada,Resort,1,8.5,7,9,1,0,0,4,0,,One-Bedroom Apartment,3,36,1,60,off_peak,0.40,4434
+13022693,Giza,Apartment,0,,0,2,1,0,0,,0,1278,Two-Bedroom Apartment with Garden View,4,52,3,47,off_peak,0.61,5905
+12017537,Hurghada,Apartment,1,10.0,1,7,1,0,0,,1,,Two-Bedroom Apartment,3,43,1,69,peak,0.87,4868
+13808797,Hurghada,Apartment,1,8.0,1,10,1,1,0,,1,,One-Bedroom Apartment,3,52,1,12,off_peak,0.46,2907
+12968524,Giza,Hotel,1,8.6,46,10,1,0,0,4,0,1250,Deluxe Triple Room,3,35,2,45,peak,0.74,6507
+12147925,Sharm El Sheikh,Apartment,1,9.5,4,6,1,1,0,,1,,One-Bedroom Apartment,3,43,1,62,peak,0.69,5694
+12882784,Hurghada,Apartment,1,7.4,8,10,1,1,1,,1,,Villa with Sea View,8,83,7,3,off_peak,0.50,6051
+9950289,Cairo,Apartment,1,9.3,3,6,1,1,1,,0,1615,Three-Bedroom Apartment,6,67,1,3,off_peak,0.62,7304
+13182311,Luxor,Apartment,1,8.0,1,3,1,0,0,,0,,Two-Bedroom Apartment,4,50,1,39,off_peak,0.61,2939
+11333964,Cairo,Apartment,1,6.3,4,4,1,0,0,,0,1798,Three-Bedroom Apartment,6,65,6,2,off_peak,0.27,4355
+13920543,Luxor,Camp,1,6.9,7,7,1,0,0,,0,,Double Room with Shared Bathroom,2,20,2,32,peak,0.55,4591
+13094592,Cairo,Apartment,1,3.0,1,5,1,0,0,,0,347,Apartment,6,79,5,9,off_peak,0.41,4850
+12808621,Cairo,Apartment,0,,0,2,1,0,0,,0,1257,Three-Bedroom Apartment,8,86,3,23,peak,0.62,5560
+7593547,Marsa Matruh,Apartment,1,8.3,19,8,1,1,0,,1,,One-Bedroom Chalet,4,43,3,46,off_peak,0.47,2712
+14692129,Ras Sedr,Apartment,1,10.0,1,5,1,1,0,,0,,Studio Apartment with Balcony,3,48,2,32,off_peak,0.43,2376
+8171228,Cairo,Apartment,1,6.9,11,1,1,0,0,,0,2080,Three-Bedroom Apartment,6,70,3,64,peak,0.67,4386
+13862777,Cairo,Apartment,0,,0,2,1,0,0,,0,1450,Three-Bedroom Apartment,6,61,6,61,peak,0.71,6535
+434864,Aswan,Hotel,1,7.5,863,8,1,0,0,4,0,,Deluxe Triple Room with River View,3,33,2,63,off_peak,0.67,3749
+12405626,Cairo,Apartment,1,4.0,1,1,1,0,0,,0,388,Two-Bedroom Apartment,4,54,4,33,off_peak,0.59,4276
+10712031,Cairo,Apartment,1,9.0,18,5,1,0,0,,0,1309,Two-Bedroom Apartment,6,60,4,62,off_peak,0.43,6071
+9806201,Aswan,Guesthouse,1,9.7,44,2,1,0,0,,0,,Double or Twin Room,2,28,2,13,peak,0.87,6027
+9837416,Port Said,Hotel,1,8.1,480,10,1,1,1,4,0,,Double or Twin Room with Swimming Pool Access,3,37,2,74,off_peak,0.56,3372
+14118248,Luxor,Villa,1,10.0,6,4,1,0,0,,0,,Two-Bedroom Villa,7,86,1,30,off_peak,0.59,3688
+12121927,El Alamein,Chalet,1,6.0,1,2,0,1,0,,0,,Two-Bedroom Apartment,4,52,1,25,off_peak,0.65,4277
+10448591,Luxor,Apartment,1,9.0,1,3,1,0,0,,0,,Family Room,2,34,1,13,off_peak,0.62,4174
+12190602,Cairo,Apartment,0,,0,2,1,0,0,,0,675,Two-Bedroom Apartment,5,59,3,12,off_peak,0.57,5761
+11526684,Madinaty,Apartment,1,10.0,1,4,1,0,0,,0,,Two-Bedroom Apartment,3,46,1,65,off_peak,0.70,3309
+10459194,Cairo,Guesthouse,1,9.3,54,3,1,0,0,,0,2315,Double Room with Terrace,2,24,1,26,off_peak,0.67,2927
+12406442,Hurghada,Apartment,1,2.0,1,10,1,1,0,,0,,One-Bedroom Apartment,4,50,2,67,off_peak,0.44,3808
+14234838,Hurghada,Apartment,1,9.4,5,4,1,0,0,,0,,Two-Bedroom Apartment,7,62,2,16,peak,0.60,6255
+12218399,Giza,Hotel,1,9.1,147,10,1,1,0,3,0,1701,Deluxe Twin Room,2,28,1,50,peak,0.86,3094
+13239934,Madinaty,Apartment,1,10.0,1,2,1,0,0,,0,,Three-Bedroom Apartment with Balcony,5,68,5,60,off_peak,0.82,6360
+11255525,Cairo,Apartment,1,10.0,1,7,1,1,0,,0,1163,Apartment with Garden View,7,79,3,21,off_peak,0.56,4665
+9031196,Fayoum,Guesthouse,1,8.0,1,3,1,1,1,,0,,Three-Bedroom Apartment,6,53,5,68,peak,0.77,4648
+10274682,Luxor,Boat,0,,0,8,1,1,0,,0,,Presidential Suite,3,36,2,52,off_peak,0.44,2826
+11285487,Cairo,Apartment,1,8.0,1,2,1,0,0,,0,1361,One-Bedroom Apartment,4,51,1,61,off_peak,0.55,1769
+14477907,Cairo,Apartment,0,,0,2,1,1,0,,0,1114,Two-Bedroom Apartment,5,63,3,30,peak,0.76,6183
+13788730,Cairo,Apartment,1,10.0,1,3,1,0,0,,0,2126,Three-Bedroom Apartment,4,51,3,59,peak,0.68,5258
+5538000,Cairo,Apartment,1,9.5,2,10,1,0,0,,0,2129,Studio,2,31,2,19,peak,0.58,3155
+15140859,Cairo,Apartment,1,10.0,2,7,1,0,0,,0,1674,Three-Bedroom Apartment,6,72,4,64,peak,0.82,3936
+10254525,Hurghada,Apartment,1,7.4,7,10,1,0,1,,1,,Duplex Apartment,6,65,3,28,off_peak,0.53,3755
+8233799,Luxor,Guesthouse,1,8.8,123,7,1,0,0,,0,,Double or Twin Room,2,22,2,50,peak,0.82,6160
+9367659,Cairo,Apartment,1,7.0,1,4,1,0,0,,0,1885,Apartment,5,56,1,56,off_peak,0.55,4368
+9980850,Giza,Guesthouse,1,9.7,89,10,1,1,1,,0,1905,Deluxe Double Room,2,27,1,25,peak,0.82,3095
+13017266,Hurghada,Resort,0,,0,5,1,1,0,4,0,,One-Bedroom Apartment,2,24,2,41,off_peak,0.73,2816
+11207450,Hurghada,Apartment,1,7.7,3,10,1,1,0,,0,,One-Bedroom Apartment,3,50,2,30,off_peak,0.67,4140
+171407,Coraya Bay,Resort,1,8.3,600,10,1,1,1,4,1,,Junior Suite with Sea View,4,51,4,64,off_peak,0.44,6506
+10478376,Cairo,Hotel,1,8.2,179,10,1,0,1,2,0,1369,Standard Quadruple Room,4,45,4,73,peak,0.72,3226
+10371993,Hurghada,Apartment,1,9.0,1,6,1,1,0,,0,,One-Bedroom Apartment with Balcony and Water View,3,39,2,28,peak,0.51,7163
+11575075,Giza,Guesthouse,1,5.3,33,9,1,0,0,,0,2033,King Room with Balcony,2,25,1,27,off_peak,0.56,3167
+12179933,El Alamein,Chalet,1,8.5,12,12,1,0,0,,0,,Two-Bedroom Apartment,6,58,1,31,peak,0.77,4058
+13361580,Cairo,Apartment,1,10.0,1,5,1,1,0,,0,1296,One-Bedroom Apartment,4,55,3,26,peak,0.80,3933
+6538077,Hurghada,Apartment,1,7.4,7,8,1,1,0,,1,,One-Bedroom Apartment,5,60,5,39,off_peak,0.24,7278
+14560156,Aswan,Guesthouse,0,,0,7,1,0,0,,0,,Deluxe Queen Room,2,19,2,63,peak,0.64,2569
+11236658,Giza,Hostel,1,8.5,100,8,1,0,1,,0,1700,Deluxe Double or Twin Room with City View,3,30,2,53,peak,0.48,4102
+8525284,Giza,Hotel,1,9.3,266,10,1,0,1,2,0,2321,Deluxe Double Room,2,19,2,45,peak,0.72,4396
+15173779,Cairo,Apartment,0,,0,4,1,1,0,,0,1135,One-Bedroom Apartment,1,28,1,6,off_peak,0.57,3064
+15091470,Sharm El Sheikh,Apartment,1,10.0,1,3,1,0,0,,0,,One-Bedroom Apartment,1,30,1,72,off_peak,0.47,5519
+15085585,Dahab,Chalet,0,,0,6,1,1,1,,0,,One-Bedroom Apartment,2,36,1,51,peak,0.59,3393
+15005200,Cairo,Apartment,1,10.0,3,10,1,0,0,,0,1651,One-Bedroom Apartment,3,36,1,3,off_peak,0.72,5254
+15082138,Cairo,Apartment,1,1.0,1,3,1,0,0,,0,2191,Three-Bedroom Apartment,5,65,5,65,off_peak,0.55,2803
+14884075,Cairo,Apartment,0,,0,3,1,0,0,,0,850,Three-Bedroom Apartment,6,72,6,60,off_peak,0.60,5276
+13887002,Cairo,Apartment,1,10.0,1,3,1,0,0,,0,474,Two-Bedroom Apartment,5,63,5,18,peak,0.74,4172
+13598061,Hurghada,Apartment,1,10.0,1,10,1,1,1,,1,,Studio Apartment with King Bed,4,51,2,49,off_peak,0.60,8355
+12516457,El Alamein,Chalet,1,1.0,1,3,1,1,0,,1,,One-Bedroom House,4,49,2,58,off_peak,0.59,5582
+12518444,Cairo,Apartment,0,,0,3,1,0,0,,0,473,One-Bedroom Apartment,4,55,1,0,peak,0.82,4845
+10035025,Giza,Bed and breakfast,1,8.5,453,10,1,0,0,,0,1848,Double or Twin Room with City View,2,21,2,12,peak,0.89,4656
+13541285,Cairo,Homestay,1,8.0,4,2,1,0,0,,0,857,Deluxe Single Room with Balcony,1,17,1,1,off_peak,0.61,5544
+6708052,Ain Sokhna,Hotel,1,8.1,879,10,1,1,1,4,0,,Standard Double Room,2,19,1,24,peak,0.73,3570
+13884893,Cairo,Apartment,1,10.0,1,5,1,0,0,,0,1035,Two-Bedroom Apartment,4,57,4,9,peak,0.77,7070
+10129950,Hurghada,Apartment,1,10.0,1,10,1,1,1,,0,,Two-Bedroom Apartment,6,48,2,22,peak,0.82,7186
+14266940,El Alamein,Apartment,0,,0,5,1,1,0,,0,,Three-Bedroom Apartment,6,62,1,22,off_peak,0.58,5183
+11551037,Cairo,Chalet,1,10.0,1,2,1,1,0,,0,1327,One-Bedroom House,5,74,5,47,off_peak,0.53,3290
+14210937,Cairo,Hotel,1,9.1,122,9,1,1,0,3,0,1399,Triple Room,5,48,4,11,peak,0.82,4123
+13105034,Aswan,Guesthouse,1,9.5,12,6,1,0,0,,1,,Villa with Sea View,7,56,6,11,peak,0.90,6815
+361408,Sharm El Sheikh,Resort,1,9.5,3798,10,1,1,1,4,0,,Junior Suite Beach Front,4,54,4,9,off_peak,0.77,5592
+13109355,Cairo,Apartment,1,6.3,3,5,1,0,0,,0,1804,Three-Bedroom Apartment,6,64,5,14,off_peak,0.55,4127
+12121544,Cairo,Apartment,1,6.6,8,8,1,1,0,,0,1831,Apartment,3,37,1,9,off_peak,0.55,5638
+12657062,Luxor,Apartment,1,10.0,4,2,1,0,0,,0,,Apartment with Garden View,4,47,2,14,off_peak,0.60,3560
+8761040,Dahab,Apartment,1,9.4,12,5,1,1,0,,0,,Two-Bedroom Apartment with Pool View,5,62,3,59,off_peak,0.37,5585
+15009532,Cairo,Hostel,1,9.1,24,9,1,1,0,,0,1480,Twin Room with Shared Bathroom,1,19,1,9,off_peak,0.72,5723
+15076348,Aswan,Guesthouse,1,10.0,1,8,1,0,1,,0,,Double Room with Balcony,2,32,2,2,off_peak,0.57,3764
+12135733,Sharm El Sheikh,Apartment,1,8.0,1,5,1,1,0,,0,,One-Bedroom Apartment,1,34,1,34,off_peak,0.61,2654
+14864793,Giza,Hotel,1,8.8,67,10,1,1,0,3,0,1367,Triple Room,3,29,3,28,off_peak,0.58,4055
+11537933,Cairo,Apartment,1,8.5,2,5,1,0,0,,0,1984,Two-Bedroom Apartment,3,52,2,68,peak,0.57,4095
+9538995,Sharm El Sheikh,Apartment,1,6.2,5,10,1,1,0,,0,,Studio with Pool View,4,44,2,3,peak,0.57,5211
+13340613,Cairo,Apartment,1,9.5,2,8,1,0,0,,0,1041,Two-Bedroom Deluxe Apartment with Garden View,5,61,1,43,off_peak,0.71,5657
+4652292,Alexandria,Apartment,1,9.6,29,2,1,1,0,,0,,Two-Bedroom Apartment,4,51,1,17,peak,0.81,4687
+13941420,Cairo,Apartment,1,5.5,2,3,1,0,0,,0,1248,Three-Bedroom Apartment,6,72,2,59,off_peak,0.28,6124
+7234507,Cairo,Unknown,1,8.0,247,10,1,0,1,,0,1369,Economy Double Room,2,21,1,52,off_peak,0.54,3348
+9139829,Cairo,Apartment,1,5.9,9,3,1,0,0,,0,1422,Three-Bedroom Apartment,6,59,2,9,peak,0.82,3700
+12261098,Cairo,Apartment,1,8.9,9,3,1,0,0,,0,1321,Three-Bedroom Apartment,6,57,1,24,peak,0.58,4706
+2920450,Cairo,Apartment,1,9.1,35,9,1,0,0,,0,1727,Deluxe Apartment,6,70,1,29,peak,0.74,5851
+13429406,Hurghada,Apartment,1,10.0,1,7,1,1,0,,0,,One-Bedroom Apartment,4,41,3,0,off_peak,0.52,5725
+13127812,El Alamein,Chalet,0,,0,2,1,1,0,,0,,One-Bedroom Apartment,7,79,4,66,off_peak,0.41,3680
+14234886,Hurghada,Resort,1,8.5,2,10,1,1,1,4,0,,Double Room,2,40,1,41,peak,0.74,6136
+12450983,Hurghada,Resort,1,8.8,5,9,1,1,1,4,1,,One-Bedroom Apartment,4,39,1,52,off_peak,0.46,4793
+12592383,Cairo,Apartment,1,9.0,2,7,1,0,0,,0,1772,Three-Bedroom Apartment,7,76,2,58,peak,0.62,4849
+14679534,Alexandria,Apartment,1,9.0,4,2,1,0,0,,0,,One-Bedroom Apartment,4,63,4,0,off_peak,0.25,4652
+10662248,Sharm El Sheikh,Apartment,1,5.2,39,10,1,1,0,,0,,One-Bedroom Chalet,4,57,2,68,off_peak,0.36,2839
+274477,Cairo,Hotel,1,8.3,199,9,1,0,1,3,0,1506,Deluxe Single Room,1,22,1,73,peak,0.69,4932
+12820443,Cairo,Apartment,1,1.0,1,1,1,0,0,,0,1210,Apartment,7,77,7,52,off_peak,0.12,3789
+13175392,Madinaty,Apartment,1,1.0,1,3,1,1,0,,0,,Two-Bedroom Apartment,4,56,3,35,peak,0.36,4239
+12606866,Giza,Hotel,1,8.3,82,10,1,1,0,3,0,2412,Deluxe Suite with Spa Bath,3,38,3,60,off_peak,0.58,4444
+12081202,Sharm El Sheikh,Resort,1,9.1,14,10,1,1,1,4,0,,One-Bedroom Apartment with Park View,3,28,3,54,off_peak,0.73,3869
+13125309,Hurghada,Apartment,0,,0,6,1,1,0,,1,,One-Bedroom Apartment,3,49,2,60,peak,0.77,6722
+11618816,Hurghada,Apartment,1,8.5,9,7,1,1,0,,1,,One-Bedroom Apartment,2,38,1,51,off_peak,0.61,5703
+2146591,Aswan,Guesthouse,1,8.7,63,10,1,0,0,,0,,Deluxe Double or Twin Room with River View,3,38,1,3,peak,0.60,5135
+10936260,Hurghada,Apartment,1,9.1,10,10,1,0,1,,0,,One-Bedroom Apartment,4,42,1,1,peak,0.67,6154
+14392295,Cairo,Apartment,1,9.7,3,10,1,0,1,,0,1558,Three-Bedroom Premium Apartment with Balcony,6,63,3,44,off_peak,0.68,6224
+12609252,Luxor,Villa,0,,0,1,1,0,0,,0,,Apartment,4,50,2,11,peak,0.69,5140
+11451042,Cairo,Apartment,1,9.3,3,3,1,0,0,,0,1817,Two-Bedroom Apartment,6,61,3,67,off_peak,0.48,3326
+10141517,Marsa Matruh,Chalet,0,,0,6,1,1,0,,0,,One-Bedroom Apartment,1,28,1,11,peak,0.68,4922
+12223988,El Alamein,Villa,0,,0,14,1,1,0,,1,,Apartment,8,84,3,12,peak,0.93,6744
+14412747,El Alamein,Apartment,1,10.0,1,4,1,0,0,,0,,Two-Bedroom Apartment,4,54,1,5,off_peak,0.71,4594
+10397096,Ain Sokhna,Unknown,1,4.5,2,10,1,1,0,,0,,Two-Bedroom Apartment,7,65,4,42,off_peak,0.64,3729
+9181961,Sharm El Sheikh,Resort,1,10.0,1,10,1,1,1,4,0,,Two-Bedroom Apartment with Pool View,4,36,3,74,off_peak,0.43,4515
+8026038,Cairo,Apartment,1,9.1,16,2,1,0,0,,0,1011,Three-Bedroom Apartment,7,72,3,30,peak,0.69,3420
+6033843,Alexandria,Apartment,1,8.1,819,2,1,0,0,,0,,Studio,2,47,2,51,peak,0.61,5516
+13676041,Luxor,Guesthouse,1,10.0,5,4,1,0,0,,0,,Two-Bedroom Apartment,4,35,2,38,peak,0.79,4400
+10347258,Cairo,Apartment,1,8.0,1,4,1,0,0,,0,1641,Three-Bedroom Apartment,6,60,4,30,off_peak,0.29,4418
+13846500,El Alamein,Chalet,0,,0,2,1,1,0,,0,,Three-Bedroom Chalet,6,65,4,0,off_peak,0.48,5193
+13090134,Giza,Apartment,1,9.3,12,7,1,1,0,,0,669,Three-Bedroom Apartment,13,125,5,6,off_peak,0.42,6274
+14467472,El Alamein,Resort,0,,0,8,1,1,1,4,1,,Deluxe Suite with Sea View,4,64,2,30,peak,0.74,5917
+14134905,Hurghada,Apartment,1,8.4,5,5,0,1,0,,0,,One-Bedroom Apartment,4,60,3,75,off_peak,0.73,5791
+13662001,Hurghada,Apartment,1,9.5,7,7,1,1,0,,0,,Two-Bedroom Apartment,4,63,3,66,off_peak,0.66,4916
+10557466,Hurghada,Apartment,1,7.5,4,8,1,1,0,,0,,One-Bedroom Apartment,4,49,3,6,peak,0.57,5074
+11527195,Giza,Hotel,1,8.7,251,10,1,0,1,4,0,656,Standard Single Room,1,26,1,63,peak,0.69,3388
+13177491,Cairo,Apartment,1,8.7,3,3,1,0,0,,0,1620,Two-Bedroom Apartment with Balcony and Terrace,5,61,5,9,off_peak,0.34,4742
+15246064,Cairo,Apartment,0,,0,9,1,0,1,,0,534,Two-Bedroom Apartment with Private Pool,5,58,1,67,peak,0.73,5551
+15127775,Cairo,Apartment,0,,0,2,1,0,0,,0,1474,One-Bedroom Apartment,4,57,2,41,off_peak,0.68,5187
+11068329,Cairo,Apartment,1,8.5,35,4,1,0,0,,0,1171,Deluxe King Studio,2,37,1,47,peak,0.56,3508
+14861462,Hurghada,Hostel,1,10.0,35,7,1,1,0,,0,,Deluxe Double or Twin Room,3,30,1,55,off_peak,0.45,2534
+13000093,Cairo,Apartment,1,10.0,1,5,1,1,0,,0,1257,Two-Bedroom Apartment,6,79,6,7,off_peak,0.78,4318
+14801231,Hurghada,Resort,0,,0,8,1,0,0,3,0,,One-Bedroom Apartment,1,17,1,18,off_peak,0.51,2652
+8028629,Luxor,Apartment,1,8.1,24,10,1,0,1,,0,,Apartment with Balcony,3,46,2,75,off_peak,0.68,3078
+3415414,El Alamein,Vacation home,1,9.4,23,7,1,1,0,,0,,Vacation Home,12,101,12,67,peak,0.90,6339
+14283698,Hurghada,Unknown,0,,0,4,1,1,0,,0,,One-Bedroom Apartment,5,44,1,29,off_peak,0.30,4186
+14411203,Giza,Hotel,1,8.0,1,4,1,0,1,3,0,1882,Standard Double Room,2,23,1,54,off_peak,0.41,4546
+12793696,Cairo,Apartment,0,,0,1,1,0,0,,0,462,Apartment,7,71,5,24,off_peak,0.49,4748
+12350842,Cairo,Apartment,0,,0,3,1,1,0,,0,935,Three-Bedroom Apartment,6,71,1,16,off_peak,0.63,3007
+14319922,Hurghada,Resort,1,9.4,484,10,1,1,1,3,0,,Standard Room Back View,4,45,3,49,peak,0.64,4771
+1132166,Hurghada,Unknown,1,9.2,1658,10,1,0,1,,0,,Superior Room Triple Garden View,3,38,1,14,peak,0.70,6255
+13833932,Hurghada,Apartment,1,10.0,2,12,1,0,0,,0,,Two-Bedroom Apartment,4,53,1,12,off_peak,0.52,3769
+13322254,Cairo,Apartment,1,9.4,8,2,1,0,0,,0,1744,Apartment,8,78,3,22,off_peak,0.32,5190
+10267703,Cairo,Apartment,1,8.8,57,6,1,0,0,,0,771,Apartment,5,64,1,7,off_peak,0.59,5374
+11768850,6th of October,Apartment,1,8.0,1,5,1,0,0,,0,,Two-Bedroom Apartment,5,66,2,10,peak,0.63,6409
+10227782,Hurghada,Villa,1,7.6,6,10,1,0,0,,0,,Deluxe Villa,8,77,1,69,off_peak,0.34,4144
+6056009,Hurghada,Villa,1,5.8,5,10,1,1,0,,0,,Villa,8,84,4,15,peak,0.84,3498
+8487922,Hurghada,Apartment,1,8.8,56,10,1,1,0,,1,,Apartment,9,82,8,18,peak,0.94,5539
+8393903,Hurghada,Apartment,1,7.7,12,10,1,0,0,,0,,One-Bedroom Apartment,4,50,3,27,peak,0.81,3812
+14855983,Hurghada,Apartment,0,,0,3,1,0,0,,0,,Apartment,4,45,1,19,off_peak,0.35,4143
+14774828,Marsa Matruh,Apartment,0,,0,3,1,1,0,,0,,Two-Bedroom Apartment,5,66,5,22,off_peak,0.57,6011
+11914061,Aswan,Apartment,1,8.6,20,3,1,0,1,,0,,Two-Bedroom Apartment,6,80,1,46,peak,0.64,3890
+13708871,Cairo,Apartment,0,,0,2,1,0,0,,0,2089,One-Bedroom Apartment,5,60,1,38,peak,0.46,4012
+13614138,Cairo,Apartment,0,,0,3,1,0,0,,0,1383,Two-Bedroom Apartment,6,62,5,59,peak,0.67,3413
+13749830,Hurghada,Apartment,0,,0,8,1,1,0,,0,,One-Bedroom Apartment,2,40,1,56,off_peak,0.65,3317
+14205351,Luxor,Apartment,1,10.0,1,4,1,0,0,,0,,Two-Bedroom Apartment,6,78,1,37,peak,0.86,6081
+12672781,Cairo,Apartment,1,10.0,1,5,1,0,0,,0,1266,Three-Bedroom Apartment,4,47,3,67,peak,0.95,4879
+8985089,Sharm El Sheikh,Guesthouse,1,8.6,153,10,1,1,1,,0,,Single Room,2,20,1,44,off_peak,0.68,4067
+14442162,Giza,Apartment,1,10.0,3,5,1,0,0,,0,1131,Three-Bedroom Apartment,6,64,2,57,peak,0.59,4803
+11532318,Hurghada,Apartment,1,9.7,24,4,1,1,0,,0,,One-Bedroom Apartment,3,37,2,51,off_peak,0.49,3743
+8137857,Sharm El Sheikh,Resort,1,8.0,145,10,1,1,1,3,0,,One-Bedroom Apartment,3,35,1,23,off_peak,0.72,3663
+12753920,Alexandria,Apartment,1,9.3,22,2,1,0,0,,1,,One-Bedroom Apartment,2,39,2,57,off_peak,0.39,2893
+16071,Hurghada,Resort,1,8.4,696,10,1,0,1,5,0,,"Classic Guest Room, Guest room, 2 Twin/Single Bed(s)",2,35,2,16,off_peak,0.57,4996
+874922,Bawiti,Hotel,1,10.0,1,10,1,0,1,4,0,,Double or Twin Room,4,42,4,8,peak,0.89,3009
+14316583,Alexandria,Apartment,1,8.0,43,1,1,0,0,,1,,Apartment with Sea View,4,62,3,31,off_peak,0.50,3437
+12557439,Cairo,Villa,1,1.0,1,2,1,1,0,,0,990,Six-Bedroom House,10,103,6,12,peak,0.51,5545
+11572492,Cairo,Apartment,0,,0,2,1,0,0,,0,1268,Two-Bedroom Apartment,4,49,4,73,off_peak,0.57,3931
+11039358,Giza,Apartment,1,8.0,1,2,1,0,0,,0,2123,One-Bedroom Apartment,2,49,2,9,off_peak,0.49,2629
+10446648,Ras Elhekma,Vacation home,0,,0,6,1,1,0,,0,,Four-Bedroom House,8,84,5,74,off_peak,0.73,6478
+6286582,Hurghada,Apartment,1,8.8,10,10,1,1,0,,1,,Studio with Balcony,2,36,1,54,off_peak,0.51,4471
+16084,Cairo,Hotel,1,7.9,1952,10,1,1,1,3,0,1521,Presidential Suite,4,48,2,46,off_peak,0.20,3626
+10279582,Cairo,Apartment,1,6.4,14,7,1,0,0,,0,1334,Two-Bedroom Apartment,4,54,2,24,off_peak,0.42,5053
+14381319,Cairo,Apartment,0,,0,2,1,1,0,,0,482,Three-Bedroom Apartment,6,61,2,34,peak,0.52,3271
+13413231,Cairo,Guesthouse,1,9.3,4,9,1,0,0,,0,1869,Single Room with Private Bathroom,1,16,1,3,off_peak,0.52,5012
+14662343,Luxor,Boat,0,,0,6,1,0,0,,0,,Suite with Balcony,4,55,2,41,off_peak,0.50,3488
+9137947,Alexandria,Hostel,1,6.3,275,2,1,1,0,,1,,Economy Double Room,2,22,2,41,off_peak,0.21,5357
+13885253,Cairo,Apartment,1,8.0,1,5,1,0,0,,0,536,Three-Bedroom Apartment,5,61,3,11,off_peak,0.71,5761
+13408262,Cairo,Homestay,1,8.7,8,3,1,0,0,,0,1725,Double Room,2,21,1,44,off_peak,0.59,3354
+9630597,Cairo,Hotel,1,7.1,109,10,1,1,0,4,0,1406,Deluxe Double or Twin Room,2,19,2,8,off_peak,0.27,2832
+15197651,El Alamein,Apartment,0,,0,3,1,1,0,,0,,One-Bedroom Apartment,3,43,3,74,off_peak,0.49,4035
+14846879,Cairo,Apartment,0,,0,2,1,1,0,,0,410,One-Bedroom Apartment,4,65,1,32,peak,0.69,4835
+7472921,Hurghada,Apartment,1,5.0,2,8,1,0,0,,0,,Two-Bedroom Apartment,4,60,3,45,peak,0.52,3594
+4793189,Asyut,Hotel,1,8.5,110,10,1,0,1,4,0,,Superior Single Room,1,28,1,73,off_peak,0.79,4669
+12477817,Madinaty,Homestay,0,,0,6,1,1,0,,0,,Superior Double Room,2,19,2,6,peak,0.77,5068
+14939317,Hurghada,Apartment,1,10.0,1,10,1,1,0,,0,,One-Bedroom Apartment,4,46,4,18,peak,0.87,7792
+12884315,Hurghada,Villa,0,,0,8,1,1,0,,0,,One-Bedroom Villa,8,83,6,27,off_peak,0.49,4343
+10886625,Ain Sokhna,Apartment,0,,0,5,1,0,0,,1,,Apartment,4,55,4,56,peak,0.69,4566
+4932266,Hurghada,Apartment,1,6.0,4,6,1,1,0,,0,,Apartment,3,47,2,61,off_peak,0.40,3490
+7348311,El Alamein,Chalet,1,2.0,1,7,0,0,0,,0,,Two-Bedroom Apartment,6,63,3,16,peak,0.53,3946
+12550138,Cairo,Apartment,1,3.0,1,2,1,0,0,,0,675,Two-Bedroom Apartment,4,57,2,71,off_peak,0.42,2628
+10236119,Luxor,Hotel,1,9.2,5,9,1,1,1,4,0,,One-Bedroom House,2,37,1,60,off_peak,0.54,4582
+10746046,Hurghada,Villa,1,6.2,15,5,1,1,0,,0,,Villa,8,89,2,63,off_peak,0.64,4199
+11216479,Dahab,Aparthotel,1,8.2,87,5,1,1,0,3,0,,Superior Apartment,2,39,2,65,peak,0.73,4885
+9852580,Ain Sokhna,Chalet,1,9.8,42,9,1,0,0,,1,,Three-Bedroom Chalet,6,68,4,64,off_peak,0.63,6359
+13760854,Giza,Guesthouse,1,9.9,7,10,1,1,0,,0,2149,Family Suite,5,51,4,0,off_peak,0.68,5700
+10223277,Cairo,Apartment,1,9.2,78,6,1,0,0,,0,2251,Three-Bedroom Apartment,6,60,5,11,off_peak,0.68,2783
+12058157,Hurghada,Apartment,1,9.0,2,10,1,1,1,,0,,One-Bedroom Apartment,4,58,3,45,off_peak,0.48,4446
+12080339,Cairo,Apartment,0,,0,7,1,1,1,,0,1693,Three-Bedroom Apartment,7,72,3,61,off_peak,0.62,3753
+10046818,Cairo,Chalet,0,,0,3,1,1,0,,0,1184,Chalet,3,40,1,8,off_peak,0.59,4978
+10302563,Marsa Matruh,Apartment,0,,0,7,1,1,0,,0,,Three-Bedroom Apartment,6,60,3,27,off_peak,0.59,6773
+12934618,Alexandria,Apartment,1,1.0,1,1,0,0,0,,1,,Two-Bedroom Apartment,5,60,3,57,off_peak,0.36,3233
+14165789,El Alamein,Apartment,0,,0,7,0,1,0,,0,,One-Bedroom Apartment,1,36,1,26,off_peak,0.33,3280
+7293742,Cairo,Apartment,1,9.6,44,7,1,1,0,,0,628,Two-Bedroom Apartment,5,64,3,36,off_peak,0.62,3857
+438330,Tunis,Guesthouse,1,8.2,271,9,1,0,0,,0,,Superior Family Room,5,45,2,42,off_peak,0.70,5718
+14750613,Cairo,Apartment,0,,0,2,1,0,0,,0,1998,One-Bedroom Apartment,5,56,4,30,peak,0.68,6626
+15130826,Cairo,Apartment,1,10.0,1,5,1,0,0,,0,539,Apartment,7,70,1,29,peak,0.56,5982
+12737926,Hurghada,Vacation home,1,8.3,7,10,1,1,0,,0,,Three-Bedroom House,6,65,3,27,off_peak,0.49,5780
+14702944,Cairo,Apartment,1,9.7,3,2,1,0,0,,0,2059,Three-Bedroom Apartment,6,62,2,42,off_peak,0.61,3051
+15285649,Hurghada,Hostel,1,10.0,2,10,1,0,0,,0,,Studio with Pool View,3,29,2,39,off_peak,0.46,5675
+5110048,El Alamein,Resort,1,8.2,11,7,1,1,0,4,1,,Electra Palace with a Private Pool,14,123,2,21,peak,0.75,4037
+8852760,El Alamein,Apartment,1,9.5,2,6,1,1,0,,1,,Two-Bedroom Apartment,6,61,2,64,off_peak,0.56,5236
+13369380,Cairo,Apartment,0,,0,6,1,1,0,,0,887,Two-Bedroom Apartment,4,59,2,33,off_peak,0.62,4311
+13345858,Cairo,Apartment,1,1.0,1,1,1,0,0,,0,1511,One-Bedroom Apartment,4,51,1,50,peak,0.58,2664
+13629782,Hurghada,Apartment,0,,0,7,1,1,0,,0,,One-Bedroom Apartment,2,31,1,19,off_peak,0.41,5238
+11492044,Cairo,Bed and breakfast,0,,0,3,1,0,0,,0,1602,Double Room,2,20,1,7,off_peak,0.47,5846
+14766975,Cairo,Apartment,0,,0,2,1,0,0,,0,961,Apartment,4,53,1,64,off_peak,0.35,3990
+12054642,Madinaty,Apartment,1,8.4,25,2,1,0,0,,0,,Three-Bedroom Apartment,6,73,2,64,off_peak,0.33,3008
+1688835,Asyut,Hotel,1,6.8,153,7,1,1,1,4,0,,Economy Single Room (Egyptians Only),1,21,1,47,off_peak,0.51,4211
+10428834,Az Zafarani,Villa,1,9.0,2,4,1,1,0,,1,,Villa with Sea View,8,81,5,44,off_peak,0.66,4249
+10679931,Cairo,Apartment,1,7.0,1,3,1,0,0,,0,1131,Apartment,8,78,8,42,peak,0.67,4814
+12241400,El Alamein,Apartment,0,,0,10,1,0,1,,1,,Three-Bedroom Apartment,6,65,1,32,off_peak,0.49,6899
+7150087,Giza,Apartment,0,,0,2,1,0,0,,0,1709,Apartment,4,64,2,22,peak,0.53,4701
+13284617,Giza,Hotel,1,8.9,24,10,1,0,0,3,0,2199,Quadruple Room with Balcony,4,42,1,57,off_peak,0.49,4401
+14799052,Giza,Unknown,1,10.0,7,10,1,0,1,,0,1801,Superior Family Room,4,48,1,31,off_peak,0.44,5548
+6475399,Hurghada,Apartment,1,6.0,6,10,1,1,0,,0,,One-Bedroom Apartment,3,52,3,36,peak,0.50,4031
+14926692,Hurghada,Guesthouse,1,9.8,90,10,1,1,0,,0,,Deluxe Suite,3,40,3,17,off_peak,0.52,3764
+8795638,Giza,Hotel,1,8.1,330,10,1,0,0,4,0,2181,Double or Twin Room with Pyramids View,2,27,2,54,peak,0.68,3356
+12378056,Hurghada,Resort,1,7.3,4,7,1,1,1,4,1,,Deluxe Family Suite,5,64,1,45,off_peak,0.54,4157
+7232032,Sharm El Sheikh,Apartment,1,9.2,15,8,1,1,1,,0,,One-Bedroom Apartment,3,40,1,37,off_peak,0.54,4838
+14183642,Cairo,Apartment,1,9.4,15,3,1,0,0,,0,680,Two-Bedroom Apartment,11,95,5,20,peak,0.67,7808
+10894803,Hurghada,Apartment,1,7.2,9,10,1,1,0,,0,,Two-Bedroom Apartment,6,62,5,28,off_peak,0.65,5817
+10681056,Cairo,Apartment,1,6.0,1,2,1,0,0,,0,2209,One-Bedroom Apartment,1,36,1,28,off_peak,0.50,3773
+14413377,El Alamein,Apartment,0,,0,10,1,0,0,,0,,Two-Bedroom Apartment,4,56,2,37,off_peak,0.27,3748
+5279783,Sharm El Sheikh,Apartment,1,9.8,6,9,1,1,0,,0,,One-Bedroom Apartment,2,34,1,12,off_peak,0.60,3495
+13794053,Giza,Hotel,1,10.0,10,10,1,0,0,4,0,897,Twin Room with Mountain View,2,27,1,31,off_peak,0.74,3519
+10411367,Cairo,Apartment,1,8.5,45,4,1,0,0,,0,1174,Two-Bedroom Apartment,4,63,4,37,off_peak,0.51,7061
+12915213,Nuweiba,Guesthouse,1,9.6,132,9,1,0,0,,0,,Standard Double Room,2,27,2,75,off_peak,0.57,4428
+9873083,Sharm El Sheikh,Resort,1,7.3,11,9,1,1,0,2,0,,One-Bedroom Apartment,2,25,2,56,peak,0.69,6356
+12393117,Cairo,Hostel,1,8.6,41,3,1,0,0,,0,1405,Triple Room with Private Bathroom,3,32,3,67,peak,0.63,4938
+12733265,Dahab,Apartment,1,7.0,2,2,1,1,0,,1,,One-Bedroom Apartment,3,42,1,33,off_peak,0.52,3527
+11023725,Cairo,Homestay,1,7.5,6,4,1,0,0,,0,1439,Double Room with Private Bathroom,3,28,2,28,off_peak,0.46,3717
+11049164,Cairo,Apartment,0,,0,2,1,0,0,,0,1596,One-Bedroom Apartment,3,43,2,71,off_peak,0.63,4005
+11978203,Cairo,Apartment,0,,0,4,1,0,0,,0,692,One-Bedroom Apartment,1,25,1,69,off_peak,0.53,3957
+8270321,Aswan,Hotel,1,9.6,84,9,1,1,1,4,0,,Double Room with Private Bathroom,2,34,1,37,off_peak,0.48,5173
+8326105,Alexandria,Villa,1,8.6,22,6,1,1,0,,1,,Villa,9,87,3,57,off_peak,0.65,7428
+7283909,Ain Sokhna,Resort,1,7.7,2624,10,1,1,1,4,0,,Superior Family Suite,4,46,1,70,off_peak,0.83,5398
+14471819,Hurghada,Apartment,1,10.0,1,8,1,0,0,,0,,One-Bedroom Apartment,2,48,2,32,off_peak,0.56,4771
+13560264,Cairo,Apartment,1,8.9,6,2,1,0,0,,0,1112,Apartment,2,45,2,66,off_peak,0.50,2446
+10364305,Dahab,Camp,1,10.0,1,4,1,0,0,,0,,Bungalow - Beach Front,6,55,3,18,peak,0.90,7589
+13446029,Hurghada,Apartment,0,,0,3,1,0,0,,0,,One-Bedroom Apartment,2,35,2,10,peak,0.72,6222
+12447472,Giza,Hostel,1,9.5,7,8,1,1,0,,0,1480,Bed in 6-Bed Dormitory Room,1,24,1,57,off_peak,0.55,4564
+13313604,Cairo,Apartment,1,10.0,1,3,1,1,0,,0,1408,Three-Bedroom Apartment,5,55,5,9,peak,0.78,4679
+13420233,Cairo,Hotel,1,10.0,4,10,1,0,1,4,0,1767,Economy Double Room,2,33,1,50,off_peak,0.42,4751
+9882868,Alexandria,Apartment,1,7.2,5,1,1,1,0,,0,,One-Bedroom Apartment,3,46,2,53,off_peak,0.53,2356
+13645213,Cairo,Apartment,0,,0,9,1,1,0,,0,1182,Two-Bedroom Apartment,6,72,4,52,off_peak,0.59,2499
+9464898,Sheikh Zayed,Apartment,1,8.2,130,4,1,0,0,,0,,Deluxe Studio,2,46,1,42,off_peak,0.40,3445
+9121028,Luxor,Apartment,1,5.8,17,8,1,0,0,,0,,Two-Bedroom Apartment,4,51,3,52,off_peak,0.46,5620
+12430052,Hurghada,Apartment,1,1.0,3,4,1,1,0,,1,,Two-Bedroom Apartment,5,65,2,69,off_peak,0.42,5777
+14936451,Cairo,Apartment,1,9.5,4,6,1,0,0,,0,2045,Superior Apartment with City View,7,85,3,0,off_peak,0.47,5119
+11946640,Cairo,Apartment,1,8.1,8,4,1,0,0,,0,864,One-Bedroom Apartment,3,50,2,69,peak,0.52,3101
+14679729,Hurghada,Apartment,1,10.0,1,7,1,1,0,,0,,One-Bedroom Apartment,4,57,4,56,off_peak,0.63,7097
+14697147,Cairo,Apartment,0,,0,8,1,0,0,,0,722,One-Bedroom Premium Apartment,3,53,3,33,peak,0.73,5079
+12866100,Hurghada,Villa,1,10.0,1,5,1,1,0,,0,,Two-Bedroom Villa,4,53,3,40,off_peak,0.56,5468
+13175217,Madinaty,Apartment,1,1.0,2,3,1,1,0,,0,,Two-Bedroom Apartment,4,57,1,48,off_peak,0.35,2612
+14223656,Cairo,Apartment,0,,0,2,1,0,0,,0,1545,Three-Bedroom Apartment,11,99,8,72,off_peak,0.63,3427
+7398574,Dahab,Hostel,1,9.0,724,7,1,1,0,,0,,Bed in Male Dormitory Room,1,30,1,73,off_peak,0.47,3315
+12293838,Cairo,Apartment,1,1.0,1,3,1,0,0,,0,946,One-Bedroom Apartment,6,77,2,48,peak,0.61,3489
+10311080,Cairo,Apartment,1,9.0,2,2,1,1,0,,0,768,Apartment,4,51,1,9,off_peak,0.65,5417
+12735053,Luxor,Hotel,1,8.7,113,10,1,1,1,4,0,,Twin Room,2,35,1,55,off_peak,0.49,3378
+10955359,Cairo,Apartment,1,9.3,3,4,1,0,0,,0,1893,Two-Bedroom Apartment,3,51,3,15,peak,0.85,5655
+254331,Ras Matarma,Hotel,1,9.2,24,8,1,1,0,4,0,,One-Bedroom Bungalow,2,27,2,37,peak,0.80,5324
+13075639,Cairo,Apartment,1,6.5,2,5,1,0,0,,0,1049,Two-Bedroom Apartment,4,53,2,69,peak,0.69,7714
+8264193,Hurghada,Apartment,1,9.3,15,7,1,0,0,,0,,Two-Bedroom Apartment,5,56,2,32,off_peak,0.45,5713
+468766,Siwa,Unknown,1,8.7,118,6,1,1,1,,0,,Triple Room with Private Bathroom,6,44,5,22,peak,0.56,5618
+10883293,Cairo,Apartment,1,10.0,1,6,1,0,0,,0,881,Three-Bedroom Apartment,5,61,3,66,off_peak,0.67,4156
+12196444,Madinaty,Apartment,1,10.0,10,6,1,0,1,,0,,Two-Bedroom Apartment with Balcony,4,63,1,70,off_peak,0.81,5606
+8947709,Cairo,Apartment,1,9.4,6,3,1,0,0,,0,1721,One-Bedroom Apartment,4,47,1,33,off_peak,0.85,2714
+14300724,El Hamam,Villa,0,,0,5,1,1,0,,0,,Two-Bedroom Villa,8,89,7,73,peak,0.66,6440
+1536277,Cairo,Apartment,1,9.2,16,6,1,0,0,,0,786,Superior Apartment,7,75,2,14,peak,0.73,5820
+8078910,Cairo,Apartment,1,8.8,148,4,1,0,0,,0,1392,King Studio,2,39,2,41,off_peak,0.26,4670
+5246610,Alexandria,Apartment,1,7.2,12,3,1,1,0,,0,,Three-Bedroom Apartment,9,90,9,55,peak,0.82,4699
+12046713,Cairo,Apartment,1,10.0,1,4,1,0,0,,0,715,Apartment,5,59,2,59,peak,0.65,5755
+4226424,Hurghada,Apartment,1,6.2,5,9,1,1,0,,1,,Apartment,3,49,2,45,peak,0.65,4836
+10663948,Cairo,Apartment,1,9.8,132,10,1,0,0,,0,1417,Two-Bedroom Apartment,5,72,3,36,peak,0.75,5928
+11160682,Suez,Bed and breakfast,0,,0,3,1,0,0,,0,,Double Room,2,26,2,3,peak,0.91,4028
+12805709,Cairo,Apartment,1,3.0,1,3,1,0,0,,0,1326,Two-Bedroom Apartment,8,87,6,30,off_peak,0.44,3139
+13244867,Giza,Apartment,0,,0,4,1,0,0,,0,2067,Apartment,2,37,1,65,off_peak,0.52,4167
+9161136,Cairo,Apartment,1,7.3,15,4,1,0,0,,0,407,Two-Bedroom Apartment,4,44,1,62,peak,0.58,3116
+7639281,Cairo,Apartment,1,9.3,31,8,1,1,0,,0,486,One-Bedroom Apartment,4,58,4,20,peak,0.74,7462
+12023363,Cairo,Apartment,0,,0,5,1,0,0,,0,1898,Two-Bedroom Apartment with Balcony,4,55,4,61,off_peak,0.57,5394
+1530610,Hurghada,Apartment,1,10.0,4,10,1,1,1,,0,,Two-Bedroom Townhouse,4,59,3,38,peak,0.76,3847
+12050125,Cairo,Apartment,0,,0,3,1,1,0,,0,1637,Two-Bedroom Apartment,4,54,1,18,peak,0.43,5511
+12089353,Hurghada,Apartment,0,,0,7,1,1,0,,0,,One-Bedroom Apartment,2,35,2,36,off_peak,0.41,5807
+3033976,Alexandria,Apartment,1,8.6,55,2,1,0,0,,1,,Apartment with Sea View,6,71,6,59,off_peak,0.39,6182
+4737929,Giza,Apartment,1,9.8,23,10,1,1,1,,0,2124,Apartment,6,73,2,31,peak,0.65,5151
+8231661,Hurghada,Apartment,1,8.6,13,7,1,0,0,,0,,One-Bedroom Apartment,3,43,2,50,off_peak,0.66,3146
+12653901,Cairo,Hotel,1,6.9,17,8,1,1,0,3,0,1732,Budget Double Room,3,28,2,48,peak,0.57,4670
+14368421,Cairo,Chalet,1,9.5,4,6,1,1,0,,0,427,Three-Bedroom Chalet,6,66,4,44,peak,0.74,5348
+12873491,Cairo,Apartment,0,,0,3,1,0,0,,0,1227,Three-Bedroom Apartment,4,50,2,57,peak,0.97,3090
+12228195,Madinaty,Apartment,0,,0,2,1,0,0,,0,,Three-Bedroom Apartment,6,68,6,38,peak,0.82,6047
+13458961,Cairo,Apartment,1,2.0,1,1,1,0,0,,0,1406,One-Bedroom Apartment,4,53,2,14,off_peak,0.52,5007
+6316060,Cairo,Hostel,1,8.7,210,9,1,1,0,,0,1351,Triple Room with Shared Bathroom,3,35,1,18,off_peak,0.32,5226
+10565713,Cairo,Apartment,0,,0,1,1,0,0,,0,2343,Three-Bedroom Apartment,7,80,2,13,off_peak,0.72,5231
+9261203,Giza,Hotel,1,8.7,1215,10,1,1,0,2,0,1685,Luxury Quadruple Room,5,53,4,46,off_peak,0.72,3058
+12997729,Luxor,Apartment,1,10.0,1,2,1,0,0,,0,,One-Bedroom Apartment,2,29,1,7,peak,0.70,4481
+13325580,Hurghada,Resort,1,9.0,3,10,1,1,0,4,1,,One-Bedroom Superior Apartment,3,36,2,25,off_peak,0.55,5269
+2336255,Hurghada,Hotel,1,7.4,32,10,1,1,0,4,1,,Apartment with Sea View,3,32,2,3,off_peak,0.49,4152
+13084856,Cairo,Apartment,1,9.6,6,4,1,0,0,,0,1326,Three-Bedroom Apartment,6,69,2,27,peak,0.60,5930
+13312744,Hurghada,Apartment,1,9.9,11,4,1,1,0,,0,,One-Bedroom Apartment,2,46,2,70,off_peak,0.46,3345
+13739138,Cairo,Apartment,1,10.0,2,5,1,0,0,,0,598,Two-Bedroom Apartment,4,46,2,22,peak,0.50,4814
+8754124,King Mariout,Villa,1,9.0,2,6,1,1,0,,0,,Three-Bedroom Villa,9,83,8,63,off_peak,0.46,6324
+11502561,Madinaty,Apartment,1,9.6,45,4,1,1,0,,0,,Two-Bedroom Apartment,6,75,3,50,peak,0.61,2836
+13185705,Cairo,Apartment,1,8.0,1,4,1,1,0,,0,1329,Three-Bedroom Apartment,6,72,1,23,off_peak,0.28,4921
+10685998,Cairo,Hotel,1,1.7,3,8,1,1,0,2,0,1078,Double Room,2,30,1,8,peak,0.60,3011
+13790183,El Alamein,Chalet,0,,0,3,1,1,0,,1,,Two-Bedroom Chalet,4,59,3,19,off_peak,0.41,6704
+13223440,Cairo,Bed and breakfast,1,10.0,3,3,1,0,0,,0,1481,Double Room,2,33,2,13,peak,0.91,4233
+7133415,Luxor,Villa,1,9.7,48,7,1,1,0,,0,,Two-Bedroom Villa,4,56,1,1,off_peak,0.68,4675
+11690533,Cairo,Apartment,1,10.0,1,3,1,1,0,,0,1527,Two-Bedroom Apartment,4,49,2,28,peak,0.80,5994
+12189451,Cairo,Apartment,0,,0,2,1,0,0,,0,850,Two-Bedroom Apartment,4,58,1,62,off_peak,0.37,4514
+11903629,Cairo,Hotel,1,9.0,163,9,1,0,0,5,0,1528,Double or Twin Room with Bathroom,2,38,2,0,peak,0.60,4227
+12932366,Cairo,Apartment,0,,0,10,1,1,0,,0,1507,One-Bedroom Apartment,2,43,2,34,off_peak,0.54,3024
+12547305,Ras Elhekma,Chalet,1,8.0,1,3,1,1,0,,0,,Caravan,6,74,2,8,peak,0.67,5960
+12626384,Cairo,Apartment,1,10.0,1,1,1,0,0,,0,1865,One-Bedroom Apartment,2,46,2,19,peak,0.75,5538
+14494873,Tanta,Apartment,1,8.8,4,4,1,0,0,,0,,Two-Bedroom Apartment,7,74,3,75,off_peak,0.40,5965
+5073448,Dahab,Unknown,1,9.0,88,8,1,0,0,,0,,Deluxe Bungalow with Garden View,2,23,1,29,off_peak,0.48,4382
+11871809,Cairo,Apartment,1,8.6,36,6,1,0,0,,0,1468,Two-Bedroom Apartment,5,62,1,50,off_peak,0.75,5415
+12008654,Sharm El Sheikh,Apartment,1,9.7,3,7,1,0,1,,0,,Two-Bedroom Apartment,4,57,4,50,peak,0.56,4331
+8848655,Cairo,Apartment,1,8.7,165,6,1,1,0,,0,837,Two-Bedroom Apartment,5,53,1,53,peak,0.75,2314
+12829106,Cairo,Villa,0,,0,5,1,0,0,,0,1715,Two-Bedroom Apartment,5,61,5,21,off_peak,0.40,3434
+12990687,Hurghada,Apartment,1,8.5,2,10,1,0,0,,0,,One-Bedroom Apartment,3,51,1,53,peak,0.76,5557
+12386939,Dahab,Apartment,1,10.0,4,3,1,1,0,,0,,One-Bedroom Chalet,3,49,3,6,peak,0.90,6189
+6997863,Dahab,Apartment,1,8.2,65,2,1,0,0,,0,,Apartment with Terrace,6,72,3,34,off_peak,0.58,5541
+15000566,Cairo,Apartment,1,10.0,2,1,1,0,0,,0,1250,Two-Bedroom Studio Apartment,4,43,4,71,peak,0.66,3301
+12975260,Cairo,Apartment,0,,0,3,1,0,0,,0,2056,One-Bedroom Apartment,2,33,1,24,peak,0.77,3426
+16136,Luxor,Resort,1,8.8,4751,10,1,1,1,5,0,,Superior Twin Plus Garden View (Bungalow),3,44,3,64,peak,0.72,4317
+13704070,Cairo,Apartment,1,8.2,5,3,1,0,0,,0,1441,One-Bedroom Apartment,3,44,1,73,peak,0.83,4357
+13231723,Hurghada,Apartment,1,1.0,1,10,1,1,0,,1,,Two-Bedroom Apartment,4,48,3,7,peak,0.61,4172
+9431486,Luxor,Apartment,1,7.9,21,4,1,0,0,,0,,Apartment with Lake View,4,57,1,12,off_peak,0.46,4086
+4916553,Aswan,Guesthouse,1,9.4,240,4,1,0,0,,0,,Deluxe Double Room,2,25,1,27,peak,0.74,3072
+13638302,Cairo,Hotel,1,8.6,97,10,1,1,0,4,0,1313,Double or Twin Room with View,2,33,1,20,peak,0.67,5499
+12910489,Hurghada,Apartment,0,,0,7,1,1,0,,1,,Two-Bedroom Apartment,4,62,4,2,off_peak,0.50,4539
+14856286,Cairo,Apartment,1,10.0,3,4,1,0,0,,0,1717,Two-Room Apartment,4,51,1,54,off_peak,0.58,6338
+14218261,Hurghada,Apartment,1,5.5,2,8,1,1,0,,0,,Studio,5,59,1,67,off_peak,0.49,6246
+3354393,Ain Sokhna,Chalet,1,8.5,17,1,1,0,0,,0,,Two-Bedroom Chalet,6,65,4,13,off_peak,0.49,2700
+9465736,Luxor,Apartment,1,9.0,3,4,1,0,0,,0,,Two-Bedroom Apartment,3,53,2,69,peak,0.63,2675
+10119665,Hurghada,Resort,1,10.0,3,7,1,1,0,4,0,,One-Bedroom Apartment,3,34,1,17,peak,0.75,3535
+8856189,Cairo,Apartment,1,5.8,14,3,1,0,1,,0,750,Two-Bedroom Apartment,5,58,4,51,off_peak,0.25,4669
+13505341,Luxor,Apartment,1,10.0,2,5,1,1,0,,0,,Two-Bedroom Apartment,4,50,4,55,off_peak,0.36,3239
+14427073,Cairo,Apartment,1,10.0,1,2,1,0,0,,0,792,Three-Bedroom Apartment with View,5,61,3,0,peak,0.65,4096
+14960101,Cairo,Hotel,1,9.6,21,10,1,0,1,4,0,1642,Deluxe King Suite,4,53,1,22,peak,0.76,5134
+12851725,Cairo,Apartment,1,9.7,3,4,1,0,0,,0,1294,Three-Bedroom Apartment,8,74,3,25,off_peak,0.49,3761
+15016838,Dahab,Apartment,0,,0,3,1,1,1,,0,,One-Bedroom Apartment,2,36,1,24,off_peak,0.59,5809
+8512458,Hurghada,Apartment,1,9.0,38,7,1,1,0,,1,,One-Bedroom Apartment,4,54,1,0,off_peak,0.70,4155
+11451990,Cairo,Apartment,1,8.7,3,2,1,0,0,,0,1005,One-Bedroom Apartment,4,58,2,44,peak,0.73,4258
+13781991,El Alamein,Chalet,0,,0,2,1,0,0,,0,,Three-Bedroom Chalet,6,75,2,11,off_peak,0.56,2771
+12682123,Cairo,Apartment,0,,0,3,1,0,0,,0,959,Deluxe Double Room with Balcony,2,37,2,15,peak,0.69,4880
+13538319,Cairo,Apartment,1,8.0,2,4,1,1,0,,0,1037,Four-Bedroom Deluxe Apartment,8,78,7,71,peak,0.65,3473
+14258015,Cairo,Apartment,0,,0,4,0,0,0,,0,2090,Three-Bedroom Apartment with Balcony,6,65,4,46,off_peak,0.56,3507
+8854480,El Alamein,Apartment,1,8.8,26,9,1,1,0,,1,,One-Bedroom Apartment,4,52,2,49,off_peak,0.55,4109
+9623834,Cairo,Hotel,1,6.1,183,10,1,1,0,3,0,1496,Standard Triple Studio,3,40,2,42,peak,0.92,4882
+11056624,Madinaty,Apartment,1,9.6,11,7,1,0,1,,0,,Three-Bedroom Premium Apartment with Balcony,7,79,7,41,off_peak,0.65,5702
+14521292,Ain Sokhna,Apartment,1,10.0,2,5,1,1,0,,0,,Duplex Apartment,6,62,2,6,off_peak,0.68,3740
+10658732,Marsa Matruh,Resort,1,8.3,504,10,1,1,1,3,1,,Deluxe King Room,3,31,3,51,off_peak,0.43,6313
+12429709,Hurghada,Apartment,1,10.0,1,8,1,1,0,,0,,One-Bedroom Apartment,2,36,2,18,off_peak,0.41,5204
+445172,Sharm El Sheikh,Unknown,1,6.9,60,10,1,1,0,,0,,Standard Double or Twin Room with Garden / Pool View,2,26,1,50,off_peak,0.28,3289
+13708363,Cairo,Apartment,1,9.0,2,4,1,0,0,,0,699,Two-Bedroom Apartment,5,56,2,39,off_peak,0.48,4655
+10483806,Dahab,Apartment,1,7.5,4,2,1,0,0,,0,,One-Bedroom Apartment,3,42,2,43,off_peak,0.73,3073
+14229309,Cairo,Apartment,1,10.0,2,4,1,0,0,,0,1775,Double Room with Private Bathroom,7,71,3,70,off_peak,0.61,5695
+16095,Cairo,Hotel,1,8.0,3408,10,1,1,1,3,0,379,Standard Double Room with Sofa Bed,3,30,2,30,off_peak,0.30,2943
+9551088,Hurghada,Villa,1,10.0,5,8,1,0,1,,0,,Three-Bedroom Villa,6,67,4,29,peak,0.80,4706
+12683647,Hurghada,Resort,1,7.4,346,10,1,0,1,4,0,,Family Suite,4,54,4,72,peak,0.77,5206
+12211991,Hurghada,Apartment,1,1.0,1,4,1,0,0,,0,,One-Bedroom House,2,40,2,0,off_peak,0.44,3894
+14163504,Ras Sedr,Apartment,1,7.0,3,3,1,1,0,,1,,One-Bedroom Apartment,5,57,3,25,peak,0.80,4489
+10322026,Madinaty,Apartment,1,9.6,59,7,1,0,0,,0,,Two-Bedroom Apartment,5,52,1,65,off_peak,0.39,3055
+5629820,Giza,Unknown,1,7.9,1015,10,1,0,0,,0,2134,Deluxe Family Room,4,39,1,42,peak,0.65,5045
+1567990,Cairo,Hostel,1,6.8,188,5,1,0,0,,0,1353,Triple Room with Shared Bathroom,3,27,1,2,peak,0.65,2762
+10536838,Cairo,Apartment,0,,0,5,1,1,0,,0,914,Three-Bedroom Apartment,6,77,4,2,off_peak,0.34,4304
+10754789,Sheikh Zayed,Villa,1,8.3,37,8,1,0,1,,0,,Two-Bedroom House,5,65,5,51,off_peak,0.51,3975
+13834769,Hurghada,Resort,1,7.0,13,10,1,1,1,4,1,,Twin Room with Sea View,2,35,1,14,peak,0.65,3763
+12410332,Cairo,Apartment,1,7.4,5,4,1,0,0,,0,1763,Apartment,5,57,5,65,peak,0.63,5930
+2715330,Hurghada,Apartment,1,9.4,6,10,1,1,1,,1,,One-Bedroom Chalet,3,44,3,0,off_peak,0.45,6105
+12458452,Cairo,Apartment,1,8.2,12,9,1,0,1,,0,622,Two-Bedroom Apartment,4,58,4,59,off_peak,0.53,3042
+12286866,Cairo,Apartment,1,9.0,71,8,1,0,0,,0,1772,Suite with Balcony,4,60,2,55,off_peak,0.60,3967
+1985306,Fayed,Villa,1,7.4,7,5,1,1,0,,0,,Villa with Private Pool,12,103,1,23,peak,0.59,4315
+13039725,Cairo,Apartment,0,,0,10,1,1,1,,0,1068,Three-Bedroom Apartment,5,67,1,9,off_peak,0.68,4464
+10655986,Cairo,Apartment,1,8.2,26,7,1,1,0,,0,1684,Apartment,8,87,5,31,peak,0.68,3676
+13432752,Hurghada,Apartment,1,10.0,1,8,1,1,0,,0,,One-Bedroom Apartment,2,45,2,33,off_peak,0.54,3335
+1070735,Sharm El Sheikh,Resort,1,7.9,271,10,1,1,1,5,0,,Standard Room with Garden View,3,36,1,62,peak,0.58,5845
+13040829,Giza,Apartment,0,,0,4,1,0,0,,0,1358,Apartment,4,54,1,44,peak,0.80,2894
+13060613,Cairo,Apartment,1,9.9,12,6,1,0,0,,0,1776,Two-Bedroom Apartment,5,55,3,5,off_peak,0.50,4600
+12769761,El Alamein,Villa,1,10.0,1,4,1,1,0,,0,,Villa,11,103,6,28,off_peak,0.49,3094
+12858437,Sheikh Zayed,Apartment,1,9.8,6,5,1,1,0,,0,,One-Bedroom Apartment,2,40,2,66,off_peak,0.60,4240
+13886488,Alexandria,Apartment,1,10.0,1,5,1,1,0,,0,,Three-Bedroom Apartment,6,68,6,45,off_peak,0.66,5631
+12193628,Cairo,Apartment,1,8.5,13,4,1,0,0,,0,1832,Three-Bedroom Premium Apartment with Balcony,7,68,7,29,peak,0.53,8553
+10519821,Hurghada,Apartment,1,4.8,16,10,1,1,0,,0,,One-Bedroom Apartment,3,45,2,73,peak,0.55,3164
+10602445,Giza,Apartment,1,8.0,5,5,1,0,0,,0,1256,Three-Bedroom Apartment,6,65,6,62,off_peak,0.30,2332
+11411880,Hurghada,Villa,1,8.6,6,4,1,0,0,,0,,Three-Bedroom Villa,6,72,6,73,off_peak,0.75,6154
+9858113,El Alamein,Apartment,0,,0,7,1,0,0,,0,,Apartment,8,87,3,27,off_peak,0.32,6452
+13637207,Hurghada,Villa,1,9.0,2,1,1,0,0,,0,,Villa,9,91,5,59,off_peak,0.66,4660
+12827830,Cairo,Apartment,0,,0,8,1,1,0,,0,587,Two-Bedroom Apartment,6,66,3,31,off_peak,0.21,3593
+14214211,El Alamein,Hotel,0,,0,10,1,1,0,3,0,,Two-Bedroom Apartment,7,62,5,35,off_peak,0.45,3366
+11985526,Ain Sokhna,Chalet,1,8.8,6,7,1,0,0,,0,,Two-Bedroom Apartment,4,51,1,63,off_peak,0.55,2711
+268735,Siwa,Resort,1,8.8,69,10,1,1,0,5,0,,Double Room with Lake View,2,34,2,43,off_peak,0.43,5136
+11850584,Giza,Guesthouse,1,8.5,29,10,1,0,0,,0,2320,Triple Room with Mountain View,5,51,3,26,peak,0.92,3788
+13949343,Hurghada,Apartment,1,9.3,3,6,0,1,0,,0,,One-Bedroom Apartment,4,52,3,20,off_peak,0.51,3017
+13747838,Cairo,Hostel,1,7.4,29,10,1,0,0,,0,1480,Budget Single Room,1,26,1,45,peak,0.62,3598
+11806762,Cairo,Apartment,1,10.0,4,3,1,1,0,,0,1318,Two-Bedroom Apartment,6,71,1,46,peak,0.97,6048
+13921480,Hurghada,Apartment,0,,0,8,1,1,0,,1,,One-Bedroom Apartment,3,47,3,21,off_peak,0.76,6121
+2632200,Quseir,Resort,1,7.5,43,10,1,1,0,3,0,,Bungalow,2,38,2,53,peak,0.86,2883
+13208268,Cairo,Apartment,0,,0,3,1,1,0,,0,1372,Two-Bedroom Apartment,6,71,5,41,off_peak,0.52,4632
+13120693,Marsa Alam City,Guesthouse,1,9.5,22,10,1,0,1,,0,,One-Bedroom Apartment,6,63,2,60,off_peak,0.66,5876
+3222338,Sharm El Sheikh,Vacation home,1,8.0,2,10,1,1,1,,1,,Double Room with Sea View,2,40,2,12,off_peak,0.65,7733
+10882994,Hurghada,Apartment,0,,0,4,1,1,0,,0,,One-Bedroom Apartment,2,43,2,31,off_peak,0.42,3278
+13281818,Hurghada,Apartment,1,9.1,6,10,1,1,0,,1,,Two-Bedroom Apartment,3,51,2,37,peak,0.82,4362
+12894083,Hurghada,Apartment,0,,0,9,1,1,0,,0,,Two-Bedroom Apartment with Terrace,4,49,3,6,peak,0.67,4989
+10696227,Port Said,Chalet,1,6.0,2,2,1,1,0,,0,,Chalet,6,73,3,63,off_peak,0.47,6055
+7233419,Cairo,Villa,1,9.3,3,9,1,0,0,,0,1308,Three-Bedroom Apartment,7,72,7,20,peak,0.72,5308
+13571950,Cairo,Apartment,1,1.0,1,2,1,1,0,,0,1605,Three-Bedroom Apartment,7,76,5,29,peak,0.46,5601
+9274325,Aswan,Resort,1,8.7,724,7,1,1,0,3,0,,Budget Triple Room,3,34,2,16,off_peak,0.40,3105
+13799894,Suez,Hotel,1,7.6,40,12,1,0,0,3,1,,Deluxe Suite with Sea View,3,41,1,14,off_peak,0.55,2329
+10794105,Madinaty,Apartment,1,9.0,1,2,1,0,0,,0,,Two-Bedroom Apartment,4,53,3,68,peak,0.60,2598
+10202655,El Alamein,Apartment,1,7.0,37,2,1,0,0,,1,,One-Bedroom Apartment,2,39,2,5,off_peak,0.59,7603
+10390172,El Alamein,Chalet,1,8.8,12,3,1,1,0,,0,,Two-Bedroom Chalet,7,73,4,7,off_peak,0.57,4038
+8841518,Ras Sedr,Villa,1,8.6,48,6,0,1,0,,1,,Three-Bedroom Villa,7,80,2,27,peak,0.71,8435
+14241337,Cairo,Apartment,0,,0,5,1,0,1,,0,1347,Apartment,2,43,1,17,peak,0.46,6743
+10750386,Cairo,Guesthouse,1,9.4,80,10,1,0,0,,0,1354,Deluxe Double Room with Pyramids View & Balcony,2,25,2,17,off_peak,0.48,3956
+11451613,Cairo,Apartment,1,9.8,8,6,1,0,0,,0,1785,Three-Bedroom Apartment,6,60,4,14,peak,0.74,6744
+6285417,Hurghada,Villa,1,9.0,8,6,1,1,0,,0,,Vacation Home,6,72,6,30,off_peak,0.60,5619
+9449333,Cairo,Apartment,1,9.3,42,7,1,1,0,,0,968,Two-Bedroom Apartment,6,70,4,8,peak,0.77,5400
+11735273,Hurghada,Apartment,1,10.0,1,5,1,0,0,,1,,Two-Bedroom Apartment,4,50,1,6,off_peak,0.47,5620
+11590448,Luxor,Hotel,1,9.2,16,10,1,1,1,4,0,,Superior Double or Twin Room,3,34,1,12,off_peak,0.50,4029
+14998107,6th of October,Villa,1,9.0,1,6,1,1,0,,0,,Deluxe Villa,10,93,7,37,off_peak,0.32,7107
+876825,Alexandria,Hotel,1,7.6,710,10,1,1,0,3,1,,Suite with Sea View,2,34,2,73,off_peak,0.43,3441
+13908671,Giza,Bed and breakfast,0,,0,2,1,0,0,,0,2109,Double Room,2,19,1,70,off_peak,0.38,4362
+13853684,Cairo,Apartment,1,9.0,11,3,1,0,0,,0,199,Three-Bedroom Apartment,7,82,2,74,peak,0.71,3232
+12259023,El Alamein,Apartment,1,9.3,4,5,1,1,0,,0,,One-Bedroom Apartment,5,64,2,8,off_peak,0.35,5343
+14470208,Hurghada,Apartment,1,8.2,5,3,1,1,0,,1,,One-Bedroom Apartment,1,30,1,22,off_peak,0.58,5893
+14787405,Hurghada,Apartment,1,8.0,9,5,1,1,0,,0,,One-Bedroom Apartment,4,55,4,33,off_peak,0.34,4690
+13940765,Giza,Apartment,1,5.4,5,3,1,0,0,,0,360,Two-Bedroom Apartment,7,71,5,27,off_peak,0.41,6000
+14358393,El Alamein,Vacation home,0,,0,5,1,1,0,,0,,One-Bedroom House,4,43,1,46,off_peak,0.34,5120
+12341073,El Alamein,Apartment,0,,0,5,1,1,0,,0,,One-Bedroom Apartment,2,43,2,10,off_peak,0.54,2985
+11130084,Cairo,Apartment,1,9.5,12,4,1,0,0,,0,1035,Two-Bedroom Apartment,4,46,2,66,peak,0.86,4373
+10807110,Giza,Bed and breakfast,1,8.1,81,10,1,0,0,,0,1804,Double Room with Private Bathroom,2,19,2,70,off_peak,0.61,4005
+14658375,Alexandria,Apartment,0,,0,1,1,0,0,,0,,Two-Bedroom Apartment,4,57,4,2,off_peak,0.39,4320
+12602025,Madinaty,Apartment,1,7.0,1,2,1,0,0,,0,,One-Bedroom Apartment,6,71,1,42,peak,0.61,6343
+12598648,El Alamein,Apartment,1,7.0,2,4,1,1,0,,0,,Two-Bedroom House,4,64,2,18,peak,0.76,3590
+12066134,Cairo,Apartment,0,,0,4,1,0,0,,0,535,Three-Bedroom Apartment,18,152,15,34,off_peak,0.63,4508
+1176503,Sharm El Sheikh,Hotel,1,8.4,4424,10,1,1,1,4,0,,Standard Double or Twin Room,3,30,2,37,peak,0.73,4251
+11919759,El Alamein,Hotel,1,8.4,151,10,1,1,0,5,0,,Superior Marina view,3,46,2,18,off_peak,0.44,5342
+497199,Taba,Hotel,1,8.7,228,10,1,1,1,3,0,,Standard Room with Mountain View,2,36,2,10,off_peak,0.36,5844
+4652937,Mansoura,Apartment,1,8.3,75,5,1,0,0,,0,,Two-Bedroom Apartment,7,82,1,38,peak,0.66,5009
+5084450,Hurghada,Apartment,1,6.0,2,4,1,0,0,,1,,Apartment with Sea View,3,39,2,25,off_peak,0.32,4890
+9171629,Sharm El Sheikh,Resort,1,9.5,39,9,1,1,1,4,0,,Two-Bedroom Apartment,4,33,2,16,off_peak,0.40,3939
+13139867,Luxor,Hostel,1,8.1,263,7,1,0,0,,0,,Single Room with Private Bathroom,1,19,1,65,peak,0.66,2801
+14748998,Hurghada,Apartment,1,8.0,6,8,1,0,0,,0,,Three-Bedroom Apartment,6,61,5,37,off_peak,0.27,3546
+14776204,Cairo,Apartment,1,8.7,3,3,1,0,0,,0,1660,One-Bedroom Apartment,5,67,4,3,peak,0.72,7052
+10132604,Hurghada,Apartment,1,9.2,9,7,1,0,0,,0,,One-Bedroom Apartment,3,41,2,24,off_peak,0.44,3211
+8690809,El Alamein,Hotel,1,6.2,304,10,1,1,1,3,0,,Family Suite,4,48,2,2,off_peak,0.55,7416
+14963423,Cairo,Hotel,1,8.3,15,10,1,0,1,4,0,1584,Deluxe Double Room,2,26,2,73,peak,0.77,6145
+305919,Aswan,Hotel,1,8.3,1228,10,1,1,0,4,0,,Double or Twin Room with Garden View,3,35,2,12,off_peak,0.37,3289
+1566172,Alexandria,Apartment,1,6.9,430,8,1,1,1,,1,,Two-Bedroom Apartment,5,58,2,0,off_peak,0.41,4646
+12147506,El Alamein,Chalet,0,,0,7,1,1,0,,0,,Three-Bedroom Apartment with Lake View,6,64,2,70,off_peak,0.58,5683
+10079683,Luxor,Apartment,1,8.0,17,10,1,1,0,,0,,One-Bedroom Apartment,2,37,2,14,off_peak,0.68,4254
+12679097,Cairo,Apartment,1,9.1,31,9,1,0,0,,0,1301,One-Bedroom Apartment,4,54,2,9,off_peak,0.47,5435
+13066447,Cairo,Apartment,0,,0,6,1,0,0,,0,1321,Two-Bedroom Apartment,5,65,5,63,off_peak,0.47,3069
+5535490,Cairo,Unknown,1,7.5,48,8,1,1,0,,0,954,Luxury Triple Room,5,38,1,53,peak,0.73,3748
+6974545,Cairo,Hotel,1,5.3,235,10,1,1,1,3,0,1189,Budget Double Room (Egyptians Only),3,34,3,1,off_peak,0.45,2916
+14491367,Alexandria,Chalet,1,5.3,4,7,1,1,0,,0,,Two-Bedroom Apartment,6,73,6,3,off_peak,0.56,6511
+14515431,El Alamein,Apartment,0,,0,2,1,1,0,,0,,Two-Bedroom Apartment,8,76,5,33,off_peak,0.23,3224
+47706,Giza,Hotel,1,9.1,2083,10,1,1,1,4,0,730,Executive Presidential Suite,3,46,3,32,off_peak,0.40,4152
+1686697,Alexandria,Apartment,1,4.2,64,4,0,1,0,,1,,Two-Bedroom Apartment,5,64,1,73,off_peak,0.31,5353
+13181778,Cairo,Apartment,1,8.5,2,7,1,0,0,,0,1324,One-Bedroom Apartment,2,38,2,75,peak,0.71,3001
+47162,Sharm El Sheikh,Resort,1,8.5,1826,10,1,0,1,4,0,,"Superior, Queen or Twin Bed, Pool View",4,40,2,37,off_peak,0.63,6423
+8434367,Hurghada,Apartment,1,8.3,18,10,1,0,1,,0,,One-Bedroom Apartment,3,38,2,2,off_peak,0.60,4433
+10227691,Hurghada,Villa,1,8.2,25,9,1,1,0,,0,,One-Bedroom Villa,8,79,8,16,peak,0.82,5984
+9502393,Madinaty,Apartment,1,9.5,25,7,1,0,1,,0,,Three-Bedroom Apartment with View,7,69,3,42,off_peak,0.57,4015
+12854651,Cairo,Apartment,1,10.0,1,4,1,1,0,,0,1563,One-Bedroom Apartment,2,39,2,67,off_peak,0.48,5602
+9013120,Cairo,Resort,1,7.0,82,8,1,1,0,4,0,1600,Superior Twin Room with Garden View,2,37,1,36,peak,0.64,4511
+14201414,El Alamein,Unknown,1,1.0,1,3,1,1,0,,0,,One-Bedroom Chalet,9,83,9,11,off_peak,0.37,5599
+14021781,El Alamein,Chalet,1,6.0,1,4,1,1,0,,0,,Chalet,10,97,3,3,off_peak,0.33,5513
+2797995,Ain Sokhna,Apartment,1,7.9,29,3,1,1,0,,1,,Chalet,6,67,3,21,off_peak,0.57,3826
+12850896,Luxor,Apartment,1,9.5,2,2,1,0,0,,0,,Three-Bedroom Apartment,6,75,5,22,off_peak,0.58,3237
+13100566,Hurghada,Apartment,1,10.0,1,9,1,1,0,,0,,Apartment,3,46,1,73,off_peak,0.56,4643
+14325718,Hurghada,Apartment,0,,0,3,1,1,0,,0,,Two-Bedroom Apartment,4,45,1,3,peak,0.68,3843
+12652178,Cairo,Apartment,0,,0,2,1,0,0,,0,1190,Two-Bedroom Apartment,6,64,2,53,off_peak,0.51,5071
+10642511,Luxor,Apartment,1,10.0,1,4,1,0,0,,0,,One-Bedroom Apartment,2,24,1,32,off_peak,0.57,3048
+13093837,Hurghada,Villa,1,9.5,8,8,1,1,0,,1,,Villa,8,74,4,22,off_peak,0.57,8176
+14568120,Hurghada,Vacation home,0,,0,8,1,1,0,,0,,Three-Bedroom House,6,73,4,38,off_peak,0.47,6054
+13715034,El Alamein,Apartment,1,7.3,4,7,1,1,0,,1,,Villa with Sea View,7,79,6,20,off_peak,0.63,5745
+9774248,Giza,Villa,1,8.5,1223,10,1,1,1,,0,2186,Deluxe Double or Twin Room with Pyramids View,2,35,2,58,off_peak,0.49,4567
+9003483,Cairo,Apartment,1,9.7,8,3,1,0,0,,0,533,Three-Bedroom Apartment,6,68,3,44,peak,0.65,4346
+6275834,Luxor,Apartment,1,9.3,62,7,1,1,0,,0,,One-Bedroom Apartment,2,31,1,39,off_peak,0.46,3781
+13712364,Cairo,Apartment,0,,0,7,1,0,1,,0,1673,Four-Bedroom Luxury Apartment,8,84,2,29,off_peak,0.52,4639
+10379221,El-Garâb`a,Chalet,0,,0,3,1,1,0,,0,,Chalet,4,58,4,42,off_peak,0.60,4087
+5756817,Hurghada,Apartment,1,6.3,46,6,1,0,0,,0,,One-Bedroom Apartment,2,40,1,23,off_peak,0.47,3196
+14038325,Cairo,Apartment,1,9.7,24,8,1,0,0,,0,1862,Duplex Studio N105,3,43,3,54,peak,0.77,2532
+12604786,Giza,Apartment,1,8.0,2,7,1,0,0,,0,1851,Two-Bedroom Apartment,5,61,3,68,off_peak,0.51,3831
+7050547,Cairo,Apartment,1,8.4,54,3,1,0,0,,0,1724,Two-Bedroom Apartment,9,87,5,2,peak,0.68,4339
+11280199,Sharm El Sheikh,Resort,1,9.0,3,10,1,1,1,4,0,,Apartment with Pool View,6,63,3,64,off_peak,0.44,3456
+13589039,Hurghada,Apartment,1,8.0,1,4,1,0,0,,0,,Penthouse Apartment,7,76,2,39,off_peak,0.62,6535
+6271479,Hurghada,Resort,1,8.3,10,10,1,1,1,4,0,,Deluxe Triple Room,3,47,3,47,off_peak,0.40,4581
+15235855,Cairo,Apartment,0,,0,2,1,0,0,,0,725,Two-Bedroom Apartment,5,57,3,57,off_peak,0.57,3479
+172952,Coraya Bay,Hotel,1,9.8,561,10,1,1,1,4,1,,"Deluxe, Queen or Twin Bed, Sea View",3,37,1,46,off_peak,0.42,6067
+13597055,Cairo,Apartment,1,10.0,1,5,1,0,0,,0,1973,Two-Bedroom Apartment,4,55,3,35,peak,0.72,5799
+6386212,Cairo,Apartment,1,7.8,8,7,1,0,0,,0,1811,Two-Bedroom Apartment,6,70,2,11,off_peak,0.64,6037
+11707931,Hurghada,Aparthotel,1,8.7,3,9,1,1,0,3,0,,Studio with Pool View,4,56,4,25,off_peak,0.71,4524
+10897943,Hurghada,Apartment,1,8.5,2,5,1,1,0,,0,,One-Bedroom Apartment,2,41,1,22,off_peak,0.40,4945
+13499703,Cairo,Apartment,0,,0,3,1,0,0,,0,1051,Apartment,6,66,2,58,off_peak,0.35,2833
+11806710,Cairo,Apartment,1,10.0,1,3,1,1,0,,0,1297,Two-Bedroom Apartment,6,65,4,28,peak,0.79,3800
+11893071,Cairo,Bed and breakfast,0,,0,3,1,0,0,,0,2289,Budget Double Room,2,24,1,45,off_peak,0.65,2790
+10696273,Cairo,Chalet,0,,0,2,1,1,0,,0,1147,Chalet,4,55,1,30,off_peak,0.39,4842
+5441398,Luxor,Hotel,1,7.2,7,10,1,1,0,3,0,,Deluxe Double or Twin Room with Lake View,3,33,1,33,off_peak,0.42,3551
+13549179,Cairo,Apartment,1,9.7,3,9,1,0,1,,0,1955,Two-Bedroom Apartment,4,51,3,28,off_peak,0.61,4048
+13109012,Cairo,Apartment,0,,0,4,1,0,0,,0,1352,Studio,3,51,1,71,peak,0.66,3774
+12138854,Cairo,Apartment,0,,0,10,1,0,0,,0,1267,Three-Bedroom Apartment,6,65,6,22,off_peak,0.41,6757
+16174,Cairo,Hotel,1,8.3,4954,10,1,1,1,3,0,501,"Standard Limited View, Guest room, 2 Double, 1st or 2nd Floor, Balcony",2,22,1,71,off_peak,0.51,4007
+12799108,Cairo,Apartment,1,8.3,3,2,1,0,0,,0,1114,One-Bedroom Apartment,2,39,1,58,off_peak,0.51,4990
+10703930,Cairo,Vacation home,1,7.8,19,10,1,1,0,,0,1179,One-Bedroom House,4,52,3,22,peak,0.40,2759
+11983959,El Alamein,Apartment,1,10.0,2,5,1,1,0,,1,,Two-Bedroom Apartment,4,50,4,37,off_peak,0.43,4289
+11732105,Sheikh Zayed,Apartment,1,2.6,6,4,1,0,0,,0,,One-Bedroom Apartment,5,57,5,66,peak,0.61,6763
+13601244,Aswan,Guesthouse,1,6.0,1,6,1,0,1,,1,,Quadruple Room with Sea View,4,34,2,21,off_peak,0.34,3557
+12529200,Alexandria,Apartment,0,,0,4,1,1,0,,0,,Two-Bedroom Apartment,6,69,2,3,off_peak,0.63,6501
+8484511,Cairo,Villa,1,9.2,4,6,1,1,0,,0,1727,Two-Bedroom Villa,6,65,1,57,off_peak,0.59,5150
+12376073,Dahab,Villa,1,9.2,9,5,1,1,0,,0,,Family Room with Garden View,5,63,3,52,peak,0.71,5384
+11755713,Alexandria,Apartment,0,,0,1,1,0,0,,0,,One-Bedroom Apartment,5,58,2,23,off_peak,0.36,5504
+11094516,Sharm El Sheikh,Apartment,1,9.7,78,10,1,0,1,,1,,Two-Bedroom Apartment,5,59,2,53,off_peak,0.57,4997
+13489720,Hurghada,Apartment,1,9.5,2,9,1,1,0,,0,,One-Bedroom Apartment,2,40,1,13,off_peak,0.54,6008
+13474465,Cairo,Apartment,1,8.3,3,5,1,0,0,,0,1385,Three-Bedroom Apartment,6,68,4,41,off_peak,0.49,3891
+12313285,6th of October,Vacation home,1,10.0,5,5,1,0,0,,0,,Two-Bedroom House,5,64,4,36,off_peak,0.75,5254
+4772778,Hurghada,Apartment,1,9.5,2,8,1,1,0,,0,,One-Bedroom Apartment,2,38,1,63,off_peak,0.53,4614
+175363,Hurghada,Resort,1,8.6,1177,10,1,0,1,5,0,,One-Bedroom Bungalow (2 Adults),4,43,1,31,off_peak,0.57,4346
+12396767,Cairo,Vacation home,0,,0,3,1,0,0,,0,61,Apartment,8,67,7,43,peak,0.85,7698
+13212041,Luxor,Bed and breakfast,1,9.8,26,8,1,1,0,,0,,Double Room with Patio,4,39,4,42,off_peak,0.61,5403
+11206831,Hurghada,Apartment,1,8.7,18,8,1,1,0,,0,,One-Bedroom Apartment,3,48,3,69,peak,0.82,4635
+4965808,Dahab,Camp,1,7.9,34,3,1,1,0,,0,,Single Bed in Dormitory Room,1,22,1,70,off_peak,0.56,3556
+13941356,Cairo,Apartment,1,7.0,1,3,1,0,0,,0,1983,Three-Bedroom Apartment,6,69,6,38,off_peak,0.52,5227
+9324661,Hurghada,Resort,1,3.3,57,10,1,1,0,4,0,,Apartment - Ground Floor,5,52,4,10,peak,0.48,4981
+12809036,Cairo,Apartment,1,10.0,1,3,1,0,0,,0,1558,Two-Bedroom Apartment,3,47,1,58,off_peak,0.64,6152
+11736428,Sharm El Sheikh,Apartment,1,8.7,17,10,1,1,0,,0,,One-Bedroom Apartment,3,57,3,17,off_peak,0.82,5278
+11652205,Giza,Apartment,1,9.0,1,3,1,0,0,,0,1358,Studio,2,44,2,67,off_peak,0.67,4576
+10993112,Aswan,Resort,1,8.3,255,10,1,1,1,4,0,,Superior Nile View,3,36,3,61,off_peak,0.50,4878
+10428424,Hurghada,Resort,1,9.1,11,10,1,1,0,3,0,,One-Bedroom Apartment,3,33,1,69,off_peak,0.63,4076
+8976358,Dahab,Apartment,1,7.4,19,3,1,1,0,,0,,Three-Bedroom Apartment,9,77,5,23,peak,0.54,5634
+13305872,Hurghada,Resort,1,7.3,126,10,1,1,0,3,0,,Double Room with Garden View,2,23,1,21,peak,0.69,3729
+14350544,El Alamein,Apartment,1,10.0,1,5,1,1,0,,0,,Two-Bedroom Apartment,4,57,3,6,off_peak,0.52,6055
+4200139,Luxor,Apartment,1,9.2,152,7,1,0,0,,0,,Studio with Garden View,3,46,2,58,peak,0.71,5816
+12054049,Sharm El Sheikh,Apartment,1,10.0,1,10,1,1,0,,0,,One-Bedroom Apartment,2,31,1,39,off_peak,0.63,4126
+13297139,Cairo,Apartment,0,,0,3,1,0,0,,0,1618,Two-Bedroom Apartment,4,52,4,48,peak,0.69,6192
+1935178,Hurghada,Villa,1,9.1,8,10,1,1,0,,0,,Villa with Private Pool,11,99,10,25,off_peak,0.34,7529
+13495883,Cairo,Apartment,0,,0,4,1,0,0,,0,1096,Three-Bedroom Apartment,13,114,2,31,peak,0.81,3964
+558043,Luxor,Hotel,1,8.4,72,9,1,1,1,2,0,,Standard Double or Twin Room,3,27,1,8,peak,0.72,3575
+11304359,Hurghada,Apartment,1,10.0,1,10,1,1,1,,0,,Apartment with Terrace,4,48,3,37,off_peak,0.59,3255
+13676906,Cairo,Apartment,1,9.3,8,1,1,0,0,,0,1869,Two-Bedroom Apartment,4,53,1,29,peak,0.47,4121
+15040421,Cairo,Apartment,0,,0,5,1,0,0,,0,1645,Three-Bedroom Apartment,7,68,7,14,off_peak,0.36,5363
+10200321,Madinaty,Apartment,0,,0,3,1,0,0,,0,,Three-Bedroom Apartment,6,68,4,16,off_peak,0.36,4829
+13663783,Hurghada,Apartment,0,,0,10,1,1,0,,1,,Two-Bedroom Apartment with Balcony,4,46,1,66,off_peak,0.45,6745
+11779147,Hurghada,Aparthotel,1,8.1,35,10,1,1,1,4,0,,Apartment,4,58,4,58,peak,0.61,6598
+14948597,Luxor,Apartment,0,,0,4,1,0,0,,0,,Two-Bedroom Apartment with Balcony and Terrace,4,47,2,70,off_peak,0.58,3426
+12054536,Hurghada,Apartment,0,,0,4,0,1,0,,0,,Apartment,4,55,4,40,off_peak,0.49,2375
+8347064,El Alamein,Villa,1,1.0,1,5,1,1,0,,0,,Three-Bedroom Villa,6,72,1,15,off_peak,0.18,4465
+14089515,Sheikh Zayed,Hotel,1,8.8,7,9,1,0,1,3,0,,Single Room,1,20,1,50,peak,0.80,4975
+13119616,Cairo,Apartment,0,,0,4,0,0,0,,0,2095,Three-Bedroom Apartment with Balcony,6,59,3,15,off_peak,0.49,5698
+7527694,Cairo,Apartment,1,9.0,31,5,1,0,0,,0,1160,Three-Bedroom Apartment,4,48,3,25,off_peak,0.50,6705
+12687444,Aswan,Guesthouse,1,8.6,23,6,1,1,0,,0,,Two-Bedroom Apartment,4,29,4,25,off_peak,0.54,2915
+12596259,El Alamein,Chalet,1,1.0,1,1,1,0,0,,0,,Chalet,8,82,7,65,off_peak,0.26,5722
+11639928,Ain Sokhna,Resort,1,6.1,34,6,1,1,0,3,0,,Studio with Pool View,5,48,4,19,off_peak,0.33,5660
+5704572,Luxor,Unknown,1,6.0,1,8,1,1,1,,0,,Standard Twin Cabin,2,34,1,48,peak,0.64,4842
+14150207,Marsa Matruh,Villa,0,,0,5,1,0,1,,1,,Apartment,15,132,15,0,peak,0.68,8318
+13165569,6th of October,Apartment,0,,0,4,1,0,0,,0,,Three-Bedroom Apartment,8,78,4,66,off_peak,0.48,3834
+13298139,Hurghada,Apartment,1,7.0,1,8,1,1,0,,0,,Studio with Pool View,2,38,2,38,off_peak,0.60,3969
+12494702,Hurghada,Resort,1,8.4,37,10,1,1,1,4,1,,Studio with Ocean View,2,36,2,64,off_peak,0.34,5597
+12704479,El Alamein,Chalet,0,,0,2,0,1,0,,0,,One-Bedroom Chalet,3,42,2,46,off_peak,0.38,3914
+11337777,Hurghada,Resort,1,8.0,1,10,1,1,0,4,1,,Two-Bedroom Apartment,4,48,4,56,off_peak,0.65,4359
+10854778,Nuweiba,Unknown,1,6.1,6,8,1,0,1,,0,,Single Room,3,34,1,24,off_peak,0.45,2672
+14824438,Cairo,Apartment,1,10.0,1,1,1,0,0,,0,1501,Two-Bedroom Apartment with Balcony,4,47,3,41,peak,0.85,6038
+14184216,Hurghada,Vacation home,1,10.0,1,6,1,1,1,,0,,Three-Bedroom House,11,103,2,23,peak,0.77,4836
+12103242,Cairo,Apartment,1,8.3,3,3,1,0,0,,0,1275,Two-Bedroom Apartment,4,48,4,1,off_peak,0.42,4206
+8161229,Cairo,Apartment,1,3.7,23,4,1,0,0,,0,1018,Two-Bedroom Apartment,4,48,1,40,peak,0.54,3425
+4162867,Ain Sokhna,Resort,1,6.0,5,16,1,1,1,4,0,,Apartment with Pool View,9,78,6,59,peak,0.89,5861
+8252393,Luxor,Hotel,1,7.0,19,10,1,1,1,3,0,,Deluxe Double Room,2,31,2,28,off_peak,0.66,4931

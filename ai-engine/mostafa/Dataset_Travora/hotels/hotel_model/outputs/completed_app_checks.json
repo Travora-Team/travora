@@ -1,0 +1,26 @@
+[
+  {
+    "page": "Hotel Recommendation",
+    "passed": true
+  },
+  {
+    "page": "Similar Hotels",
+    "passed": true
+  },
+  {
+    "page": "Cluster Analysis",
+    "passed": true
+  },
+  {
+    "page": "Hotel Explorer",
+    "passed": true
+  },
+  {
+    "page": "Model Performance",
+    "passed": true
+  },
+  {
+    "page": "Recommendation form submit",
+    "passed": true
+  }
+]

@@ -1,0 +1,1113 @@
+﻿osm_id,code,fclass,name,geometry,longitude,latitude,religion,denomination,site_type
+280144372,3300,muslim,,POINT (34.5557225 28.6131867),34.5557225,28.6131867,Islam,Sunni Islam,Unknown
+280176233,3300,muslim,,POINT (34.2995636 27.892534),34.2995636,27.892534,Islam,Sunni Islam,Unknown
+295455008,3301,muslim_sunni,الشربيني,POINT (31.3402585 30.0502545),31.3402585,30.0502545,Islam,Sunni Islam,Unknown
+321398024,3300,muslim,,POINT (31.2689141 29.9896166),31.2689141,29.9896166,Islam,Sunni Islam,Unknown
+328954748,3100,christian,مار يوسف,POINT (31.2303668 30.0096227),31.2303668,30.0096227,Christianity,Christianity,Unknown
+328955627,3100,christian,كنيسة أبو سفن,POINT (31.2308439 30.0125111),31.2308439,30.0125111,Christianity,Christianity,Church
+329979223,3300,muslim,مسجد السيدة فاطمة النبوية,POINT (31.2608856 30.0391655),31.2608856,30.0391655,Islam,Sunni Islam,Mosque
+329983889,3300,muslim,مسجد الأمير صرغتمش الناصري,POINT (31.2493878 30.0295778),31.2493878,30.0295778,Islam,Sunni Islam,Mosque
+329985084,3300,muslim,مسجد السيدة سكينة,POINT (31.2521137 30.026838),31.2521137,30.026838,Islam,Sunni Islam,Mosque
+329991947,3100,christian,الكنيسة المارونيه,POINT (31.3270685 30.0937603),31.3270685,30.0937603,Christianity,Christianity,Unknown
+329992717,3100,christian,القلب المقدس,POINT (31.3343131 30.0946817),31.3343131,30.0946817,Christianity,Christianity,Unknown
+329992729,3300,muslim,سمير وهبة,POINT (31.331589 30.094032),31.331589,30.094032,Islam,Sunni Islam,Unknown
+329992756,3100,christian,,POINT (31.336844 30.0948931),31.336844,30.0948931,Christianity,Christianity,Unknown
+329992929,3100,christian,القديسة تيريز,POINT (31.3344351 30.0924588),31.3344351,30.0924588,Christianity,Christianity,Unknown
+330151682,3100,christian,كنيسة القيامة,POINT (31.2519055 30.0611629),31.2519055,30.0611629,Christianity,Christianity,Church
+330151894,3100,christian,القديسة مريم,POINT (31.2502283 30.0607346),31.2502283,30.0607346,Christianity,Christianity,Unknown
+330152005,3100,christian,كنيسة رؤاساء الملائكة,POINT (31.253931 30.0625447),31.253931,30.0625447,Christianity,Christianity,Church
+330152034,3100,christian,كاتدرائية الأرمن,POINT (31.2536307 30.0636588),31.2536307,30.0636588,Christianity,Christianity,Cathedral
+330153415,3100,christian,كنيسة القديس أنطونيوس الكبير,POINT (31.2546177 30.059588),31.2546177,30.059588,Christianity,Christianity,Church
+330153498,3300,muslim,مسجد الدشطوطي,POINT (31.2589264 30.0580725),31.2589264,30.0580725,Islam,Sunni Islam,Mosque
+330160485,3100,christian,سانتا دميانا,POINT (31.2368221 30.0574281),31.2368221,30.0574281,Christianity,Christianity,Unknown
+330162899,3100,christian,الصعود,POINT (31.255336 30.0504211),31.255336,30.0504211,Christianity,Christianity,Unknown
+330163025,3100,christian,البعثة الأمريكية,POINT (31.2478006 30.0539197),31.2478006,30.0539197,Christianity,Christianity,Unknown
+330163939,3100,christian,مار مينا,POINT (31.2363992 30.0252258),31.2363992,30.0252258,Christianity,Christianity,Unknown
+330166895,3300,muslim,القاضي يحي زين الدين الزيني,POINT (31.2547781 30.0481291),31.2547781,30.0481291,Islam,Sunni Islam,Unknown
+331166343,3100,christian,سانت تيريزا,POINT (31.2480012 30.0844143),31.2480012,30.0844143,Christianity,Christianity,Unknown
+331166542,3100,christian,كنيسة الملاك ميخائيل بخماروية,POINT (31.2474004 30.0833746),31.2474004,30.0833746,Christianity,Christianity,Church
+331422296,3100,christian,عين شمس الإنجيلية,POINT (31.323075 30.128387),31.323075,30.128387,Christianity,Christianity,Unknown
+331448460,3100,christian,إنجيلية,POINT (31.3278787 29.8500523),31.3278787,29.8500523,Christianity,Christianity,Unknown
+355157577,3300,muslim,,POINT (34.3026333 27.8623746),34.3026333,27.8623746,Islam,Sunni Islam,Unknown
+412052457,3300,muslim,عثمان بن عفان,POINT (31.3152293 30.0912704),31.3152293,30.0912704,Islam,Sunni Islam,Unknown
+414554343,3100,christian,كنيسة مار أطنازيوس,POINT (31.2863125 30.011208),31.2863125,30.011208,Christianity,Christianity,Church
+415399067,3100,christian,,POINT (31.3741804 30.1009416),31.3741804,30.1009416,Christianity,Christianity,Unknown
+415533535,3300,muslim,النادي,POINT (31.3184804 30.0881152),31.3184804,30.0881152,Islam,Sunni Islam,Unknown
+443368252,3301,muslim_sunni,دار الأرقم,POINT (31.3507821 30.0580307),31.3507821,30.0580307,Islam,Sunni Islam,Unknown
+452377622,3300,muslim,,POINT (31.3180149 30.0940132),31.3180149,30.0940132,Islam,Sunni Islam,Unknown
+452377803,3300,muslim,,POINT (31.3254835 30.0946453),31.3254835,30.0946453,Islam,Sunni Islam,Unknown
+452377807,3300,muslim,,POINT (31.3283857 30.0964719),31.3283857,30.0964719,Islam,Sunni Islam,Unknown
+475367905,3301,muslim_sunni,الفتح,POINT (31.2541213 29.9663202),31.2541213,29.9663202,Islam,Sunni Islam,Unknown
+493191894,3100,christian,ميشل أنجيل,POINT (31.2328384 29.9979707),31.2328384,29.9979707,Christianity,Christianity,Unknown
+511981281,3300,muslim,,POINT (31.3422711 30.0798407),31.3422711,30.0798407,Islam,Sunni Islam,Unknown
+517353650,3300,muslim,,POINT (34.5076817 28.5123087),34.5076817,28.5123087,Islam,Sunni Islam,Unknown
+517369654,3300,muslim,Big Mosque,POINT (34.5144459 28.5113536),34.5144459,28.5113536,Islam,Sunni Islam,Mosque
+517381617,3301,muslim_sunni,مسجد الهدى,POINT (34.5139102 28.4941411),34.5139102,28.4941411,Islam,Sunni Islam,Mosque
+517381631,3300,muslim,,POINT (34.5183278 28.4999406),34.5183278,28.4999406,Islam,Sunni Islam,Unknown
+517423726,3300,muslim,,POINT (34.5091503 28.5086228),34.5091503,28.5086228,Islam,Sunni Islam,Unknown
+563641144,3300,muslim,مسجد عباد الرحمن,POINT (31.0123029 30.0387002),31.0123029,30.0387002,Islam,Sunni Islam,Mosque
+573794406,3300,muslim,,POINT (31.0572266 30.0486053),31.0572266,30.0486053,Islam,Sunni Islam,Unknown
+573794428,3100,christian,,POINT (31.1763063 30.0615978),31.1763063,30.0615978,Christianity,Christianity,Unknown
+583546613,3300,muslim,,POINT (31.0022193 30.0755717),31.0022193,30.0755717,Islam,Sunni Islam,Unknown
+595353629,3300,muslim,,POINT (27.337542 31.3372446),27.337542,31.3372446,Islam,Sunni Islam,Unknown
+595353635,3300,muslim,,POINT (27.3173706 31.3569394),27.3173706,31.3569394,Islam,Sunni Islam,Unknown
+595353739,3300,muslim,,POINT (27.1407573 31.3635077),27.1407573,31.3635077,Islam,Sunni Islam,Unknown
+599377837,3300,muslim,مسجد البركة,POINT (31.1611958 29.9957693),31.1611958,29.9957693,Islam,Sunni Islam,Mosque
+614775548,3300,muslim,,POINT (34.8910642 25.0649184),34.8910642,25.0649184,Islam,Sunni Islam,Unknown
+614842870,3300,muslim,,POINT (35.3792374 24.2799233),35.3792374,24.2799233,Islam,Sunni Islam,Unknown
+614843074,3300,muslim,,POINT (34.7359327 25.3311491),34.7359327,25.3311491,Islam,Sunni Islam,Unknown
+663393743,3300,muslim,مسجد المقياس,POINT (31.2252598 30.0074921),31.2252598,30.0074921,Islam,Sunni Islam,Mosque
+673417163,3100,christian,St. Mark Church Maadi,POINT (31.2654585 29.9635686),31.2654585,29.9635686,Christianity,Christianity,Church
+676384968,3300,muslim,مسجد قرية سيدى كرير للقوات المسلحة,POINT (29.6371133 31.0175412),29.6371133,31.0175412,Islam,Sunni Islam,Mosque
+678457933,3300,muslim,السيدة صفية,POINT (31.321756 30.0832663),31.321756,30.0832663,Islam,Sunni Islam,Unknown
+678457944,3300,muslim,جمال الدين عبد الخالق عامر,POINT (31.340828 30.0822901),31.340828,30.0822901,Islam,Sunni Islam,Unknown
+686321417,3300,muslim,الباكستان,POINT (31.2642751 30.0069793),31.2642751,30.0069793,Islam,Sunni Islam,Unknown
+687745922,3300,muslim,,POINT (31.1955892 30.0661244),31.1955892,30.0661244,Islam,Sunni Islam,Unknown
+768032236,3100,christian,دير أنبا حور,POINT (30.7994233 28.0829615),30.7994233,28.0829615,Christianity,Christianity,Monastery
+768078789,3100,christian,الأنبا باخوم,POINT (32.833333 24.966667),32.833333,24.966667,Christianity,Christianity,Unknown
+768087181,3100,christian,دير ريفة,POINT (31.186389 27.078056),31.186389,27.078056,Christianity,Christianity,Monastery
+768091513,3100,christian,دير الأمير تادرس,POINT (30.966667 27.383333),30.966667,27.383333,Christianity,Christianity,Monastery
+768095070,3100,christian,دير البراموس,POINT (30.2706403 30.3570998),30.2706403,30.3570998,Christianity,Christianity,Monastery
+768095209,3100,christian,دير السرياني,POINT (30.3548726 30.3178594),30.3548726,30.3178594,Christianity,Christianity,Monastery
+768095210,3100,christian,دير الأنبا بشوي,POINT (30.3600656 30.3190367),30.3600656,30.3190367,Christianity,Christianity,Monastery
+768554316,3100,christian,دير الملاك,POINT (30.866667 27.766667),30.866667,27.766667,Christianity,Christianity,Monastery
+768554321,3300,muslim,مسجد سيدي عرب,POINT (30.8841095 27.7999241),30.8841095,27.7999241,Islam,Sunni Islam,Mosque
+768556839,3300,muslim,Hidaya Mosque,POINT (30.9668735 29.2052949),30.9668735,29.2052949,Islam,Sunni Islam,Mosque
+768556847,3100,christian,دير أبو خشبة,POINT (30.875833 29.194722),30.875833,29.194722,Christianity,Christianity,Monastery
+768557601,3100,christian,دير الميمون,POINT (31.216667 29.216667),31.216667,29.216667,Christianity,Christianity,Monastery
+768558466,3100,christian,دير الملاك,POINT (32.316667 26.066667),32.316667,26.066667,Christianity,Christianity,Monastery
+768582845,3100,christian,دير الست دميانة,POINT (31.9070457 26.192365),31.9070457,26.192365,Christianity,Christianity,Monastery
+768583075,3100,christian,دير العجائبي,POINT (32.266667 26),32.266667,26.0,Christianity,Christianity,Monastery
+768584650,3300,muslim,سيدي أبو هارون,POINT (30.75 27.6),30.75,27.6,Islam,Sunni Islam,Unknown
+768584654,3300,muslim,سيدي عبد الله الساوي,POINT (30.75 27.583333),30.75,27.583333,Islam,Sunni Islam,Unknown
+768585120,3100,christian,دير الجرنوس,POINT (30.703889 28.61),30.703889,28.61,Christianity,Christianity,Monastery
+768731596,3100,christian,الدير المحرق,POINT (30.775 27.380556),30.775,27.380556,Christianity,Christianity,Unknown
+768735647,3100,christian,دير القديس مار جرجس,POINT (32.6984581 25.8282065),32.6984581,25.8282065,Christianity,Christianity,Monastery
+768735650,3100,christian,دير أنبا شنودة,POINT (32.7 25.85),32.7,25.85,Christianity,Christianity,Monastery
+768736223,3100,christian,دير الأنبا تودرس المحارب,POINT (32.5891158 25.7169435),32.5891158,25.7169435,Christianity,Christianity,Monastery
+768736250,3100,christian,دير الأنبا باخوم,POINT (32.7 25.7),32.7,25.7,Christianity,Christianity,Monastery
+768738364,3100,christian,دير الشهداء,POINT (32.543056 25.255556),32.543056,25.255556,Christianity,Christianity,Monastery
+768745398,3300,muslim,سيدي أبو بكر الجراري,POINT (26.733333 31.2),26.733333,31.2,Islam,Sunni Islam,Unknown
+768753349,3100,christian,دير درنكة,POINT (31.168056 27.110833),31.168056,27.110833,Christianity,Christianity,Monastery
+768762787,3300,muslim,الشيخ عواد,POINT (33.8904358 28.6408524),33.8904358,28.6408524,Islam,Sunni Islam,Unknown
+768764225,3300,muslim,الشيخ حشاش,POINT (33.396667 28.979167),33.396667,28.979167,Islam,Sunni Islam,Unknown
+768764274,3300,muslim,شيخ الدرل,POINT (33.333333 29.083333),33.333333,29.083333,Islam,Sunni Islam,Unknown
+768764295,3300,muslim,الشيخ حميد,POINT (33.565278 28.9725),33.565278,28.9725,Islam,Sunni Islam,Unknown
+768769484,3100,christian,دير أبي سيفين,POINT (31.25 29.933333),31.25,29.933333,Christianity,Christianity,Monastery
+768769500,3100,christian,دير العذراء,POINT (31.25 29.95),31.25,29.95,Christianity,Christianity,Monastery
+768809676,3100,christian,دير مار بقطر,POINT (32.833333 25.85),32.833333,25.85,Christianity,Christianity,Monastery
+768810648,3100,christian,دير الوسطاني,POINT (31.783333 26.6),31.783333,26.6,Christianity,Christianity,Monastery
+768810735,3100,christian,دير الانبا صموئيل,POINT (30.5079375 28.9123982),30.5079375,28.9123982,Christianity,Christianity,Monastery
+768835366,3301,muslim_sunni,سيدي معتوق,POINT (29.736667 31.01),29.736667,31.01,Islam,Sunni Islam,Unknown
+769126816,3300,muslim,سيدي عبد الباقي,POINT (29.75 30.866667),29.75,30.866667,Islam,Sunni Islam,Unknown
+769127654,3300,muslim,سيدي عبد الله,POINT (30.016667 30.95),30.016667,30.95,Islam,Sunni Islam,Unknown
+769127657,3300,muslim,سيدي حسن,POINT (30.066667 30.916667),30.066667,30.916667,Islam,Sunni Islam,Unknown
+769129549,3300,muslim,سيدي عمر أبو لطيعة,POINT (29.966667 30.95),29.966667,30.95,Islam,Sunni Islam,Unknown
+820771832,3300,muslim,,POINT (29.8683577 30.9093662),29.8683577,30.9093662,Islam,Sunni Islam,Unknown
+892931760,3300,muslim,مسجد المروة,POINT (31.0377558 29.9712007),31.0377558,29.9712007,Islam,Sunni Islam,Mosque
+892931762,3300,muslim,مسجد الستار,POINT (31.0514281 29.9745373),31.0514281,29.9745373,Islam,Sunni Islam,Mosque
+892951852,3300,muslim,مسجد آل بهجت,POINT (31.0498731 29.9610411),31.0498731,29.9610411,Islam,Sunni Islam,Mosque
+900877551,3300,muslim,,POINT (31.0530161 29.967985),31.0530161,29.967985,Islam,Sunni Islam,Unknown
+900960434,3300,muslim,مسجد مدينه الفردوس,POINT (31.0506127 29.9500395),31.0506127,29.9500395,Islam,Sunni Islam,Mosque
+914817052,3300,muslim,,POINT (33.8189441 27.2419461),33.8189441,27.2419461,Islam,Sunni Islam,Unknown
+963410248,3300,muslim,السيدة حفصة,POINT (31.3348212 30.0822834),31.3348212,30.0822834,Islam,Sunni Islam,Unknown
+969756018,3100,christian,دير الأنبا بولا,POINT (32.5506905 28.8474343),32.5506905,28.8474343,Christianity,Christianity,Monastery
+971664455,3300,muslim,مسجد علي بن ابي طالب,POINT (31.3398365 30.101709),31.3398365,30.101709,Islam,Sunni Islam,Mosque
+974642856,3300,muslim,المسجد الاحمر,POINT (31.4812983 30.0634439),31.4812983,30.0634439,Islam,Sunni Islam,Unknown
+1023315100,3300,muslim,,POINT (34.2806397 26.1095449),34.2806397,26.1095449,Islam,Sunni Islam,Unknown
+1057833166,3300,muslim,مسجد الحمد,POINT (31.3399477 30.0468029),31.3399477,30.0468029,Islam,Sunni Islam,Mosque
+1069703134,3300,muslim,,POINT (34.5424859 25.7302766),34.5424859,25.7302766,Islam,Sunni Islam,Unknown
+1080164379,3300,muslim,مسجد الملك فيصل,POINT (31.3986616 30.1248293),31.3986616,30.1248293,Islam,Sunni Islam,Mosque
+1093711711,3300,muslim,,POINT (31.0170151 30.7467883),31.0170151,30.7467883,Islam,Sunni Islam,Unknown
+1110567135,3300,muslim,,POINT (31.4031921 31.063882),31.4031921,31.063882,Islam,Sunni Islam,Unknown
+1110567286,3300,muslim,,POINT (31.4091254 31.0682468),31.4091254,31.0682468,Islam,Sunni Islam,Unknown
+1110567580,3300,muslim,,POINT (31.4095666 31.0460899),31.4095666,31.0460899,Islam,Sunni Islam,Unknown
+1110595388,3300,muslim,,POINT (31.1457758 30.9687614),31.1457758,30.9687614,Islam,Sunni Islam,Unknown
+1123165347,3300,muslim,,POINT (32.5070729 29.9816399),32.5070729,29.9816399,Islam,Sunni Islam,Unknown
+1125265132,3300,muslim,جامع البحر,POINT (31.8108423 31.4195457),31.8108423,31.4195457,Islam,Sunni Islam,Mosque
+1125990154,3100,christian,,POINT (31.2404809 30.0603851),31.2404809,30.0603851,Christianity,Christianity,Unknown
+1126061218,3100,christian,,POINT (32.2873357 30.6061165),32.2873357,30.6061165,Christianity,Christianity,Unknown
+1126332683,3300,muslim,,POINT (32.2912824 30.6198901),32.2912824,30.6198901,Islam,Sunni Islam,Unknown
+1127719011,3300,muslim,,POINT (31.6817879 31.4471919),31.6817879,31.4471919,Islam,Sunni Islam,Unknown
+1133540892,3100,christian,كنيسة وكالة البلح,POINT (31.2283884 30.0609441),31.2283884,30.0609441,Christianity,Christianity,Church
+1144175265,3300,muslim,,POINT (30.556418 25.441321),30.556418,25.441321,Islam,Sunni Islam,Unknown
+1148215111,3300,muslim,,POINT (30.8219876 29.3458561),30.8219876,29.3458561,Islam,Sunni Islam,Unknown
+1152871124,3300,muslim,مسجد الرواس,POINT (31.2377952 30.0239325),31.2377952,30.0239325,Islam,Sunni Islam,Mosque
+1152871135,3300,muslim,,POINT (31.2393512 30.0244724),31.2393512,30.0244724,Islam,Sunni Islam,Unknown
+1154222592,3300,muslim,,POINT (30.9596924 29.9854508),30.9596924,29.9854508,Islam,Sunni Islam,Unknown
+1154239892,3300,muslim,مسجد اللؤلؤة,POINT (31.2681813 30.0197608),31.2681813,30.0197608,Islam,Sunni Islam,Mosque
+1154239896,3300,muslim,مسجد الجيوشي,POINT (31.2683825 30.0220961),31.2683825,30.0220961,Islam,Sunni Islam,Mosque
+1154239905,3300,muslim,مسجد سيدى إبن عطاء الله السكندري,POINT (31.2746171 30.007497),31.2746171,30.007497,Islam,Sunni Islam,Mosque
+1154239909,3300,muslim,مسجد سيدى عمر بالاباجية,POINT (31.2675447 30.0185664),31.2675447,30.0185664,Islam,Sunni Islam,Mosque
+1179120699,3100,christian,كنيسة القديسين,POINT (29.9919724 31.2631918),29.9919724,31.2631918,Christianity,Christianity,Church
+1184124637,3300,muslim,,POINT (31.7497348 26.5642859),31.7497348,26.5642859,Islam,Sunni Islam,Unknown
+1190059095,3100,christian,كنيسة السيدة العذراء,POINT (29.6650027 30.8520493),29.6650027,30.8520493,Christianity,Christianity,Church
+1190059182,3100,christian,كاتدرائية مارمينا,POINT (29.6661722 30.8515518),29.6661722,30.8515518,Christianity,Christianity,Cathedral
+1194575835,3103,christian_evangelical,كنيسة مصرالجديدة الإنجيلية,POINT (31.3279636 30.0911699),31.3279636,30.0911699,Christianity,Evangelical,Church
+1235630543,3300,muslim,مسجد الشيخ معروف,POINT (31.2363677 30.0501018),31.2363677,30.0501018,Islam,Sunni Islam,Mosque
+1240978825,3300,muslim,مسجد خاير بك,POINT (31.260191 30.0358707),31.260191,30.0358707,Islam,Sunni Islam,Mosque
+1240997364,3100,christian,,POINT (31.2796341 30.0369608),31.2796341,30.0369608,Christianity,Christianity,Unknown
+1241056164,3300,muslim,مسجد إينال اليوسفي,POINT (31.2574366 30.0411191),31.2574366,30.0411191,Islam,Sunni Islam,Mosque
+1241056165,3300,muslim,مسجد قجماس الإسحاقي,POINT (31.2595315 30.0414715),31.2595315,30.0414715,Islam,Sunni Islam,Mosque
+1241056176,3300,muslim,مسجد جاني بك الأشرفي,POINT (31.2569943 30.0397662),31.2569943,30.0397662,Islam,Sunni Islam,Mosque
+1241056189,3300,muslim,جامع السويدي,POINT (31.2279771 30.0078941),31.2279771,30.0078941,Islam,Sunni Islam,Mosque
+1241056193,3300,muslim,,POINT (31.2277124 30.002647),31.2277124,30.002647,Islam,Sunni Islam,Unknown
+1241056194,3300,muslim,مسجد الكردي,POINT (31.2576432 30.0415974),31.2576432,30.0415974,Islam,Sunni Islam,Mosque
+1241056201,3300,muslim,مسجد أحمد المهمندار,POINT (31.2597002 30.0408098),31.2597002,30.0408098,Islam,Sunni Islam,Mosque
+1241056213,3300,muslim,مسجد سلار و سنجر الجاولي,POINT (31.2472506 30.029636),31.2472506,30.029636,Islam,Sunni Islam,Mosque
+1241056217,3300,muslim,مسجد السلطان الأشرف قايتباي,POINT (31.2461257 30.029162),31.2461257,30.029162,Islam,Sunni Islam,Mosque
+1241056222,3300,muslim,مسجد الصغير,POINT (31.2295909 30.0087785),31.2295909,30.0087785,Islam,Sunni Islam,Mosque
+1244550034,3300,muslim,مسجد ابو بكر مزهر,POINT (31.260732 30.0529675),31.260732,30.0529675,Islam,Sunni Islam,Mosque
+1244550075,3300,muslim,مسجد المظفر بيبرس الجاشنكير,POINT (31.2637333 30.0516701),31.2637333,30.0516701,Islam,Sunni Islam,Mosque
+1259516953,3100,christian,,POINT (31.2410663 30.0436259),31.2410663,30.0436259,Christianity,Christianity,Unknown
+1259516979,3300,muslim,Masjid Aslan,POINT (31.2620376 30.0404355),31.2620376,30.0404355,Islam,Sunni Islam,Unknown
+1271909522,3300,muslim,,POINT (31.2488709 30.0944261),31.2488709,30.0944261,Islam,Sunni Islam,Unknown
+1272937054,3300,muslim,مسجد الشبان المسلمين,POINT (30.8404333 29.3127674),30.8404333,29.3127674,Islam,Sunni Islam,Mosque
+1373306821,3300,muslim,مسجد الرحمن,POINT (31.3303302 30.0843704),31.3303302,30.0843704,Islam,Sunni Islam,Mosque
+1432767400,3100,christian,First Baptist Church of Cairo Egypt,POINT (31.2467716 30.0961269),31.2467716,30.0961269,Christianity,Christianity,Church
+1433946827,3100,christian,Damyana,POINT (31.3893295 31.2948754),31.3893295,31.2948754,Christianity,Christianity,Unknown
+1444905199,3300,muslim,,POINT (31.1743762 29.9663551),31.1743762,29.9663551,Islam,Sunni Islam,Unknown
+1449499523,3300,muslim,مسجد شرق المدينة,POINT (29.9917791 31.2629501),29.9917791,31.2629501,Islam,Sunni Islam,Mosque
+1479227949,3300,muslim,الحمد,POINT (31.349432 30.0667181),31.349432,30.0667181,Islam,Sunni Islam,Unknown
+1495717757,3100,christian,كنيسة السيدة العذراء بمم,POINT (30.9064976 30.6829537),30.9064976,30.6829537,Christianity,Christianity,Church
+1496506702,3100,christian,كنيسة ماري يوحنا,POINT (31.2166599 30.1750126),31.2166599,30.1750126,Christianity,Christianity,Church
+1497279388,3100,christian,كنيسة العذراء الاثرية,POINT (31.257479 30.1797756),31.257479,30.1797756,Christianity,Christianity,Church
+1497853117,3100,christian,بيت ايل,POINT (31.2091272 30.1800089),31.2091272,30.1800089,Christianity,Christianity,Unknown
+1497863807,3100,christian,كنيسة ماري جرجس قليوب البلد,POINT (31.2049751 30.1788866),31.2049751,30.1788866,Christianity,Christianity,Church
+1497885446,3100,christian,كنيسة السيدة العذراء القناطر الخيرية,POINT (31.1368685 30.1952643),31.1368685,30.1952643,Christianity,Christianity,Church
+1558285814,3106,christian_orthodox,,POINT (32.3486671 28.9170836),32.3486671,28.9170836,Christianity,Eastern Orthodox,Unknown
+1603876547,3300,muslim,,POINT (32.5769291 25.3984802),32.5769291,25.3984802,Islam,Sunni Islam,Unknown
+1603876948,3300,muslim,,POINT (32.532079 25.4626478),32.532079,25.4626478,Islam,Sunni Islam,Unknown
+1604954946,3300,muslim,,POINT (32.7616206 25.9170435),32.7616206,25.9170435,Islam,Sunni Islam,Unknown
+1604955186,3300,muslim,المسجد العمرى,POINT (32.7633136 25.9154229),32.7633136,25.9154229,Islam,Sunni Islam,Unknown
+1606944202,3300,muslim,,POINT (30.817741 27.5834239),30.817741,27.5834239,Islam,Sunni Islam,Unknown
+1621886750,3300,muslim,,POINT (30.8079963 28.0814253),30.8079963,28.0814253,Islam,Sunni Islam,Unknown
+1621886949,3300,muslim,,POINT (30.8168044 28.0908336),30.8168044,28.0908336,Islam,Sunni Islam,Unknown
+1630131231,3301,muslim_sunni,,POINT (32.7653965 25.7376879),32.7653965,25.7376879,Islam,Sunni Islam,Unknown
+1642286441,3300,muslim,,POINT (31.3095494 30.1103223),31.3095494,30.1103223,Islam,Sunni Islam,Unknown
+1680830800,3300,muslim,,POINT (31.470768 30.2146776),31.470768,30.2146776,Islam,Sunni Islam,Unknown
+1688522490,3300,muslim,,POINT (31.4241399 30.0089521),31.4241399,30.0089521,Islam,Sunni Islam,Unknown
+1754914846,3300,muslim,,POINT (34.5139118 28.5075006),34.5139118,28.5075006,Islam,Sunni Islam,Unknown
+1764616797,3300,muslim,,POINT (34.5151496 28.4887992),34.5151496,28.4887992,Islam,Sunni Islam,Unknown
+1784962165,3300,muslim,Ali Ibn Abi Taleb Mosque,POINT (32.7170389 29.5886756),32.7170389,29.5886756,Islam,Sunni Islam,Mosque
+1784962272,3301,muslim_sunni,El Hay El Qayoom,POINT (32.7243238 29.5961391),32.7243238,29.5961391,Islam,Sunni Islam,Unknown
+1788261348,3300,muslim,Masjed Abo elwafa,POINT (31.3054871 29.9834679),31.3054871,29.9834679,Islam,Sunni Islam,Unknown
+1788276382,3300,muslim,Small Masjed,POINT (31.3156905 29.9817673),31.3156905,29.9817673,Islam,Sunni Islam,Unknown
+1809458996,3300,muslim,Al-Noor Mosque,POINT (31.4597644 30.8833204),31.4597644,30.8833204,Islam,Sunni Islam,Mosque
+1822968220,3300,muslim,المسجد,POINT (33.8230751 27.1842937),33.8230751,27.1842937,Islam,Sunni Islam,Unknown
+1824002991,3300,muslim,Moschee,POINT (33.8356454 27.2171548),33.8356454,27.2171548,Islam,Sunni Islam,Unknown
+1824895956,3300,muslim,مجمع البستان الإسلامي,POINT (31.467335 30.8815848),31.467335,30.8815848,Islam,Sunni Islam,Unknown
+1824899390,3300,muslim,مسجد الواحد,POINT (31.4691536 30.8820867),31.4691536,30.8820867,Islam,Sunni Islam,Mosque
+1824918067,3300,muslim,مسجد المهدي,POINT (31.4580085 30.8792467),31.4580085,30.8792467,Islam,Sunni Islam,Mosque
+1825102654,3300,muslim,Mosque,POINT (33.8205468 27.2588095),33.8205468,27.2588095,Islam,Sunni Islam,Mosque
+1825112434,3300,muslim,,POINT (33.8070821 27.2544222),33.8070821,27.2544222,Islam,Sunni Islam,Unknown
+1825122516,3300,muslim,Mosque Bilal,POINT (33.8127898 27.2473259),33.8127898,27.2473259,Islam,Sunni Islam,Mosque
+1825122525,3300,muslim,Mosque,POINT (33.8216304 27.2484705),33.8216304,27.2484705,Islam,Sunni Islam,Mosque
+1825156523,3300,muslim,,POINT (33.8242442 27.198492),33.8242442,27.198492,Islam,Sunni Islam,Unknown
+1829551083,3300,muslim,,POINT (33.8320707 27.2177879),33.8320707,27.2177879,Islam,Sunni Islam,Unknown
+1866018289,3300,muslim,,POINT (34.5177126 28.5076456),34.5177126,28.5076456,Islam,Sunni Islam,Unknown
+1886727438,3300,muslim,مسجد بن خلدون,POINT (29.8848506 31.1955677),29.8848506,31.1955677,Islam,Sunni Islam,Mosque
+1888411255,3300,muslim,مسجد الجمعية الشرعية,POINT (30.7609654 28.0838221),30.7609654,28.0838221,Islam,Sunni Islam,Mosque
+1888451850,3300,muslim,مسجد الفولى,POINT (30.7618237 28.096103),30.7618237,28.096103,Islam,Sunni Islam,Mosque
+1888451885,3300,muslim,مسجد اللمطى,POINT (30.763315 28.0942148),30.763315,28.0942148,Islam,Sunni Islam,Mosque
+1888451895,3300,muslim,مسجد الوداع,POINT (30.7639266 28.0905377),30.7639266,28.0905377,Islam,Sunni Islam,Mosque
+1888681601,3300,muslim,مسجد المصرى,POINT (30.7633901 28.0902538),30.7633901,28.0902538,Islam,Sunni Islam,Mosque
+1889173605,3300,muslim,الشبان المسلمين,POINT (30.7550417 28.1017145),30.7550417,28.1017145,Islam,Sunni Islam,Unknown
+1891633281,3300,muslim,,POINT (30.7495483 28.1103693),30.7495483,28.1103693,Islam,Sunni Islam,Unknown
+1891662169,3300,muslim,,POINT (30.7490333 28.1090587),30.7490333,28.1090587,Islam,Sunni Islam,Unknown
+1893395912,3300,muslim,,POINT (29.9510129 31.2237863),29.9510129,31.2237863,Islam,Sunni Islam,Unknown
+1894542243,3300,muslim,المسجد الكبير,POINT (25.5191789 29.2028789),25.5191789,29.2028789,Islam,Sunni Islam,Unknown
+1920560698,3301,muslim_sunni,مسجد الهادى,POINT (31.1913094 30.0483308),31.1913094,30.0483308,Islam,Sunni Islam,Mosque
+1920585585,3301,muslim_sunni,مسجد التقوى,POINT (31.1891675 30.0496021),31.1891675,30.0496021,Islam,Sunni Islam,Mosque
+1922176939,3301,muslim_sunni,مسجد زكريا,POINT (31.1853833 30.05421),31.1853833,30.05421,Islam,Sunni Islam,Mosque
+1927126655,3300,muslim,,POINT (31.236067 29.9854704),31.236067,29.9854704,Islam,Sunni Islam,Unknown
+1937387669,3300,muslim,جامع الرحمة,POINT (30.9318292 29.9810518),30.9318292,29.9810518,Islam,Sunni Islam,Mosque
+1939144721,3301,muslim_sunni,جامع فاطمة الزهراء,POINT (30.932471 29.9760913),30.932471,29.9760913,Islam,Sunni Islam,Mosque
+1954835300,3300,muslim,مسجد الرحمن,POINT (31.2142204 29.9877607),31.2142204,29.9877607,Islam,Sunni Islam,Mosque
+1954837607,3300,muslim,,POINT (31.2150331 29.9891987),31.2150331,29.9891987,Islam,Sunni Islam,Unknown
+1954843317,3300,muslim,,POINT (31.2139326 29.9921067),31.2139326,29.9921067,Islam,Sunni Islam,Unknown
+1954893173,3300,muslim,مسجد آل ياسر,POINT (31.21392 29.9932571),31.21392,29.9932571,Islam,Sunni Islam,Mosque
+1954902017,3300,muslim,مسجد المصطفى,POINT (31.2118604 29.9950443),31.2118604,29.9950443,Islam,Sunni Islam,Mosque
+1954904037,3300,muslim,مسجد محمود سليم,POINT (31.2119271 29.9944209),31.2119271,29.9944209,Islam,Sunni Islam,Mosque
+1954907861,3300,muslim,مسجد الحرمين,POINT (31.2078237 29.9946308),31.2078237,29.9946308,Islam,Sunni Islam,Mosque
+1954938145,3300,muslim,مسجد بدر,POINT (31.2096284 29.9974988),31.2096284,29.9974988,Islam,Sunni Islam,Mosque
+1954942595,3300,muslim,مسجد التوحيد,POINT (31.2090786 30.0007601),31.2090786,30.0007601,Islam,Sunni Islam,Mosque
+1954972474,3300,muslim,مسجد الحسينية,POINT (31.2046715 29.9981843),31.2046715,29.9981843,Islam,Sunni Islam,Mosque
+1987980445,3300,muslim,مسجد مقدسة يكن,POINT (31.338867 29.850054),31.338867,29.850054,Islam,Sunni Islam,Mosque
+2007880962,3300,muslim,مسجد الدعوة الاسلامية,POINT (31.4590609 30.8741244),31.4590609,30.8741244,Islam,Sunni Islam,Mosque
+2007888372,3300,muslim,Belaal Mosque,POINT (31.452872 30.8825705),31.452872,30.8825705,Islam,Sunni Islam,Mosque
+2020025637,3100,christian,,POINT (32.551867 29.9683287),32.551867,29.9683287,Christianity,Christianity,Unknown
+2020025649,3100,christian,,POINT (32.5535085 29.9677701),32.5535085,29.9677701,Christianity,Christianity,Unknown
+2091858879,3300,muslim,,POINT (31.2551833 30.0783273),31.2551833,30.0783273,Islam,Sunni Islam,Unknown
+2108918480,3300,muslim,مسجد الفاروق,POINT (31.2565666 29.9576492),31.2565666,29.9576492,Islam,Sunni Islam,Mosque
+2134397376,3100,christian,,POINT (33.9644616 28.5524893),33.9644616,28.5524893,Christianity,Christianity,Unknown
+2134461875,3300,muslim,,POINT (33.6366302 28.7042559),33.6366302,28.7042559,Islam,Sunni Islam,Unknown
+2228590377,3300,muslim,,POINT (31.2894702 29.986315),31.2894702,29.986315,Islam,Sunni Islam,Unknown
+2228844309,3300,muslim,,POINT (31.3877423 29.9931616),31.3877423,29.9931616,Islam,Sunni Islam,Unknown
+2242683853,3300,muslim,Al-Maaddawy Mosque,POINT (31.2204578 31.1741304),31.2204578,31.1741304,Islam,Sunni Islam,Mosque
+2315311449,3100,christian,,POINT (31.1870189 27.1848739),31.1870189,27.1848739,Christianity,Christianity,Unknown
+2319490820,3300,muslim,سلطان إينال,POINT (31.2790016 30.0517899),31.2790016,30.0517899,Islam,Sunni Islam,Unknown
+2374951175,3300,muslim,,POINT (31.505758 30.5875798),31.505758,30.5875798,Islam,Sunni Islam,Unknown
+2402682779,3300,muslim,مسجد حي الياسمين,POINT (31.7473179 30.3072539),31.7473179,30.3072539,Islam,Sunni Islam,Mosque
+2445781977,3300,muslim,Al Rahman,POINT (30.7639802 28.085302),30.7639802,28.085302,Islam,Sunni Islam,Unknown
+2448358088,3301,muslim_sunni,التقوى,POINT (31.3708051 30.1244733),31.3708051,30.1244733,Islam,Sunni Islam,Unknown
+2448363020,3300,muslim,العريفى,POINT (31.3643455 30.1221616),31.3643455,30.1221616,Islam,Sunni Islam,Unknown
+2524217809,3300,muslim,,POINT (31.7461809 30.2972377),31.7461809,30.2972377,Islam,Sunni Islam,Unknown
+2524251219,3300,muslim,,POINT (31.739881 30.2895059),31.739881,30.2895059,Islam,Sunni Islam,Unknown
+2524330828,3300,muslim,,POINT (31.768619 30.3019062),31.768619,30.3019062,Islam,Sunni Islam,Unknown
+2535756065,3300,muslim,,POINT (28.5518177 29.7949228),28.5518177,29.7949228,Islam,Sunni Islam,Unknown
+2549944484,3301,muslim_sunni,مسجد نور الإسلام,POINT (30.934397 29.9652397),30.934397,29.9652397,Islam,Sunni Islam,Mosque
+2621105606,3300,muslim,Gohar Mosque,POINT (31.3953647 30.1461304),31.3953647,30.1461304,Islam,Sunni Islam,Mosque
+2691794408,3300,muslim,,POINT (31.087529 27.1852596),31.087529,27.1852596,Islam,Sunni Islam,Unknown
+2707442699,3300,muslim,,POINT (29.9302254 31.1984364),29.9302254,31.1984364,Islam,Sunni Islam,Unknown
+2710018090,3100,christian,Deir Abū Fānā,POINT (30.698018 27.8452619),30.698018,27.8452619,Christianity,Christianity,Unknown
+2713762426,3300,muslim,,POINT (29.6568005 30.7690299),29.6568005,30.7690299,Islam,Sunni Islam,Unknown
+2713762428,3300,muslim,,POINT (29.5741609 30.76937),29.5741609,30.76937,Islam,Sunni Islam,Unknown
+2714424597,3301,muslim_sunni,مسجد التقوى,POINT (30.9153628 29.9414427),30.9153628,29.9414427,Islam,Sunni Islam,Mosque
+2777318781,3300,muslim,مسجد التقوى,POINT (31.360585 29.817109),31.360585,29.817109,Islam,Sunni Islam,Mosque
+2987930267,3300,muslim,مسجد النور,POINT (27.0738579 31.3809383),27.0738579,31.3809383,Islam,Sunni Islam,Mosque
+3002326480,3300,muslim,مسجد الرحمن,POINT (34.3050074 27.8518915),34.3050074,27.8518915,Islam,Sunni Islam,Mosque
+3086902018,3300,muslim,مسجد عوض الله,POINT (31.4548065 30.8798341),31.4548065,30.8798341,Islam,Sunni Islam,Mosque
+3087178578,3300,muslim,,POINT (31.4553151 30.8835203),31.4553151,30.8835203,Islam,Sunni Islam,Unknown
+3118483532,3300,muslim,مسجد نور,POINT (31.3652381 31.0448957),31.3652381,31.0448957,Islam,Sunni Islam,Mosque
+3118641503,3300,muslim,مسجد الجمال,POINT (31.3653215 31.040053),31.3653215,31.040053,Islam,Sunni Islam,Mosque
+3119625066,3100,christian,,POINT (31.3835112 31.0463508),31.3835112,31.0463508,Christianity,Christianity,Unknown
+3119625080,3300,muslim,مسجد حبيب,POINT (31.3776747 31.0472369),31.3776747,31.0472369,Islam,Sunni Islam,Mosque
+3157857727,3301,muslim_sunni,مسجد الخلفاء الراشدين,POINT (31.3243247 30.1010356),31.3243247,30.1010356,Islam,Sunni Islam,Mosque
+3165347188,3106,christian_orthodox,St. George Church Mataria,POINT (31.2976552 30.1260673),31.2976552,30.1260673,Christianity,Eastern Orthodox,Church
+3198122373,3300,muslim,مسجد المستشفى,POINT (32.7121494 29.5887334),32.7121494,29.5887334,Islam,Sunni Islam,Mosque
+3220066449,3300,muslim,,POINT (31.2309105 30.0040808),31.2309105,30.0040808,Islam,Sunni Islam,Unknown
+3220069418,3300,muslim,,POINT (31.2298222 30.0046975),31.2298222,30.0046975,Islam,Sunni Islam,Unknown
+3224769100,3100,christian,,POINT (33.6169429 28.2435065),33.6169429,28.2435065,Christianity,Christianity,Unknown
+3224769107,3300,muslim,,POINT (33.621728 28.2417156),33.621728,28.2417156,Islam,Sunni Islam,Unknown
+3224769133,3300,muslim,,POINT (33.6286052 28.239433),33.6286052,28.239433,Islam,Sunni Islam,Unknown
+3298001061,3100,christian,,POINT (31.3396762 30.1022175),31.3396762,30.1022175,Christianity,Christianity,Unknown
+3381617957,3300,muslim,,POINT (34.0903623 31.1645145),34.0903623,31.1645145,Islam,Sunni Islam,Unknown
+3395318194,3100,christian,مصلى سانت بانتاليمون,POINT (33.967514 28.5476308),33.967514,28.5476308,Christianity,Christianity,Unknown
+3633442035,3301,muslim_sunni,مسجد المصطفى,POINT (30.9972568 29.9809011),30.9972568,29.9809011,Islam,Sunni Islam,Mosque
+3658894653,3300,muslim,Masjed El Houfi,POINT (30.9475344 29.98354),30.9475344,29.98354,Islam,Sunni Islam,Unknown
+3665856203,3100,christian,Church of Christ كنيسة المسيح,POINT (31.3250699 30.0973686),31.3250699,30.0973686,Christianity,Christianity,Church
+3748584795,3301,muslim_sunni,مسجد ومجمع المصطفى,POINT (31.4712588 30.6739024),31.4712588,30.6739024,Islam,Sunni Islam,Mosque
+3748584821,3300,muslim,مسجد الانوار المحمدية,POINT (31.4695524 30.6738783),31.4695524,30.6738783,Islam,Sunni Islam,Mosque
+3748584822,3301,muslim_sunni,مسجد الخطاطبة,POINT (31.4711475 30.6732622),31.4711475,30.6732622,Islam,Sunni Islam,Mosque
+3748584938,3300,muslim,مسجد السناجرة,POINT (31.4697135 30.672577),31.4697135,30.672577,Islam,Sunni Islam,Mosque
+3748584951,3300,muslim,( مسجد الشوادفية ( ولا تجوز فيه الصلاة لأن به قبر,POINT (31.4688088 30.6736363),31.4688088,30.6736363,Islam,Sunni Islam,Unknown
+3748661685,3301,muslim_sunni,مسجد المدينة,POINT (31.4659159 30.6727773),31.4659159,30.6727773,Islam,Sunni Islam,Mosque
+3749882145,3300,muslim,مسجد ابو بكر الصديق,POINT (31.4695457 30.6706334),31.4695457,30.6706334,Islam,Sunni Islam,Mosque
+3749882165,3301,muslim_sunni,الجمعية الشرعية,POINT (31.4710834 30.6713016),31.4710834,30.6713016,Islam,Sunni Islam,Unknown
+3749882166,3300,muslim,الجمعية الشرعية,POINT (31.4723863 30.6728437),31.4723863,30.6728437,Islam,Sunni Islam,Unknown
+3841904030,3100,christian,كنيسة الملاك مخائيل,POINT (29.9527212 31.222477),29.9527212,31.222477,Christianity,Christianity,Church
+3841941661,3300,muslim,,POINT (29.9520389 31.2261761),29.9520389,31.2261761,Islam,Sunni Islam,Unknown
+3859839725,3301,muslim_sunni,مسجد النصر / مستورا,POINT (31.3158275 30.008861),31.3158275,30.008861,Islam,Sunni Islam,Mosque
+3859844819,3301,muslim_sunni,مسجد الصفا,POINT (31.3048946 30.0083773),31.3048946,30.0083773,Islam,Sunni Islam,Mosque
+3859846957,3301,muslim_sunni,مسجد التقوى,POINT (31.3129946 30.011709),31.3129946,30.011709,Islam,Sunni Islam,Mosque
+3859851678,3301,muslim_sunni,مسجد القدس,POINT (31.3020501 30.0111019),31.3020501,30.0111019,Islam,Sunni Islam,Mosque
+3880430918,3301,muslim_sunni,مسجد سيدي بشر,POINT (29.9852374 31.2615998),29.9852374,31.2615998,Islam,Sunni Islam,Mosque
+3889074240,3300,muslim,جامع نجع الحجيري,POINT (32.84486 25.9974871),32.84486,25.9974871,Islam,Sunni Islam,Mosque
+3889078148,3300,muslim,جامع عزبة الجبل,POINT (32.8493591 25.9973374),32.8493591,25.9973374,Islam,Sunni Islam,Mosque
+3905387800,3301,muslim_sunni,مسجد سيدي محمد القللي,POINT (31.2422804 30.0619739),31.2422804,30.0619739,Islam,Sunni Islam,Mosque
+3949022747,3300,muslim,مسجد السلام,POINT (32.3171343 31.2721238),32.3171343,31.2721238,Islam,Sunni Islam,Mosque
+3949929965,3300,muslim,Nasr el Islam,POINT (31.2536586 30.0884539),31.2536586,30.0884539,Islam,Sunni Islam,Unknown
+3979548722,3300,muslim,مسجد هيفاء الخيرى,POINT (30.6736464 31.0969035),30.6736464,31.0969035,Islam,Sunni Islam,Mosque
+3996236574,3301,muslim_sunni,مسجد الفرماوي,POINT (29.9996807 31.2527192),29.9996807,31.2527192,Islam,Sunni Islam,Mosque
+4012637615,3300,muslim,,POINT (29.9539872 31.2377781),29.9539872,31.2377781,Islam,Sunni Islam,Unknown
+4016850208,3301,muslim_sunni,مسجد روضة السيوف,POINT (29.9930455 31.240982),29.9930455,31.240982,Islam,Sunni Islam,Mosque
+4026979153,3300,muslim,جامع الجهيني,POINT (29.9862994 31.2488723),29.9862994,31.2488723,Islam,Sunni Islam,Mosque
+4030279690,3301,muslim_sunni,مسجد الرحمن,POINT (32.4398428 26.1218592),32.4398428,26.1218592,Islam,Sunni Islam,Mosque
+4117372889,3301,muslim_sunni,مسجد خالد بن الوليد,POINT (29.9830084 31.2602653),29.9830084,31.2602653,Islam,Sunni Islam,Mosque
+4233766590,3300,muslim,,POINT (34.2952416 27.8665133),34.2952416,27.8665133,Islam,Sunni Islam,Unknown
+4257677189,3300,muslim,,POINT (32.7770219 25.8617484),32.7770219,25.8617484,Islam,Sunni Islam,Unknown
+4302123492,3300,muslim,ابو الخير,POINT (31.304418 30.0871357),31.304418,30.0871357,Islam,Sunni Islam,Unknown
+4302123493,3301,muslim_sunni,,POINT (31.3093855 30.0889359),31.3093855,30.0889359,Islam,Sunni Islam,Unknown
+4302124991,3301,muslim_sunni,مسجد الرحمن,POINT (31.3084803 30.0896939),31.3084803,30.0896939,Islam,Sunni Islam,Mosque
+4302124992,3301,muslim_sunni,,POINT (31.3062161 30.0919777),31.3062161,30.0919777,Islam,Sunni Islam,Unknown
+4302128090,3301,muslim_sunni,مسجد منشية البكري,POINT (31.305967 30.0891658),31.305967,30.0891658,Islam,Sunni Islam,Mosque
+4302128091,3301,muslim_sunni,مسجد عُبَّاد الهادي,POINT (31.3102052 30.0913012),31.3102052,30.0913012,Islam,Sunni Islam,Mosque
+4302128092,3301,muslim_sunni,,POINT (31.3106553 30.0892579),31.3106553,30.0892579,Islam,Sunni Islam,Unknown
+4302128292,3301,muslim_sunni,,POINT (31.3109404 30.0906065),31.3109404,30.0906065,Islam,Sunni Islam,Unknown
+4302128293,3301,muslim_sunni,,POINT (31.308043 30.0925904),31.308043,30.0925904,Islam,Sunni Islam,Unknown
+4302130091,3301,muslim_sunni,مسجد التوحيد,POINT (31.3067833 30.0907443),31.3067833,30.0907443,Islam,Sunni Islam,Mosque
+4302291690,3301,muslim_sunni,,POINT (31.3129059 30.0929991),31.3129059,30.0929991,Islam,Sunni Islam,Unknown
+4303475793,3301,muslim_sunni,مسجد الوقف الكبير,POINT (30.805809 29.3409214),30.805809,29.3409214,Islam,Sunni Islam,Mosque
+4307239180,3300,muslim,مسجد شباب اهل الجنة,POINT (31.4532282 30.063488),31.4532282,30.063488,Islam,Sunni Islam,Mosque
+4309167700,3301,muslim_sunni,مسجد العفاف,POINT (31.3120296 30.1003532),31.3120296,30.1003532,Islam,Sunni Islam,Mosque
+4309201189,3301,muslim_sunni,الأنصاري,POINT (31.3101523 30.1008776),31.3101523,30.1008776,Islam,Sunni Islam,Unknown
+4313084460,3301,muslim_sunni,,POINT (31.311166 30.096129),31.311166,30.096129,Islam,Sunni Islam,Unknown
+4313089137,3301,muslim_sunni,,POINT (31.3138143 30.1001621),31.3138143,30.1001621,Islam,Sunni Islam,Unknown
+4313092999,3301,muslim_sunni,مسجد العزيز بالله,POINT (31.3117772 30.1020284),31.3117772,30.1020284,Islam,Sunni Islam,Mosque
+4313094200,3301,muslim_sunni,مسحد,POINT (31.3126127 30.0973243),31.3126127,30.0973243,Islam,Sunni Islam,Unknown
+4316480672,3100,christian,,POINT (33.973794 28.5420134),33.973794,28.5420134,Christianity,Christianity,Unknown
+4316481120,3100,christian,,POINT (33.956934 28.5443729),33.956934,28.5443729,Christianity,Christianity,Unknown
+4316481377,3100,christian,,POINT (33.9877219 28.5468269),33.9877219,28.5468269,Christianity,Christianity,Unknown
+4316481402,3100,christian,,POINT (33.9693296 28.5470265),33.9693296,28.5470265,Christianity,Christianity,Unknown
+4316481535,3100,christian,,POINT (33.9699942 28.5484258),33.9699942,28.5484258,Christianity,Christianity,Unknown
+4316481563,3100,christian,,POINT (33.9709203 28.5492794),33.9709203,28.5492794,Christianity,Christianity,Unknown
+4349054902,3100,christian,Maadi Evangelical Church,POINT (31.2576594 29.9644928),31.2576594,29.9644928,Christianity,Christianity,Church
+4358105191,3301,muslim_sunni,مسجد الكوثر,POINT (31.3196941 29.993808),31.3196941,29.993808,Islam,Sunni Islam,Mosque
+4413635589,3300,muslim,الجامع الكويتي,POINT (31.3144355 29.9615646),31.3144355,29.9615646,Islam,Sunni Islam,Unknown
+4421290689,3100,christian,كنيسة مارمرقس كليوباترا,POINT (31.3296252 30.0924362),31.3296252,30.0924362,Christianity,Christianity,Church
+4423671660,3300,muslim,,POINT (30.8936829 31.1282096),30.8936829,31.1282096,Islam,Sunni Islam,Unknown
+4455285690,3301,muslim_sunni,مسجد الرحمن,POINT (31.3357722 30.0770614),31.3357722,30.0770614,Islam,Sunni Islam,Mosque
+4485617463,3300,muslim,,POINT (33.9421445 26.7640044),33.9421445,26.7640044,Islam,Sunni Islam,Unknown
+4487183289,3301,muslim_sunni,مسجد الزعيري,POINT (31.093218 29.082292),31.093218,29.082292,Islam,Sunni Islam,Mosque
+4487183290,3301,muslim_sunni,مسجد علي بن أبي طالب,POINT (31.0914638 29.078128),31.0914638,29.078128,Islam,Sunni Islam,Mosque
+4487345465,3300,muslim,,POINT (33.9423347 26.7550372),33.9423347,26.7550372,Islam,Sunni Islam,Unknown
+4487346293,3300,muslim,,POINT (33.9415936 26.760324),33.9415936,26.760324,Islam,Sunni Islam,Unknown
+4487356093,3301,muslim_sunni,مسجد البوهي,POINT (31.0887302 29.0806374),31.0887302,29.0806374,Islam,Sunni Islam,Mosque
+4488922891,3301,muslim_sunni,مسجد الشافعي,POINT (31.0949008 29.0812128),31.0949008,29.0812128,Islam,Sunni Islam,Mosque
+4490142595,3301,muslim_sunni,El Rahma,POINT (31.2903307 29.8921512),31.2903307,29.8921512,Islam,Sunni Islam,Unknown
+4500144689,3100,christian,كنيسة ابونا عبد المسيح المناهري مطاي المنيا,POINT (30.7747491 28.3970606),30.7747491,28.3970606,Christianity,Christianity,Church
+4500594027,3301,muslim_sunni,مسجد عمر بن عبد العزيز,POINT (31.0977871 29.0751328),31.0977871,29.0751328,Islam,Sunni Islam,Mosque
+4510198092,3301,muslim_sunni,مسجد النصر,POINT (31.6750521 30.5325135),31.6750521,30.5325135,Islam,Sunni Islam,Mosque
+4513025489,3301,muslim_sunni,مسجد المساواة,POINT (30.546135 25.4374267),30.546135,25.4374267,Islam,Sunni Islam,Mosque
+4513028889,3301,muslim_sunni,مسجد المروة القديم,POINT (30.5469476 25.4333828),30.5469476,25.4333828,Islam,Sunni Islam,Mosque
+4513863690,3301,muslim_sunni,جامع الرحمة,POINT (30.5315644 25.2781647),30.5315644,25.2781647,Islam,Sunni Islam,Mosque
+4515929593,3301,muslim_sunni,مسجد بنى سويف الجديدة,POINT (31.0999754 29.0675492),31.0999754,29.0675492,Islam,Sunni Islam,Mosque
+4518035489,3100,christian,كنيسة السيدة العذراء,POINT (31.1644318 30.9647079),31.1644318,30.9647079,Christianity,Christianity,Church
+4530991990,3100,christian,دير الانبا انطونيوس,POINT (32.3519493 28.9265248),32.3519493,28.9265248,Christianity,Christianity,Monastery
+4550995791,3301,muslim_sunni,مسجد الفرقان,POINT (31.0980907 29.0820144),31.0980907,29.0820144,Islam,Sunni Islam,Mosque
+4555717990,3301,muslim_sunni,مسجد,POINT (30.5355434 25.2777019),30.5355434,25.2777019,Islam,Sunni Islam,Mosque
+4557872890,3301,muslim_sunni,مسجد عمر بن الخطاب,POINT (31.3359541 30.0955328),31.3359541,30.0955328,Islam,Sunni Islam,Mosque
+4566839291,3301,muslim_sunni,مسجد الفتح,POINT (31.3968889 30.1390869),31.3968889,30.1390869,Islam,Sunni Islam,Mosque
+4580152390,3301,muslim_sunni,مسجد بدر الدين الشيخ زايد,POINT (30.9581244 30.0544628),30.9581244,30.0544628,Islam,Sunni Islam,Mosque
+4581985589,3301,muslim_sunni,مسجد الشيخ محمد رسلان,POINT (31.0313144 30.3047827),31.0313144,30.3047827,Islam,Sunni Islam,Mosque
+4612364092,3100,christian,كنيسة العذراء والملاك ميخائيل,POINT (31.3332165 30.1255743),31.3332165,30.1255743,Christianity,Christianity,Church
+4614045403,3300,muslim,,POINT (31.2240048 30.1324316),31.2240048,30.1324316,Islam,Sunni Islam,Unknown
+4638381490,3301,muslim_sunni,مسجد آلِ فرج,POINT (31.7264809 30.2911345),31.7264809,30.2911345,Islam,Sunni Islam,Mosque
+4638381790,3301,muslim_sunni,مسجد مجاورة ٣٦,POINT (31.7287472 30.3127812),31.7287472,30.3127812,Islam,Sunni Islam,Mosque
+4679394505,3300,muslim,,POINT (32.5744663 29.3605682),32.5744663,29.3605682,Islam,Sunni Islam,Unknown
+4696054189,3301,muslim_sunni,مسجد الرحمة,POINT (31.3118884 30.0464904),31.3118884,30.0464904,Islam,Sunni Islam,Mosque
+4705680490,3301,muslim_sunni,مسجد الزهراء,POINT (31.3817545 30.0508818),31.3817545,30.0508818,Islam,Sunni Islam,Mosque
+4754435231,3102,christian_catholic,كنيسه مارمرقس,POINT (31.2728005 30.7405664),31.2728005,30.7405664,Christianity,Catholic,Synagogue
+4754468060,3300,muslim,مسجد القدس,POINT (31.2701559 30.7451977),31.2701559,30.7451977,Islam,Sunni Islam,Mosque
+4793326721,3100,christian,,POINT (31.2665925 29.9604214),31.2665925,29.9604214,Christianity,Christianity,Unknown
+4913935116,3300,muslim,مسجد الشيح حسن العدوى بقرية الازهرى,POINT (30.7776889 28.6975762),30.7776889,28.6975762,Islam,Sunni Islam,Mosque
+4913935117,3300,muslim,المسجد الشرقى بقرية الازهرى,POINT (30.7794374 28.6973059),30.7794374,28.6973059,Islam,Sunni Islam,Unknown
+4933342802,3300,muslim,مسجد ابو حمامة (الوهيبى),POINT (30.7739538 28.7000745),30.7739538,28.7000745,Islam,Sunni Islam,Mosque
+4933342803,3300,muslim,مسجد الحاج حسن البصيلى,POINT (30.7784163 28.6943782),30.7784163,28.6943782,Islam,Sunni Islam,Mosque
+4950527020,3300,muslim,,POINT (31.1900213 30.0785221),31.1900213,30.0785221,Islam,Sunni Islam,Unknown
+4959412959,3300,muslim,مسجد آل زايد,POINT (31.2069036 27.2175397),31.2069036,27.2175397,Islam,Sunni Islam,Mosque
+5208289555,3300,muslim,مسجد الصديق,POINT (29.7335798 31.009659),29.7335798,31.009659,Islam,Sunni Islam,Mosque
+5208289556,3300,muslim,مسجد الهدى,POINT (29.7389966 31.0092333),29.7389966,31.0092333,Islam,Sunni Islam,Mosque
+5225647181,3300,muslim,,POINT (31.0701451 29.8885523),31.0701451,29.8885523,Islam,Sunni Islam,Unknown
+5225647182,3300,muslim,,POINT (31.0657248 29.8848501),31.0657248,29.8848501,Islam,Sunni Islam,Unknown
+5225647215,3300,muslim,,POINT (31.0675702 29.8879384),31.0675702,29.8879384,Islam,Sunni Islam,Unknown
+5225647295,3300,muslim,,POINT (31.0666489 29.9311296),31.0666489,29.9311296,Islam,Sunni Islam,Unknown
+5225647296,3300,muslim,,POINT (31.0642251 29.9326234),31.0642251,29.9326234,Islam,Sunni Islam,Unknown
+5225647298,3300,muslim,,POINT (31.0633802 29.9297108),31.0633802,29.9297108,Islam,Sunni Islam,Unknown
+5225647529,3300,muslim,,POINT (31.0578146 29.9506218),31.0578146,29.9506218,Islam,Sunni Islam,Unknown
+5225647530,3300,muslim,,POINT (31.0543402 29.9577321),31.0543402,29.9577321,Islam,Sunni Islam,Unknown
+5225954381,3300,muslim,,POINT (31.0163982 29.9471428),31.0163982,29.9471428,Islam,Sunni Islam,Unknown
+5260818325,3300,muslim,,POINT (30.8873558 29.9477892),30.8873558,29.9477892,Islam,Sunni Islam,Unknown
+5261007171,3300,muslim,,POINT (30.8959802 29.9849237),30.8959802,29.9849237,Islam,Sunni Islam,Unknown
+5272855251,3300,muslim,,POINT (30.9740624 30.0484423),30.9740624,30.0484423,Islam,Sunni Islam,Unknown
+5273253165,3300,muslim,,POINT (30.9602543 30.0525134),30.9602543,30.0525134,Islam,Sunni Islam,Unknown
+5273253166,3300,muslim,,POINT (30.9572761 30.0551211),30.9572761,30.0551211,Islam,Sunni Islam,Unknown
+5273712626,3300,muslim,,POINT (30.9603675 30.0456103),30.9603675,30.0456103,Islam,Sunni Islam,Unknown
+5274570430,3300,muslim,,POINT (25.8978799 31.5251405),25.8978799,31.5251405,Islam,Sunni Islam,Unknown
+5274570654,3300,muslim,,POINT (25.9008665 31.3568117),25.9008665,31.3568117,Islam,Sunni Islam,Unknown
+5279496461,3300,muslim,,POINT (30.5577839 30.560759),30.5577839,30.560759,Islam,Sunni Islam,Unknown
+5280692899,3300,muslim,,POINT (30.9994132 29.9526138),30.9994132,29.9526138,Islam,Sunni Islam,Unknown
+5280704537,3300,muslim,,POINT (31.0067427 29.9299385),31.0067427,29.9299385,Islam,Sunni Islam,Unknown
+5280965951,3300,muslim,,POINT (30.8192086 30.1653082),30.8192086,30.1653082,Islam,Sunni Islam,Unknown
+5292044306,3300,muslim,El-Walid,POINT (31.0888935 29.9555885),31.0888935,29.9555885,Islam,Sunni Islam,Unknown
+5292045075,3300,muslim,El-Tawhid,POINT (31.0892981 29.9584051),31.0892981,29.9584051,Islam,Sunni Islam,Unknown
+5314628360,3100,christian,Virgin Mary's Church / Massarra,POINT (31.2433125 30.0732591),31.2433125,30.0732591,Christianity,Christianity,Church
+5314819479,3301,muslim_sunni,Youssef El Sahaby Mosque,POINT (31.3470002 30.1113891),31.3470002,30.1113891,Islam,Sunni Islam,Mosque
+5317142837,3100,christian,Virgin Mary Church,POINT (31.2009451 30.0335065),31.2009451,30.0335065,Christianity,Christianity,Church
+5354566521,3300,muslim,,POINT (29.9639571 31.2351669),29.9639571,31.2351669,Islam,Sunni Islam,Unknown
+5416940936,3300,muslim,مسجد الرحمه,POINT (30.9033417 31.1386264),30.9033417,31.1386264,Islam,Sunni Islam,Mosque
+5416941007,3300,muslim,الجامع الكبير,POINT (30.901283 31.1407595),30.901283,31.1407595,Islam,Sunni Islam,Unknown
+5416941013,3300,muslim,مسجد الشراكي,POINT (30.8999402 31.141935),30.8999402,31.141935,Islam,Sunni Islam,Mosque
+5416941025,3300,muslim,مسجد المزينين,POINT (30.8985722 31.1432957),30.8985722,31.1432957,Islam,Sunni Islam,Mosque
+5416941027,3300,muslim,مسجد الطرابية,POINT (30.899259 31.1396226),30.899259,31.1396226,Islam,Sunni Islam,Mosque
+5420143273,3100,christian,كنيسة القديس الانبا شنوده,POINT (31.844378 26.3685757),31.844378,26.3685757,Christianity,Christianity,Church
+5420166054,3301,muslim_sunni,مسجد ال رمضان بندار الشرقيه,POINT (31.8463054 26.3679796),31.8463054,26.3679796,Islam,Sunni Islam,Mosque
+5427074909,3300,muslim,,POINT (34.8953145 25.0728545),34.8953145,25.0728545,Islam,Sunni Islam,Unknown
+5475422270,3106,christian_orthodox,كنيسة رئيس الملائكة الجليل ميخائيل,POINT (31.0816582 29.084417),31.0816582,29.084417,Christianity,Eastern Orthodox,Church
+5510611423,3100,christian,كاتدرائية مار يوسف المارونية,POINT (31.2600086 30.0649415),31.2600086,30.0649415,Christianity,Christianity,Cathedral
+5525541821,3301,muslim_sunni,مسجد جنينة,POINT (29.8843868 31.1707507),29.8843868,31.1707507,Islam,Sunni Islam,Mosque
+5551556092,3300,muslim,,POINT (31.8200789 31.5028342),31.8200789,31.5028342,Islam,Sunni Islam,Unknown
+5551667438,3300,muslim,مسجد الجربي,POINT (31.8256137 31.4923365),31.8256137,31.4923365,Islam,Sunni Islam,Mosque
+5551667445,3300,muslim,عباد الرحمن,POINT (31.8175984 31.5033357),31.8175984,31.5033357,Islam,Sunni Islam,Unknown
+5551676104,3100,christian,Blessed Virgin Mary,POINT (31.8346011 31.5164763),31.8346011,31.5164763,Christianity,Christianity,Unknown
+5583212945,3300,muslim,,POINT (30.8041416 31.3468508),30.8041416,31.3468508,Islam,Sunni Islam,Unknown
+5587465631,3100,christian,,POINT (31.3983592 31.0541695),31.3983592,31.0541695,Christianity,Christianity,Unknown
+5587465649,3300,muslim,,POINT (31.3838523 31.039785),31.3838523,31.039785,Islam,Sunni Islam,Unknown
+5593538218,3300,muslim,مجمع الايمان,POINT (31.4590304 30.8768228),31.4590304,30.8768228,Islam,Sunni Islam,Unknown
+5598860865,3300,muslim,Bazat mosque,POINT (31.3749777 31.0505132),31.3749777,31.0505132,Islam,Sunni Islam,Mosque
+5608866177,3301,muslim_sunni,Mohsen Mosque,POINT (30.9675231 29.2089138),30.9675231,29.2089138,Islam,Sunni Islam,Mosque
+5608866195,3301,muslim_sunni,Mostafa Mosque,POINT (30.9672103 29.2071797),30.9672103,29.2071797,Islam,Sunni Islam,Mosque
+5627143413,3300,muslim,,POINT (33.0258253 24.4854727),33.0258253,24.4854727,Islam,Sunni Islam,Unknown
+5627143752,3300,muslim,,POINT (33.0226084 24.4787515),33.0226084,24.4787515,Islam,Sunni Islam,Unknown
+5627575370,3300,muslim,,POINT (32.8874945 24.4831573),32.8874945,24.4831573,Islam,Sunni Islam,Unknown
+5627575490,3300,muslim,,POINT (32.8845536 24.4812257),32.8845536,24.4812257,Islam,Sunni Islam,Unknown
+5627575576,3300,muslim,,POINT (32.8867177 24.4795708),32.8867177,24.4795708,Islam,Sunni Islam,Unknown
+5627607172,3300,muslim,,POINT (32.8827934 24.499294),32.8827934,24.499294,Islam,Sunni Islam,Unknown
+5628599366,3300,muslim,,POINT (32.9572583 24.4533955),32.9572583,24.4533955,Islam,Sunni Islam,Unknown
+5628599392,3300,muslim,,POINT (32.9826053 24.4284727),32.9826053,24.4284727,Islam,Sunni Islam,Unknown
+5628986104,3300,muslim,,POINT (32.8754856 24.9744086),32.8754856,24.9744086,Islam,Sunni Islam,Unknown
+5629000860,3300,muslim,,POINT (32.9862052 24.4635078),32.9862052,24.4635078,Islam,Sunni Islam,Unknown
+5629000868,3300,muslim,,POINT (32.9463592 24.4770631),32.9463592,24.4770631,Islam,Sunni Islam,Unknown
+5629439942,3300,muslim,,POINT (32.9153802 24.450563),32.9153802,24.450563,Islam,Sunni Islam,Unknown
+5629439943,3300,muslim,,POINT (32.8967141 24.4580906),32.8967141,24.4580906,Islam,Sunni Islam,Unknown
+5629439944,3300,muslim,,POINT (32.878195 24.4441481),32.878195,24.4441481,Islam,Sunni Islam,Unknown
+5629475770,3300,muslim,,POINT (32.8805289 24.4448725),32.8805289,24.4448725,Islam,Sunni Islam,Unknown
+5629475781,3300,muslim,,POINT (32.88022 24.4402863),32.88022,24.4402863,Islam,Sunni Islam,Unknown
+5646171366,3300,muslim,,POINT (32.8527632 24.2052696),32.8527632,24.2052696,Islam,Sunni Islam,Unknown
+5747893348,3300,muslim,مسجد الكردي,POINT (30.8176034 31.0772397),30.8176034,31.0772397,Islam,Sunni Islam,Mosque
+5751958921,3300,muslim,مسجد رياض الصالحين,POINT (30.0001266 31.2407374),30.0001266,31.2407374,Islam,Sunni Islam,Mosque
+5751961723,3301,muslim_sunni,مسجد فجر الإسلام,POINT (30.002934 31.2428682),30.002934,31.2428682,Islam,Sunni Islam,Mosque
+5844672086,3300,muslim,مسجد الفردوس,POINT (30.0028806 31.2368507),30.0028806,31.2368507,Islam,Sunni Islam,Mosque
+5844698787,3300,muslim,مسجد نور الإسلام,POINT (30.0053512 31.2384537),30.0053512,31.2384537,Islam,Sunni Islam,Mosque
+5866410993,3300,muslim,مسجد السيوف الكبير,POINT (29.993233 31.2399261),29.993233,31.2399261,Islam,Sunni Islam,Mosque
+5902474985,3300,muslim,مسجد خاتم المرسلين,POINT (29.9998391 31.2430879),29.9998391,31.2430879,Islam,Sunni Islam,Mosque
+5965561186,3300,muslim,مسجد القباني,POINT (29.9622202 31.2332096),29.9622202,31.2332096,Islam,Sunni Islam,Mosque
+5971255523,3300,muslim,مسجد الفتح,POINT (30.0010325 31.2418894),30.0010325,31.2418894,Islam,Sunni Islam,Mosque
+5971876527,3300,muslim,,POINT (29.9892366 31.2427907),29.9892366,31.2427907,Islam,Sunni Islam,Unknown
+5976468132,3100,christian,كنيسة العذراء والبابا كرولوس,POINT (31.2438382 30.0987292),31.2438382,30.0987292,Christianity,Christianity,Church
+5982203168,3300,muslim,,POINT (32.8992327 24.1186038),32.8992327,24.1186038,Islam,Sunni Islam,Unknown
+5995096973,3300,muslim,المسجد الجامع الكبير بالسرايا,POINT (31.4336541 30.466238),31.4336541,30.466238,Islam,Sunni Islam,Unknown
+5997873078,3300,muslim,,POINT (31.431324 30.4670149),31.431324,30.4670149,Islam,Sunni Islam,Unknown
+5997906980,3300,muslim,,POINT (31.435229 30.4672872),31.435229,30.4672872,Islam,Sunni Islam,Unknown
+5997908715,3300,muslim,,POINT (31.440021 30.4667381),31.440021,30.4667381,Islam,Sunni Islam,Unknown
+5997966627,3300,muslim,,POINT (31.4358332 30.4746521),31.4358332,30.4746521,Islam,Sunni Islam,Unknown
+5997967485,3300,muslim,,POINT (31.4301407 30.4682032),31.4301407,30.4682032,Islam,Sunni Islam,Unknown
+5997968074,3300,muslim,,POINT (31.432457 30.4702358),31.432457,30.4702358,Islam,Sunni Islam,Unknown
+6001713409,3300,muslim,El-Moamen Al-Mohaimen,POINT (31.3744228 30.0581587),31.3744228,30.0581587,Islam,Sunni Islam,Unknown
+6008183686,3100,christian,كنيسة العذراء مريم بالمعادي,POINT (31.2560628 29.952406),31.2560628,29.952406,Christianity,Christianity,Church
+6010701289,3300,muslim,مسجد التوحيد,POINT (30.001746 31.24153),30.001746,31.24153,Islam,Sunni Islam,Mosque
+6020673785,3300,muslim,مسجد الصفا والمروة,POINT (30.0023853 31.2415133),30.0023853,31.2415133,Islam,Sunni Islam,Mosque
+6039552386,3301,muslim_sunni,مسجد الفرقان,POINT (29.9971917 31.2389818),29.9971917,31.2389818,Islam,Sunni Islam,Mosque
+6044959924,3300,muslim,,POINT (31.0451837 29.9490854),31.0451837,29.9490854,Islam,Sunni Islam,Unknown
+6044959928,3300,muslim,,POINT (31.0532418 29.9448261),31.0532418,29.9448261,Islam,Sunni Islam,Unknown
+6045165640,3300,muslim,,POINT (31.0336875 29.9848117),31.0336875,29.9848117,Islam,Sunni Islam,Unknown
+6045239392,3300,muslim,,POINT (31.0118439 30.0123604),31.0118439,30.0123604,Islam,Sunni Islam,Unknown
+6045239670,3300,muslim,,POINT (31.0161018 30.0194177),31.0161018,30.0194177,Islam,Sunni Islam,Unknown
+6045322084,3300,muslim,,POINT (31.0283838 30.0341756),31.0283838,30.0341756,Islam,Sunni Islam,Unknown
+6045322637,3300,muslim,,POINT (31.009278 29.9762615),31.009278,29.9762615,Islam,Sunni Islam,Unknown
+6045381283,3300,muslim,,POINT (30.8885861 29.5497369),30.8885861,29.5497369,Islam,Sunni Islam,Unknown
+6049141033,3300,muslim,,POINT (30.961623 29.1621162),30.961623,29.1621162,Islam,Sunni Islam,Unknown
+6049142173,3300,muslim,,POINT (31.0923416 29.1152339),31.0923416,29.1152339,Islam,Sunni Islam,Unknown
+6052332186,3300,muslim,مسجد العزيز الوهاب,POINT (30.0000148 31.2412863),30.0000148,31.2412863,Islam,Sunni Islam,Mosque
+6052755287,3300,muslim,مسجد الحق,POINT (29.9306309 31.2173839),29.9306309,31.2173839,Islam,Sunni Islam,Mosque
+6052772686,3301,muslim_sunni,مسجد الرحمن,POINT (29.9362767 31.2181495),29.9362767,31.2181495,Islam,Sunni Islam,Mosque
+6056829204,3300,muslim,,POINT (29.9980476 31.2430342),29.9980476,31.2430342,Islam,Sunni Islam,Unknown
+6082000074,3301,muslim_sunni,مسجد مستشفى الشاطبي,POINT (29.9123803 31.2091931),29.9123803,31.2091931,Islam,Sunni Islam,Mosque
+6086389680,3300,muslim,,POINT (31.5314982 30.9333819),31.5314982,30.9333819,Islam,Sunni Islam,Unknown
+6086389803,3300,muslim,,POINT (31.5258881 30.945153),31.5258881,30.945153,Islam,Sunni Islam,Unknown
+6086390135,3300,muslim,,POINT (31.5567362 30.9962796),31.5567362,30.9962796,Islam,Sunni Islam,Unknown
+6086489572,3300,muslim,,POINT (31.5010404 30.8556746),31.5010404,30.8556746,Islam,Sunni Islam,Unknown
+6086536903,3300,muslim,,POINT (32.4270524 31.0465004),32.4270524,31.0465004,Islam,Sunni Islam,Unknown
+6086536905,3300,muslim,,POINT (32.4799526 31.0360224),32.4799526,31.0360224,Islam,Sunni Islam,Unknown
+6086536910,3300,muslim,,POINT (32.3743191 31.0456229),32.3743191,31.0456229,Islam,Sunni Islam,Unknown
+6087025188,3300,muslim,مسجد علي بن أبي طالب,POINT (29.9813961 31.2495288),29.9813961,31.2495288,Islam,Sunni Islam,Mosque
+6087059485,3300,muslim,مسجد الشهداء,POINT (30.0017805 31.2371289),30.0017805,31.2371289,Islam,Sunni Islam,Mosque
+6089467327,3300,muslim,,POINT (29.984681 31.2552004),29.984681,31.2552004,Islam,Sunni Islam,Unknown
+6090044391,3301,muslim_sunni,,POINT (29.9133939 31.2081547),29.9133939,31.2081547,Islam,Sunni Islam,Unknown
+6095347285,3301,muslim_sunni,مسجد سليمان محمود,POINT (29.9382666 31.2192537),29.9382666,31.2192537,Islam,Sunni Islam,Mosque
+6110860687,3301,muslim_sunni,مسجد الشهيد عبد المنعم رياض,POINT (29.9281365 31.2152923),29.9281365,31.2152923,Islam,Sunni Islam,Mosque
+6115961593,3300,muslim,مسجد الملك القدوس,POINT (30.002458 31.2381898),30.002458,31.2381898,Islam,Sunni Islam,Mosque
+6115990785,3300,muslim,مسجد الإمام الحسن,POINT (30.0016117 31.2401046),30.0016117,31.2401046,Islam,Sunni Islam,Mosque
+6117591786,3300,muslim,مسجد السلام,POINT (30.003368 31.2409793),30.003368,31.2409793,Islam,Sunni Islam,Mosque
+6121785985,3300,muslim,مسجد الشيخ عبد الحليم,POINT (29.9838768 31.2504514),29.9838768,31.2504514,Islam,Sunni Islam,Mosque
+6143666779,3300,muslim,,POINT (31.5297335 30.9472901),31.5297335,30.9472901,Islam,Sunni Islam,Unknown
+6143684531,3300,muslim,,POINT (31.5293741 30.9406148),31.5293741,30.9406148,Islam,Sunni Islam,Unknown
+6143684538,3300,muslim,,POINT (31.5302994 30.9393599),31.5302994,30.9393599,Islam,Sunni Islam,Unknown
+6146115185,3301,muslim_sunni,مسجد الملتزم,POINT (29.9712247 31.2430534),29.9712247,31.2430534,Islam,Sunni Islam,Mosque
+6152071785,3300,muslim,مسجد بلال بن رباح,POINT (29.9995067 31.2385507),29.9995067,31.2385507,Islam,Sunni Islam,Mosque
+6172915086,3301,muslim_sunni,مسجد خالد بن الوليد,POINT (30.0008152 31.2372882),30.0008152,31.2372882,Islam,Sunni Islam,Mosque
+6173008286,3301,muslim_sunni,مسجد بلال بن رباح,POINT (30.0015713 31.2378207),30.0015713,31.2378207,Islam,Sunni Islam,Mosque
+6176575482,3100,christian,Church of Archangle Michael,POINT (31.3733763 30.1002739),31.3733763,30.1002739,Christianity,Christianity,Church
+6182222499,3100,christian,Gebel al Teir,POINT (30.747868 28.2804732),30.747868,28.2804732,Christianity,Christianity,Unknown
+6182222717,3100,christian,Gebel al-Teir,POINT (30.7487025 28.2783204),30.7487025,28.2783204,Christianity,Christianity,Unknown
+6185862030,3300,muslim,Misr Lel Tameer,POINT (31.3803328 30.1086462),31.3803328,30.1086462,Islam,Sunni Islam,Unknown
+6205166186,3300,muslim,مسجد رب يحيى,POINT (29.9959994 31.2405654),29.9959994,31.2405654,Islam,Sunni Islam,Mosque
+6249724824,3300,muslim,مسجد علي بن أبي طالب,POINT (30.0027217 31.2412218),30.0027217,31.2412218,Islam,Sunni Islam,Mosque
+6249772189,3300,muslim,مسجد التوحيد,POINT (30.0010758 31.2407104),30.0010758,31.2407104,Islam,Sunni Islam,Mosque
+6252259386,3300,muslim,مسجد الصحابة,POINT (30.003614 31.2437133),30.003614,31.2437133,Islam,Sunni Islam,Mosque
+6252259387,3300,muslim,مسجد المتوكلين على الله,POINT (30.0030107 31.2444079),30.0030107,31.2444079,Islam,Sunni Islam,Mosque
+6252262485,3300,muslim,مسجد الإمام أحمد بن حنبل,POINT (30.0039463 31.2443294),30.0039463,31.2443294,Islam,Sunni Islam,Mosque
+6257516657,3301,muslim_sunni,مسجد المدينة المنورة,POINT (29.9999466 31.2397765),29.9999466,31.2397765,Islam,Sunni Islam,Mosque
+6258415786,3300,muslim,مسجد الواحد القهار,POINT (29.9960433 31.2399356),29.9960433,31.2399356,Islam,Sunni Islam,Mosque
+6258426686,3300,muslim,مسجد الرحمن,POINT (30.0007175 31.2426659),30.0007175,31.2426659,Islam,Sunni Islam,Mosque
+6258426785,3300,muslim,مسجد عباد الرحمن,POINT (30.0002217 31.2425724),30.0002217,31.2425724,Islam,Sunni Islam,Mosque
+6259951159,3300,muslim,مسجد الرحمن الرحيم,POINT (30.001361 31.2424368),30.001361,31.2424368,Islam,Sunni Islam,Mosque
+6262104974,3300,muslim,Masjid Riyad Aljannah | مسجد رياض الجنة,POINT (30.8101158 28.0961398),30.8101158,28.0961398,Islam,Sunni Islam,Unknown
+6262104975,3300,muslim,Masjid Alwahd Alahd,POINT (30.8073532 28.0921693),30.8073532,28.0921693,Islam,Sunni Islam,Unknown
+6266057087,3300,muslim,مسجد نور الإسلام,POINT (29.9934707 31.2381033),29.9934707,31.2381033,Islam,Sunni Islam,Mosque
+6274385813,3300,muslim,مسجد الفردوس,POINT (30.0014235 31.2394844),30.0014235,31.2394844,Islam,Sunni Islam,Mosque
+6277537962,3300,muslim,,POINT (31.5835447 30.3983864),31.5835447,30.3983864,Islam,Sunni Islam,Unknown
+6281952528,3300,muslim,,POINT (30.7108831 29.4635354),30.7108831,29.4635354,Islam,Sunni Islam,Unknown
+6281953344,3300,muslim,,POINT (30.6632923 29.4149779),30.6632923,29.4149779,Islam,Sunni Islam,Unknown
+6281953570,3300,muslim,,POINT (30.6671159 29.4289471),30.6671159,29.4289471,Islam,Sunni Islam,Unknown
+6281996760,3300,muslim,,POINT (30.440609 29.3506641),30.440609,29.3506641,Islam,Sunni Islam,Unknown
+6297914941,3300,muslim,,POINT (32.4737846 29.9617013),32.4737846,29.9617013,Islam,Sunni Islam,Unknown
+6297914960,3300,muslim,,POINT (32.4730853 29.9570058),32.4730853,29.9570058,Islam,Sunni Islam,Unknown
+6318356087,3300,muslim,مسجد الإسراء والمعراج,POINT (30.0005073 31.2408765),30.0005073,31.2408765,Islam,Sunni Islam,Mosque
+6319468752,3300,muslim,مسجد العطارين,POINT (29.8980155 31.194906),29.8980155,31.194906,Islam,Sunni Islam,Mosque
+6335609187,3300,muslim,مسجد الرحمن,POINT (30.0013112 31.2380058),30.0013112,31.2380058,Islam,Sunni Islam,Mosque
+6343485985,3300,muslim,مسجد النبي دانيال,POINT (29.9024027 31.1945316),29.9024027,31.1945316,Islam,Sunni Islam,Mosque
+6347592787,3300,muslim,مسجد عباد الرحمن,POINT (30.0027352 31.2360155),30.0027352,31.2360155,Islam,Sunni Islam,Mosque
+6347592789,3300,muslim,مسجد الرحمن,POINT (30.0002618 31.2411152),30.0002618,31.2411152,Islam,Sunni Islam,Mosque
+6347592791,3300,muslim,مسجد الصحابة,POINT (30.0010431 31.2387368),30.0010431,31.2387368,Islam,Sunni Islam,Mosque
+6354465990,3300,muslim,مسجد عباد الرحمن,POINT (30.0034904 31.2370563),30.0034904,31.2370563,Islam,Sunni Islam,Mosque
+6354480886,3300,muslim,مسجد الرزاق,POINT (30.0024274 31.2411664),30.0024274,31.2411664,Islam,Sunni Islam,Mosque
+6371119887,3300,muslim,مسجد أنس بن مالك,POINT (30.0027971 31.2432651),30.0027971,31.2432651,Islam,Sunni Islam,Mosque
+6372846585,3300,muslim,مسجد الفتح,POINT (30.0045473 31.2431306),30.0045473,31.2431306,Islam,Sunni Islam,Mosque
+6373576341,3300,muslim,مسجد البساينة,POINT (31.688723 30.7815231),31.688723,30.7815231,Islam,Sunni Islam,Mosque
+6373576342,3300,muslim,مسجد عبدالمقصود,POINT (31.6905915 30.7827014),31.6905915,30.7827014,Islam,Sunni Islam,Mosque
+6373576344,3300,muslim,المسجد الشرقي,POINT (31.6914824 30.7831589),31.6914824,30.7831589,Islam,Sunni Islam,Unknown
+6373599157,3300,muslim,مسجد العيايدة,POINT (31.6892744 30.7840809),31.6892744,30.7840809,Islam,Sunni Islam,Mosque
+6375512899,3300,muslim,,POINT (30.8963212 27.727189),30.8963212,27.727189,Islam,Sunni Islam,Unknown
+6386028075,3300,muslim,,POINT (33.9398566 26.7386779),33.9398566,26.7386779,Islam,Sunni Islam,Unknown
+6386028078,3300,muslim,,POINT (33.9378647 26.7418306),33.9378647,26.7418306,Islam,Sunni Islam,Unknown
+6388831247,3301,muslim_sunni,مسجد أمنا خديجة,POINT (31.4462158 30.0608973),31.4462158,30.0608973,Islam,Sunni Islam,Mosque
+6396487887,3300,muslim,مسجد علي بن أبي طالب,POINT (30.0037599 31.242477),30.0037599,31.242477,Islam,Sunni Islam,Mosque
+6396501286,3300,muslim,مسجد شعراوي,POINT (29.9749374 31.2465627),29.9749374,31.2465627,Islam,Sunni Islam,Mosque
+6396501287,3300,muslim,جامع زقزوق,POINT (29.9999166 31.2336864),29.9999166,31.2336864,Islam,Sunni Islam,Mosque
+6425890987,3300,muslim,مسجد نور الدين,POINT (30.0013813 31.2430787),30.0013813,31.2430787,Islam,Sunni Islam,Mosque
+6433934799,3300,muslim,مسجد الرحمن,POINT (30.0014379 31.2398932),30.0014379,31.2398932,Islam,Sunni Islam,Mosque
+6433939967,3300,muslim,مسجد العزيز الغفار,POINT (29.979919 31.2449425),29.979919,31.2449425,Islam,Sunni Islam,Mosque
+6464342085,3300,muslim,مسجد الشوربجي,POINT (29.9661075 31.2337547),29.9661075,31.2337547,Islam,Sunni Islam,Mosque
+6498475885,3300,muslim,مسجد المنان,POINT (30.0035395 31.23961),30.0035395,31.23961,Islam,Sunni Islam,Mosque
+6536748462,3300,muslim,,POINT (30.729391 28.1238155),30.729391,28.1238155,Islam,Sunni Islam,Unknown
+6568600106,3100,christian,Roman Catholic Church,POINT (32.6426967 25.7022672),32.6426967,25.7022672,Christianity,Christianity,Church
+6579727670,3106,christian_orthodox,كنيسة الانبا بولا,POINT (31.3366771 30.0778725),31.3366771,30.0778725,Christianity,Eastern Orthodox,Church
+6588060400,3102,christian_catholic,Saint Teresa Catholic Church,POINT (32.89907 24.0960704),32.89907,24.0960704,Christianity,Catholic,Church
+6595710485,3100,christian,الكنيسة الكاثوليكية اليونانية,POINT (29.8925564 31.1960265),29.8925564,31.1960265,Christianity,Christianity,Unknown
+6749821330,3301,muslim_sunni,مسجد عبدالله المصري,POINT (31.1936644 30.1228509),31.1936644,30.1228509,Islam,Sunni Islam,Mosque
+6749821410,3301,muslim_sunni,,POINT (31.1919263 30.1225749),31.1919263,30.1225749,Islam,Sunni Islam,Unknown
+6810153706,3301,muslim_sunni,Al-Mohafaza Ala Al-Quran Al-Kareem,POINT (31.3396636 29.8421612),31.3396636,29.8421612,Islam,Sunni Islam,Unknown
+6835732933,3301,muslim_sunni,مسجد المغفرة,POINT (31.6969423 30.1566132),31.6969423,30.1566132,Islam,Sunni Islam,Mosque
+6843976845,3300,muslim,Masjid AlPasha,POINT (31.2252474 30.0211054),31.2252474,30.0211054,Islam,Sunni Islam,Unknown
+6844034463,3300,muslim,مسجد علي كامل سعودي,POINT (31.2237424 30.0180763),31.2237424,30.0180763,Islam,Sunni Islam,Mosque
+6865497251,3300,muslim,مسجد شهداء بدر,POINT (31.714021 30.1373557),31.714021,30.1373557,Islam,Sunni Islam,Mosque
+6899520586,3300,muslim,مسجد النور الذاتى,POINT (31.3203346 30.1169802),31.3203346,30.1169802,Islam,Sunni Islam,Mosque
+6935686637,3300,muslim,Naasir Mosque,POINT (31.1859592 27.1831977),31.1859592,27.1831977,Islam,Sunni Islam,Mosque
+6935686639,3300,muslim,جامع عمر مكرم,POINT (31.1783639 27.1881419),31.1783639,27.1881419,Islam,Sunni Islam,Mosque
+6943357585,3300,muslim,مسجد,POINT (29.9828451 31.2397668),29.9828451,31.2397668,Islam,Sunni Islam,Mosque
+6982945485,3301,muslim_sunni,مسجد أبو عمر,POINT (29.8728798 31.1643316),29.8728798,31.1643316,Islam,Sunni Islam,Mosque
+7000704420,3300,muslim,مسجد الخزان,POINT (31.0949576 29.9554439),31.0949576,29.9554439,Islam,Sunni Islam,Mosque
+7022341284,3301,muslim_sunni,Alsideek mosque portsaid - مسجد الصديق بورسعيد,POINT (32.2691972 31.2678486),32.2691972,31.2678486,Islam,Sunni Islam,Mosque
+7069791343,3301,muslim_sunni,مسجد آل ضرغام,POINT (31.4803469 30.2448319),31.4803469,30.2448319,Islam,Sunni Islam,Mosque
+7114074129,3300,muslim,,POINT (34.2545948 26.1127793),34.2545948,26.1127793,Islam,Sunni Islam,Unknown
+7179248086,3100,christian,Saint Theresa Church,POINT (32.3074523 31.2673025),32.3074523,31.2673025,Christianity,Christianity,Church
+7194773703,3300,muslim,Abo El Saad,POINT (31.2663933 29.9002521),31.2663933,29.9002521,Islam,Sunni Islam,Unknown
+7218320815,3301,muslim_sunni,The Four Scholars Mosque,POINT (31.4470795 30.0680471),31.4470795,30.0680471,Islam,Sunni Islam,Mosque
+7232726816,3301,muslim_sunni,مسجد النور,POINT (29.7861051 31.1177769),29.7861051,31.1177769,Islam,Sunni Islam,Mosque
+7243445904,3301,muslim_sunni,Mosque Of Al Maraa Fatima Shaqra,POINT (31.2547068 30.0434733),31.2547068,30.0434733,Islam,Sunni Islam,Mosque
+7297675220,3301,muslim_sunni,المسجد الكبير,POINT (31.5531357 30.6165784),31.5531357,30.6165784,Islam,Sunni Islam,Unknown
+7464934913,3106,christian_orthodox,كنيسة السيدة العذراء,POINT (31.0068003 30.5526623),31.0068003,30.5526623,Christianity,Eastern Orthodox,Church
+7650494803,3300,muslim,,POINT (31.6628334 29.9731168),31.6628334,29.9731168,Islam,Sunni Islam,Unknown
+7650494804,3300,muslim,,POINT (31.6638205 29.9707932),31.6638205,29.9707932,Islam,Sunni Islam,Unknown
+7650494805,3300,muslim,,POINT (31.6549424 29.9690459),31.6549424,29.9690459,Islam,Sunni Islam,Unknown
+7650494838,3300,muslim,,POINT (31.6599742 29.9706213),31.6599742,29.9706213,Islam,Sunni Islam,Unknown
+7650494844,3300,muslim,,POINT (31.661841 29.9693155),31.661841,29.9693155,Islam,Sunni Islam,Unknown
+7650494845,3300,muslim,,POINT (31.6637668 29.9680003),31.6637668,29.9680003,Islam,Sunni Islam,Unknown
+7650639916,3300,muslim,,POINT (31.6651488 29.974182),31.6651488,29.974182,Islam,Sunni Islam,Unknown
+7650639917,3300,muslim,,POINT (31.6667455 29.9730718),31.6667455,29.9730718,Islam,Sunni Islam,Unknown
+7650639926,3300,muslim,,POINT (31.6634883 29.9752627),31.6634883,29.9752627,Islam,Sunni Islam,Unknown
+7650639929,3300,muslim,,POINT (31.6611721 29.9768523),31.6611721,29.9768523,Islam,Sunni Islam,Unknown
+7650639930,3300,muslim,,POINT (31.6599288 29.9777374),31.6599288,29.9777374,Islam,Sunni Islam,Unknown
+7650642354,3300,muslim,,POINT (31.660044 29.9664999),31.660044,29.9664999,Islam,Sunni Islam,Unknown
+7650703287,3300,muslim,,POINT (31.655877 30.0349189),31.655877,30.0349189,Islam,Sunni Islam,Unknown
+7661483455,3300,muslim,,POINT (31.9709749 30.1000554),31.9709749,30.1000554,Islam,Sunni Islam,Unknown
+7872944430,3300,muslim,Neibourhood 15 Mosque,POINT (31.7195031 30.2868065),31.7195031,30.2868065,Islam,Sunni Islam,Mosque
+7968247692,3301,muslim_sunni,جامع عمر بن الخطاب,POINT (31.1918508 30.124402),31.1918508,30.124402,Islam,Sunni Islam,Mosque
+8122200186,3300,muslim,جامع الزاوية,POINT (30.8661838 29.3649781),30.8661838,29.3649781,Islam,Sunni Islam,Mosque
+8122200194,3300,muslim,جامع فاطمة الزهراء,POINT (30.8649701 29.3647243),30.8649701,29.3647243,Islam,Sunni Islam,Mosque
+8122200195,3300,muslim,مسجد أل- حمدان,POINT (30.8643948 29.3663861),30.8643948,29.3663861,Islam,Sunni Islam,Mosque
+8167880810,3300,muslim,مسجد الدعوة,POINT (31.7414412 30.328812),31.7414412,30.328812,Islam,Sunni Islam,Mosque
+8200830231,3300,muslim,مسجد الايمان,POINT (30.8403061 31.0102298),30.8403061,31.0102298,Islam,Sunni Islam,Mosque
+8200830232,3300,muslim,الجامع الكبير,POINT (30.8403113 31.0497565),30.8403113,31.0497565,Islam,Sunni Islam,Unknown
+8200830234,3300,muslim,مسجد الشهيد الغنامي,POINT (30.842336 31.0100713),30.842336,31.0100713,Islam,Sunni Islam,Mosque
+8200830235,3300,muslim,الزمالك,POINT (30.8408904 31.0492075),30.8408904,31.0492075,Islam,Sunni Islam,Unknown
+8200830242,3300,muslim,,POINT (30.8463626 31.0226708),30.8463626,31.0226708,Islam,Sunni Islam,Unknown
+8200830243,3300,muslim,,POINT (30.8467893 31.0193955),30.8467893,31.0193955,Islam,Sunni Islam,Unknown
+8200830245,3300,muslim,عباد الرحمن,POINT (30.843458 31.0184424),30.843458,31.0184424,Islam,Sunni Islam,Unknown
+8200830247,3300,muslim,,POINT (30.8407386 31.0477546),30.8407386,31.0477546,Islam,Sunni Islam,Unknown
+8200830250,3300,muslim,عتمان,POINT (30.8405256 31.0122434),30.8405256,31.0122434,Islam,Sunni Islam,Unknown
+8200839416,3300,muslim,مسجد الشافعي,POINT (30.8479381 31.0469554),30.8479381,31.0469554,Islam,Sunni Islam,Mosque
+8201072620,3300,muslim,,POINT (30.83721 31.0497425),30.83721,31.0497425,Islam,Sunni Islam,Unknown
+8202191843,3300,muslim,الرحمة,POINT (30.8423432 31.0079111),30.8423432,31.0079111,Islam,Sunni Islam,Unknown
+8218005223,3300,muslim,مسجد الجامعة,POINT (31.099853 29.0821552),31.099853,29.0821552,Islam,Sunni Islam,Mosque
+8269386026,3106,christian_orthodox,كنيسة الشهيد العظيم مارجرجس,POINT (31.3504636 30.0871934),31.3504636,30.0871934,Christianity,Eastern Orthodox,Church
+8279112361,3103,christian_evangelical,الكنيسه الانجيليه بالناصريه مركز الفتح,POINT (31.1962358 27.205994),31.1962358,27.205994,Christianity,Evangelical,Unknown
+8373373986,3300,muslim,,POINT (31.6011114 29.9351588),31.6011114,29.9351588,Islam,Sunni Islam,Unknown
+8385417337,3301,muslim_sunni,مسجد المنشية الجديدة,POINT (31.1882088 31.5044042),31.1882088,31.5044042,Islam,Sunni Islam,Mosque
+8411329878,3106,christian_orthodox,كنيسة الشهيد العظيم مارجرجس,POINT (31.2989035 30.0887065),31.2989035,30.0887065,Christianity,Eastern Orthodox,Church
+8412329737,3102,christian_catholic,كنيسة القديس يوسف النجار,POINT (31.3092796 30.1004652),31.3092796,30.1004652,Christianity,Catholic,Church
+8422419806,3106,christian_orthodox,كنيسة دير الملاك البحرى,POINT (31.2743881 30.0783042),31.2743881,30.0783042,Christianity,Eastern Orthodox,Church
+8442542967,3301,muslim_sunni,,POINT (31.8463021 26.3248306),31.8463021,26.3248306,Islam,Sunni Islam,Unknown
+8449654457,3300,muslim,مسجد مالك الملك,POINT (31.742785 30.3321573),31.742785,30.3321573,Islam,Sunni Islam,Mosque
+8460908492,3301,muslim_sunni,جامع أبو جلال الكبير,POINT (31.5622998 31.2842489),31.5622998,31.2842489,Islam,Sunni Islam,Mosque
+8461742826,3100,christian,كنيسة مار جرجس منشية الصدر,POINT (31.2871476 30.0821706),31.2871476,30.0821706,Christianity,Christianity,Church
+8486516958,3300,muslim,مسجد هندسة,POINT (31.4827302 30.5860133),31.4827302,30.5860133,Islam,Sunni Islam,Mosque
+8494104864,3106,christian_orthodox,كنيسة السيدة العذراء والقديس يوحنا الحبيب بجناكليس,POINT (29.9726165 31.2445533),29.9726165,31.2445533,Christianity,Eastern Orthodox,Church
+8518988480,3300,muslim,الرسالة,POINT (30.842704 29.3073909),30.842704,29.3073909,Islam,Sunni Islam,Unknown
+8549600961,3100,christian,كنيسه مارمرقس الأرثوذكسية الأندلس - التجمع,POINT (31.5326799 29.9753459),31.5326799,29.9753459,Christianity,Christianity,Synagogue
+8553739963,3106,christian_orthodox,دار الامير تادرس لرعاية الايتام,POINT (31.3096616 30.100604),31.3096616,30.100604,Christianity,Eastern Orthodox,Unknown
+8720220117,3300,muslim,مسجد الرحمة,POINT (31.218115 30.0387024),31.218115,30.0387024,Islam,Sunni Islam,Mosque
+8745472420,3300,muslim,,POINT (25.5231367 29.2086664),25.5231367,29.2086664,Islam,Sunni Islam,Unknown
+8757560660,3300,muslim,,POINT (31.6672559 31.447074),31.6672559,31.447074,Islam,Sunni Islam,Unknown
+8773654418,3300,muslim,مسجد,POINT (32.8991314 24.0971641),32.8991314,24.0971641,Islam,Sunni Islam,Mosque
+8785096617,3300,muslim,مسجد سيدنا ابي بكر الصديق رضي الله عنه,POINT (29.9956856 31.2698797),29.9956856,31.2698797,Islam,Sunni Islam,Mosque
+8807709668,3300,muslim,مسجد الرحمة,POINT (31.0683756 30.466489),31.0683756,30.466489,Islam,Sunni Islam,Mosque
+8807709669,3300,muslim,مسجد الشيخ السيد سالم,POINT (31.0731509 30.4711321),31.0731509,30.4711321,Islam,Sunni Islam,Mosque
+8807759461,3300,muslim,المسجد البحرى,POINT (31.0686262 30.46994),31.0686262,30.46994,Islam,Sunni Islam,Unknown
+8828173593,3300,muslim,مسجد - محمد عبدلله زايد,POINT (30.8763775 27.3065403),30.8763775,27.3065403,Islam,Sunni Islam,Mosque
+8828173594,3300,muslim,مسجد - قذافي عبدلله زايد,POINT (30.8756909 27.3054821),30.8756909,27.3054821,Islam,Sunni Islam,Mosque
+8856225882,3300,muslim,السيدة زينب,POINT (31.6476186 31.4299642),31.6476186,31.4299642,Islam,Sunni Islam,Unknown
+8909232366,3300,muslim,مسجد الرحمن,POINT (31.6527154 31.4322329),31.6527154,31.4322329,Islam,Sunni Islam,Mosque
+8922929948,3300,muslim,,POINT (31.488628 30.5963419),31.488628,30.5963419,Islam,Sunni Islam,Unknown
+8943613051,3300,muslim,,POINT (30.7986903 28.091584),30.7986903,28.091584,Islam,Sunni Islam,Unknown
+8968409920,3300,muslim,masjid tabarak,POINT (31.3721954 29.8213608),31.3721954,29.8213608,Islam,Sunni Islam,Unknown
+9052296117,3300,muslim,,POINT (31.9380365 30.632682),31.9380365,30.632682,Islam,Sunni Islam,Unknown
+9067801196,3300,muslim,مسجد النور، مقابر البوره,POINT (31.0643926 27.184281),31.0643926,27.184281,Islam,Sunni Islam,Mosque
+9126153163,3300,muslim,,POINT (29.7768657 31.1194255),29.7768657,31.1194255,Islam,Sunni Islam,Unknown
+9186378421,3300,muslim,,POINT (31.4825161 31.2717939),31.4825161,31.2717939,Islam,Sunni Islam,Unknown
+9186378429,3300,muslim,,POINT (31.4714049 31.2767225),31.4714049,31.2767225,Islam,Sunni Islam,Unknown
+9189578207,3300,muslim,,POINT (32.5003564 29.9975537),32.5003564,29.9975537,Islam,Sunni Islam,Unknown
+9189655358,3300,muslim,,POINT (32.4788856 29.9703009),32.4788856,29.9703009,Islam,Sunni Islam,Unknown
+9204512125,3301,muslim_sunni,,POINT (31.4229735 29.9846996),31.4229735,29.9846996,Islam,Sunni Islam,Unknown
+9238945199,3300,muslim,مسجد ابو يونس,POINT (31.3614673 30.3033653),31.3614673,30.3033653,Islam,Sunni Islam,Mosque
+9242995933,3300,muslim,,POINT (32.2537056 30.5620406),32.2537056,30.5620406,Islam,Sunni Islam,Unknown
+9243691594,3100,christian,كنيسة القديس بيشوى طنطا,POINT (30.9895238 30.7905771),30.9895238,30.7905771,Christianity,Christianity,Church
+9247864198,3300,muslim,,POINT (32.2679795 31.1906973),32.2679795,31.1906973,Islam,Sunni Islam,Unknown
+9268356604,3300,muslim,مسجد الرحمن الرحيم,POINT (31.5530589 30.5475362),31.5530589,30.5475362,Islam,Sunni Islam,Mosque
+9301724743,3300,muslim,,POINT (33.7175288 28.2409597),33.7175288,28.2409597,Islam,Sunni Islam,Unknown
+9301724807,3300,muslim,,POINT (33.3581455 28.6869954),33.3581455,28.6869954,Islam,Sunni Islam,Unknown
+9301724810,3300,muslim,,POINT (32.7876262 29.5933841),32.7876262,29.5933841,Islam,Sunni Islam,Unknown
+9301724851,3300,muslim,,POINT (33.1433588 29.1550117),33.1433588,29.1550117,Islam,Sunni Islam,Unknown
+9301724863,3300,muslim,,POINT (33.1392184 29.1570075),33.1392184,29.1570075,Islam,Sunni Islam,Unknown
+9301724923,3300,muslim,,POINT (33.228829 28.8387465),33.228829,28.8387465,Islam,Sunni Islam,Unknown
+9310054943,3300,muslim,,POINT (34.2806462 27.9016412),34.2806462,27.9016412,Islam,Sunni Islam,Unknown
+9315345871,3300,muslim,,POINT (35.4675364 23.9889314),35.4675364,23.9889314,Islam,Sunni Islam,Unknown
+9322125973,3300,muslim,مسجد عباد الرحمن,POINT (31.2437569 30.0552476),31.2437569,30.0552476,Islam,Sunni Islam,Mosque
+9343661300,3300,muslim,مسجد رمضان شحاته,POINT (29.8928963 31.1944269),29.8928963,31.1944269,Islam,Sunni Islam,Mosque
+9345182232,3100,christian,,POINT (29.8925722 31.1937523),29.8925722,31.1937523,Christianity,Christianity,Unknown
+9349213305,3300,muslim,مسجد العارف بالله سيدي مفرح,POINT (29.9115949 31.2001279),29.9115949,31.2001279,Islam,Sunni Islam,Mosque
+9386600219,3300,muslim,,POINT (34.2849935 27.9050179),34.2849935,27.9050179,Islam,Sunni Islam,Unknown
+9407937911,3300,muslim,,POINT (29.908819 31.2047453),29.908819,31.2047453,Islam,Sunni Islam,Unknown
+9411241099,3100,christian,كنيسة القديس جورج,POINT (30.7589841 28.1489466),30.7589841,28.1489466,Christianity,Christianity,Church
+9414721728,3300,muslim,,POINT (29.8969518 31.1960991),29.8969518,31.1960991,Islam,Sunni Islam,Unknown
+9414721731,3300,muslim,,POINT (29.8970614 31.1956026),29.8970614,31.1956026,Islam,Sunni Islam,Unknown
+9427558010,3300,muslim,,POINT (31.7938304 30.1309299),31.7938304,30.1309299,Islam,Sunni Islam,Unknown
+9454528094,3106,christian_orthodox,كنيسة الشهيد العظيم مار جرجس,POINT (31.226525 30.0192756),31.226525,30.0192756,Christianity,Eastern Orthodox,Church
+9540471520,3300,muslim,الصحابة,POINT (32.5036111 29.9888483),32.5036111,29.9888483,Islam,Sunni Islam,Unknown
+9568490186,3300,muslim,مسجد سيدى عبد الرزاق الوفائى,POINT (29.9016504 31.1941983),29.9016504,31.1941983,Islam,Sunni Islam,Mosque
+9569328931,3100,christian,كنسيه الاخلاص,POINT (31.1803797 29.9853502),31.1803797,29.9853502,Christianity,Christianity,Unknown
+9586259954,3300,muslim,مسجد سيف,POINT (31.0056972 30.563203),31.0056972,30.563203,Islam,Sunni Islam,Mosque
+9608325491,3300,muslim,مسجد النور,POINT (29.9891048 31.2641016),29.9891048,31.2641016,Islam,Sunni Islam,Mosque
+9636469703,3300,muslim,المسجد الكبير,POINT (31.2922369 31.1565324),31.2922369,31.1565324,Islam,Sunni Islam,Unknown
+9641316967,3300,muslim,مسجد السلام,POINT (30.8892946 29.3273957),30.8892946,29.3273957,Islam,Sunni Islam,Mosque
+9642835960,3300,muslim,مسجد مصطفي كامل رشدي,POINT (31.3281584 30.0840463),31.3281584,30.0840463,Islam,Sunni Islam,Mosque
+9652264055,3300,muslim,مسجد عمر ابن الخطاب,POINT (32.0152563 26.2108705),32.0152563,26.2108705,Islam,Sunni Islam,Mosque
+9694626972,3300,muslim,,POINT (32.7486206 23.9561143),32.7486206,23.9561143,Islam,Sunni Islam,Unknown
+9694627003,3300,muslim,,POINT (32.749333 23.961817),32.749333,23.961817,Islam,Sunni Islam,Unknown
+9694627025,3300,muslim,,POINT (32.7475625 23.9442712),32.7475625,23.9442712,Islam,Sunni Islam,Unknown
+9694627026,3300,muslim,,POINT (32.7480363 23.9502159),32.7480363,23.9502159,Islam,Sunni Islam,Unknown
+9697671163,3300,muslim,,POINT (32.7529976 25.7098739),32.7529976,25.7098739,Islam,Sunni Islam,Unknown
+9737346801,3301,muslim_sunni,مسجد التوحيد,POINT (31.3248112 30.0919207),31.3248112,30.0919207,Islam,Sunni Islam,Mosque
+9739291467,3300,muslim,,POINT (32.6326352 25.7060065),32.6326352,25.7060065,Islam,Sunni Islam,Unknown
+9758193130,3301,muslim_sunni,مسجد أبو الحصين,POINT (31.2560409 29.9702488),31.2560409,29.9702488,Islam,Sunni Islam,Mosque
+9765787349,3300,muslim,مسجد الخليل,POINT (29.896593 31.1973105),29.896593,31.1973105,Islam,Sunni Islam,Mosque
+9787616081,3300,muslim,مسجد متولي عبدالمقصود,POINT (30.8214947 27.9324815),30.8214947,27.9324815,Islam,Sunni Islam,Mosque
+9787616094,3102,christian_catholic,الكنيسة الكاثوليكية,POINT (30.8205016 27.9327675),30.8205016,27.9327675,Christianity,Catholic,Unknown
+9787616095,3100,christian,الكنيسة الانجيلية,POINT (30.8210548 27.9335172),30.8210548,27.9335172,Christianity,Christianity,Unknown
+9822436730,3300,muslim,مسجد المنتصر,POINT (31.2608818 29.9656),31.2608818,29.9656,Islam,Sunni Islam,Mosque
+9822436731,3300,muslim,مسجد سليمان متولي,POINT (31.2250021 30.0229169),31.2250021,30.0229169,Islam,Sunni Islam,Mosque
+9822436732,3300,muslim,مسجد النور,POINT (31.2550074 29.9696266),31.2550074,29.9696266,Islam,Sunni Islam,Mosque
+9830596979,3300,muslim,,POINT (29.8992512 31.1965409),29.8992512,31.1965409,Islam,Sunni Islam,Unknown
+9846727681,3300,muslim,مسجد بر الوالدين,POINT (31.1117902 29.9773658),31.1117902,29.9773658,Islam,Sunni Islam,Mosque
+9855476432,3300,muslim,مسجد الفؤاد,POINT (31.2557692 29.9633478),31.2557692,29.9633478,Islam,Sunni Islam,Mosque
+9862360247,3300,muslim,,POINT (30.8794416 30.8448057),30.8794416,30.8448057,Islam,Sunni Islam,Unknown
+9885252633,3300,muslim,,POINT (31.6262376 30.1822732),31.6262376,30.1822732,Islam,Sunni Islam,Unknown
+9885281429,3300,muslim,,POINT (31.6712438 30.2501287),31.6712438,30.2501287,Islam,Sunni Islam,Unknown
+9892383017,3301,muslim_sunni,مسجد علي بن ابي طالب,POINT (32.6702594 25.1979232),32.6702594,25.1979232,Islam,Sunni Islam,Mosque
+9909718877,3300,muslim,زاوية الحاج حسني,POINT (31.2553358 29.9712113),31.2553358,29.9712113,Islam,Sunni Islam,Unknown
+9918944650,3300,muslim,مسجد التوحيد,POINT (31.2572958 29.9622195),31.2572958,29.9622195,Islam,Sunni Islam,Mosque
+9924588842,3300,muslim,,POINT (31.2892024 30.113808),31.2892024,30.113808,Islam,Sunni Islam,Unknown
+9924600491,3300,muslim,,POINT (31.2978978 30.1253436),31.2978978,30.1253436,Islam,Sunni Islam,Unknown
+9924669567,3300,muslim,,POINT (30.8566536 30.1428417),30.8566536,30.1428417,Islam,Sunni Islam,Unknown
+9924670457,3300,muslim,,POINT (31.0098814 30.1066853),31.0098814,30.1066853,Islam,Sunni Islam,Unknown
+9924719576,3300,muslim,,POINT (30.6712744 30.2530776),30.6712744,30.2530776,Islam,Sunni Islam,Unknown
+9933370717,3301,muslim_sunni,مسجد عزبة الاعصر,POINT (31.6343026 30.7014292),31.6343026,30.7014292,Islam,Sunni Islam,Mosque
+9938277547,3300,muslim,,POINT (29.9072326 31.2079371),29.9072326,31.2079371,Islam,Sunni Islam,Unknown
+9938751587,3300,muslim,,POINT (32.3486171 30.5689138),32.3486171,30.5689138,Islam,Sunni Islam,Unknown
+9938752119,3300,muslim,,POINT (32.3471118 30.5992212),32.3471118,30.5992212,Islam,Sunni Islam,Unknown
+9942557721,3300,muslim,,POINT (31.2021601 30.0697692),31.2021601,30.0697692,Islam,Sunni Islam,Unknown
+9961250545,3300,muslim,مسجد التوبة,POINT (31.2461309 30.0529536),31.2461309,30.0529536,Islam,Sunni Islam,Mosque
+9962586372,3301,muslim_sunni,مسجد الشيخ عبد العليم,POINT (30.6852018 29.3642198),30.6852018,29.3642198,Islam,Sunni Islam,Mosque
+9962586373,3301,muslim_sunni,مسجد عزام,POINT (30.6825761 29.358144),30.6825761,29.358144,Islam,Sunni Islam,Mosque
+10001432716,3301,muslim_sunni,منزل الحاج عبدالله عبداللا,POINT (31.1217484 30.897359),31.1217484,30.897359,Islam,Sunni Islam,Unknown
+10043432251,3300,muslim,المسجد الكبير,POINT (30.9217179 30.9056757),30.9217179,30.9056757,Islam,Sunni Islam,Unknown
+10082039638,3300,muslim,مسجد المصطفى,POINT (31.3067167 30.2544423),31.3067167,30.2544423,Islam,Sunni Islam,Mosque
+10093518978,3300,muslim,,POINT (31.796838 30.7247097),31.796838,30.7247097,Islam,Sunni Islam,Unknown
+10102867662,3300,muslim,,POINT (29.9315261 31.2119348),29.9315261,31.2119348,Islam,Sunni Islam,Unknown
+10127269451,3300,muslim,مسجد أبو قرع,POINT (31.2546195 30.9579787),31.2546195,30.9579787,Islam,Sunni Islam,Mosque
+10199455925,3300,muslim,,POINT (29.9074899 31.200196),29.9074899,31.200196,Islam,Sunni Islam,Unknown
+10199455928,3300,muslim,مسجد الصحابة,POINT (29.8987389 31.1995518),29.8987389,31.1995518,Islam,Sunni Islam,Mosque
+10223800810,3300,muslim,,POINT (31.2216332 30.0596199),31.2216332,30.0596199,Islam,Sunni Islam,Unknown
+10227859582,3300,muslim,,POINT (31.2460101 30.0563646),31.2460101,30.0563646,Islam,Sunni Islam,Unknown
+10249602642,3300,muslim,مسجد التمليك,POINT (30.0834667 31.1710146),30.0834667,31.1710146,Islam,Sunni Islam,Mosque
+10567943963,3300,muslim,,POINT (31.3765942 30.2892699),31.3765942,30.2892699,Islam,Sunni Islam,Unknown
+10599230069,3300,muslim,,POINT (34.2937435 27.8862908),34.2937435,27.8862908,Islam,Sunni Islam,Unknown
+10599230070,3300,muslim,,POINT (34.2960159 27.8834902),34.2960159,27.8834902,Islam,Sunni Islam,Unknown
+10601458632,3100,christian,Coptic Orthodox Church of St. Mary and St. Mina,POINT (34.3056991 27.8504085),34.3056991,27.8504085,Christianity,Christianity,Church
+10651073721,3300,muslim,مسجد الشعراوى,POINT (32.0084963 31.1744695),32.0084963,31.1744695,Islam,Sunni Islam,Mosque
+10651117381,3300,muslim,مسجد الرحمة,POINT (32.0175288 31.1704814),32.0175288,31.1704814,Islam,Sunni Islam,Mosque
+10651117392,3300,muslim,المسجد الكبير بالعصافرة,POINT (32.0113663 31.1713438),32.0113663,31.1713438,Islam,Sunni Islam,Unknown
+10660489091,3300,muslim,جامع كفر الدوار الكبير,POINT (30.130026 31.1330157),30.130026,31.1330157,Islam,Sunni Islam,Mosque
+10665384807,3100,christian,Chilia Sf Paisie Aghioritul,POINT (33.9806262 28.5557122),33.9806262,28.5557122,Christianity,Christianity,Unknown
+10675831505,3300,muslim,,POINT (31.2614831 30.0569633),31.2614831,30.0569633,Islam,Sunni Islam,Unknown
+10702053133,3300,muslim,,POINT (30.9110417 29.1877184),30.9110417,29.1877184,Islam,Sunni Islam,Unknown
+10737973768,3301,muslim_sunni,,POINT (32.7437114 29.492691),32.7437114,29.492691,Islam,Sunni Islam,Unknown
+10737973780,3301,muslim_sunni,Masjed ElRahma,POINT (32.7149783 29.585426),32.7149783,29.585426,Islam,Sunni Islam,Unknown
+10737990680,3301,muslim_sunni,مسجد حمزة,POINT (32.7217681 29.5939438),32.7217681,29.5939438,Islam,Sunni Islam,Mosque
+10737990681,3301,muslim_sunni,,POINT (32.7217273 29.6002035),32.7217273,29.6002035,Islam,Sunni Islam,Unknown
+10776540297,3100,christian,كنيسة اسحق القبطية الأرثوذكسية,POINT (31.2151202 27.2819874),31.2151202,27.2819874,Christianity,Christianity,Church
+10796679806,3100,christian,كاثدرالية مار مرقس القبطية,POINT (32.3188262 31.2310387),32.3188262,31.2310387,Christianity,Christianity,Unknown
+10840126108,3300,muslim,مسجد الملك القدوس,POINT (31.4689893 30.2275993),31.4689893,30.2275993,Islam,Sunni Islam,Mosque
+10859716581,3300,muslim,,POINT (34.9342853 24.9614556),34.9342853,24.9614556,Islam,Sunni Islam,Unknown
+10862262693,3301,muslim_sunni,مسجد عبد القادر,POINT (31.7920294 31.4390343),31.7920294,31.4390343,Islam,Sunni Islam,Mosque
+10867001998,3106,christian_orthodox,كنيسه السيده العذراء ومار مينا والبابا كيرلس,POINT (31.3522421 30.2024024),31.3522421,30.2024024,Christianity,Eastern Orthodox,Synagogue
+10943568269,3300,muslim,مسجد الاباصيري,POINT (31.1037023 29.0699411),31.1037023,29.0699411,Islam,Sunni Islam,Mosque
+10948508705,3100,christian,,POINT (30.6785818 28.3526945),30.6785818,28.3526945,Christianity,Christianity,Unknown
+11050677164,3300,muslim,المسجد الكبير بقرية دروة,POINT (31.3660997 30.8664859),31.3660997,30.8664859,Islam,Sunni Islam,Unknown
+11055111895,3300,muslim,Taher Al Hamidi Mosque,POINT (32.6561771 25.7237226),32.6561771,25.7237226,Islam,Sunni Islam,Mosque
+11073975705,3300,muslim,,POINT (31.2961768 30.1292016),31.2961768,30.1292016,Islam,Sunni Islam,Unknown
+11073975706,3300,muslim,,POINT (31.2223097 30.1959777),31.2223097,30.1959777,Islam,Sunni Islam,Unknown
+11073975707,3300,muslim,,POINT (31.2190503 30.2161284),31.2190503,30.2161284,Islam,Sunni Islam,Unknown
+11073975708,3300,muslim,,POINT (31.2118752 30.2598827),31.2118752,30.2598827,Islam,Sunni Islam,Unknown
+11073975709,3300,muslim,,POINT (31.1968731 30.3663919),31.1968731,30.3663919,Islam,Sunni Islam,Unknown
+11073975710,3300,muslim,,POINT (31.1938572 30.3730282),31.1938572,30.3730282,Islam,Sunni Islam,Unknown
+11073975711,3300,muslim,,POINT (31.1896475 30.4434391),31.1896475,30.4434391,Islam,Sunni Islam,Unknown
+11073975713,3300,muslim,,POINT (31.1570356 30.5140156),31.1570356,30.5140156,Islam,Sunni Islam,Unknown
+11073975805,3300,muslim,,POINT (31.2828693 30.1318791),31.2828693,30.1318791,Islam,Sunni Islam,Unknown
+11073975807,3300,muslim,,POINT (31.2255879 30.1750444),31.2255879,30.1750444,Islam,Sunni Islam,Unknown
+11073975808,3300,muslim,,POINT (31.2053246 30.2736537),31.2053246,30.2736537,Islam,Sunni Islam,Unknown
+11073975809,3300,muslim,,POINT (31.2081219 30.2907268),31.2081219,30.2907268,Islam,Sunni Islam,Unknown
+11073975810,3300,muslim,,POINT (31.2087611 30.2976358),31.2087611,30.2976358,Islam,Sunni Islam,Unknown
+11073975811,3300,muslim,,POINT (31.2051373 30.3032848),31.2051373,30.3032848,Islam,Sunni Islam,Unknown
+11073975812,3300,muslim,,POINT (31.2043898 30.3079402),31.2043898,30.3079402,Islam,Sunni Islam,Unknown
+11073975813,3300,muslim,,POINT (31.2007644 30.3321921),31.2007644,30.3321921,Islam,Sunni Islam,Unknown
+11073975815,3300,muslim,,POINT (31.1919256 30.385203),31.1919256,30.385203,Islam,Sunni Islam,Unknown
+11073975816,3300,muslim,,POINT (31.1898422 30.4089554),31.1898422,30.4089554,Islam,Sunni Islam,Unknown
+11073975817,3300,muslim,,POINT (31.1961191 30.4525644),31.1961191,30.4525644,Islam,Sunni Islam,Unknown
+11073975818,3300,muslim,,POINT (31.149688 30.5282496),31.149688,30.5282496,Islam,Sunni Islam,Unknown
+11073975819,3300,muslim,,POINT (31.0991872 30.6249637),31.0991872,30.6249637,Islam,Sunni Islam,Unknown
+11073975905,3300,muslim,,POINT (31.2549143 30.1517593),31.2549143,30.1517593,Islam,Sunni Islam,Unknown
+11073976506,3300,muslim,,POINT (31.1898668 30.3977801),31.1898668,30.3977801,Islam,Sunni Islam,Unknown
+11077329010,3300,muslim,,POINT (30.9970933 30.7975791),30.9970933,30.7975791,Islam,Sunni Islam,Unknown
+11079541607,3300,muslim,مسجد أبو غياتي,POINT (31.555653 30.7046413),31.555653,30.7046413,Islam,Sunni Islam,Mosque
+11103480868,3300,muslim,مسجد الرحمن,POINT (31.2489564 31.0627984),31.2489564,31.0627984,Islam,Sunni Islam,Mosque
+11112630988,3300,muslim,,POINT (30.9912146 30.7979445),30.9912146,30.7979445,Islam,Sunni Islam,Unknown
+11215391468,3200,jewish,Meyr Biton Synagogue,POINT (31.2640725 29.9583294),31.2640725,29.9583294,Judaism,Judaism,Synagogue
+11228293259,3301,muslim_sunni,Gardenia Mosque,POINT (31.3951311 30.0613033),31.3951311,30.0613033,Islam,Sunni Islam,Mosque
+11391614273,3300,muslim,,POINT (30.8223319 27.3331368),30.8223319,27.3331368,Islam,Sunni Islam,Unknown
+11391756790,3300,muslim,,POINT (30.8411616 27.3733925),30.8411616,27.3733925,Islam,Sunni Islam,Unknown
+11391757216,3300,muslim,,POINT (30.7953691 27.3998268),30.7953691,27.3998268,Islam,Sunni Islam,Unknown
+11391757217,3300,muslim,,POINT (30.794058 27.4007255),30.794058,27.4007255,Islam,Sunni Islam,Unknown
+11391757396,3300,muslim,,POINT (30.803797 27.3925178),30.803797,27.3925178,Islam,Sunni Islam,Unknown
+11391757399,3300,muslim,,POINT (30.8076297 27.3924297),30.8076297,27.3924297,Islam,Sunni Islam,Unknown
+11391757400,3300,muslim,,POINT (30.8077147 27.3942272),30.8077147,27.3942272,Islam,Sunni Islam,Unknown
+11431919660,3300,muslim,مسجد الحرابوه,POINT (32.5926375 25.6431992),32.5926375,25.6431992,Islam,Sunni Islam,Mosque
+11452160021,3300,muslim,مسجد سيد موسي العامري,POINT (30.8260334 30.8731109),30.8260334,30.8731109,Islam,Sunni Islam,Mosque
+11482480491,3300,muslim,Awlady Mosque,POINT (31.2758051 29.9566656),31.2758051,29.9566656,Islam,Sunni Islam,Mosque
+11500937831,3300,muslim,مسجد إسماعيل منظور,POINT (31.6924185 30.0351458),31.6924185,30.0351458,Islam,Sunni Islam,Mosque
+11516395595,3300,muslim,,POINT (32.8940802 24.0824585),32.8940802,24.0824585,Islam,Sunni Islam,Unknown
+11516395596,3300,muslim,,POINT (32.8945176 24.0882926),32.8945176,24.0882926,Islam,Sunni Islam,Unknown
+11516395597,3100,christian,,POINT (32.8959912 24.0868004),32.8959912,24.0868004,Christianity,Christianity,Unknown
+11516395611,3300,muslim,,POINT (32.8872302 24.0878827),32.8872302,24.0878827,Islam,Sunni Islam,Unknown
+11524728710,3300,muslim,,POINT (31.2768444 29.9613213),31.2768444,29.9613213,Islam,Sunni Islam,Unknown
+11540372576,3300,muslim,Alrahman,POINT (31.6158811 22.3464807),31.6158811,22.3464807,Islam,Sunni Islam,Unknown
+11554135131,3301,muslim_sunni,مسجد الرحمة,POINT (31.4052519 31.0461405),31.4052519,31.0461405,Islam,Sunni Islam,Mosque
+11594278002,3300,muslim,,POINT (31.1881404 30.0324031),31.1881404,30.0324031,Islam,Sunni Islam,Unknown
+11662152578,3300,muslim,,POINT (31.186346 30.0313519),31.186346,30.0313519,Islam,Sunni Islam,Unknown
+11671702752,3300,muslim,مسجد دار مصر,POINT (31.376655 29.8585257),31.376655,29.8585257,Islam,Sunni Islam,Mosque
+11682249327,3300,muslim,,POINT (30.4221731 31.3891906),30.4221731,31.3891906,Islam,Sunni Islam,Unknown
+11682249328,3300,muslim,مسجد منصور قبودان,POINT (30.4213872 31.4013091),30.4213872,31.4013091,Islam,Sunni Islam,Mosque
+11682249330,3300,muslim,مسجد الحد,POINT (30.4226417 31.39145),30.4226417,31.39145,Islam,Sunni Islam,Mosque
+11682249335,3300,muslim,,POINT (30.4215747 31.3988467),30.4215747,31.3988467,Islam,Sunni Islam,Unknown
+11682249340,3300,muslim,مسجد سيدى على الخلعى,POINT (30.4228627 31.399051),30.4228627,31.399051,Islam,Sunni Islam,Mosque
+11682249341,3300,muslim,جامع العباسي,POINT (30.4224672 31.395103),30.4224672,31.395103,Islam,Sunni Islam,Mosque
+11693072809,3300,muslim,مسجد القاضي عبد الباسط,POINT (31.259507 30.052586),31.259507,30.052586,Islam,Sunni Islam,Mosque
+11693072811,3300,muslim,,POINT (31.2607738 30.0511109),31.2607738,30.0511109,Islam,Sunni Islam,Unknown
+11697381108,3106,christian_orthodox,كنيسة الأنبا أنطونيوس - زهراء المعادي,POINT (31.3234309 29.9699363),31.3234309,29.9699363,Christianity,Eastern Orthodox,Church
+11702333374,3300,muslim,,POINT (32.8954706 24.0869474),32.8954706,24.0869474,Islam,Sunni Islam,Unknown
+11703499141,3300,muslim,مسجد السيد باشا أبو علي (مسجد الأوقاف),POINT (31.5329548 30.8574345),31.5329548,30.8574345,Islam,Sunni Islam,Mosque
+11735426215,3300,muslim,Masjid Sidi Gaber,POINT (29.9404225 31.2236874),29.9404225,31.2236874,Islam,Sunni Islam,Unknown
+11735426216,3300,muslim,مسجد التوحيد,POINT (29.896085 31.1996299),29.896085,31.1996299,Islam,Sunni Islam,Mosque
+11741239736,3300,muslim,Abou Bakr El-Sedeek Mosque,POINT (31.3663035 30.6974079),31.3663035,30.6974079,Islam,Sunni Islam,Mosque
+11784654508,3100,christian,كنيسة الشهيد العظيم مارجرجس الروماني بالرحمانية قبلي,POINT (32.2952371 26.0674612),32.2952371,26.0674612,Christianity,Christianity,Church
+11794264734,3300,muslim,مسجد حى الاشجار,POINT (31.0666819 29.9537272),31.0666819,29.9537272,Islam,Sunni Islam,Mosque
+11818225989,3300,muslim,,POINT (30.9231418 30.6066895),30.9231418,30.6066895,Islam,Sunni Islam,Unknown
+11818226058,3300,muslim,,POINT (30.9571225 30.5986423),30.9571225,30.5986423,Islam,Sunni Islam,Unknown
+11818226059,3300,muslim,,POINT (30.9601666 30.5853548),30.9601666,30.5853548,Islam,Sunni Islam,Unknown
+11818226188,3300,muslim,,POINT (30.9413594 30.5459949),30.9413594,30.5459949,Islam,Sunni Islam,Unknown
+11818226264,3300,muslim,,POINT (30.9474453 30.532415),30.9474453,30.532415,Islam,Sunni Islam,Unknown
+11818226306,3300,muslim,,POINT (30.9462817 30.5274101),30.9462817,30.5274101,Islam,Sunni Islam,Unknown
+11892342154,3300,muslim,مسجد الصامت,POINT (30.4210379 31.400131),30.4210379,31.400131,Islam,Sunni Islam,Mosque
+11896004446,3107,christian_protestant,الكنيسة السويسرية,POINT (29.8946089 31.1989451),29.8946089,31.1989451,Christianity,Protestant,Unknown
+11898182017,3301,muslim_sunni,مسجد بلال ابن رباح,POINT (31.068548 30.5988062),31.068548,30.5988062,Islam,Sunni Islam,Mosque
+11898182023,3301,muslim_sunni,,POINT (31.0699814 30.598022),31.0699814,30.598022,Islam,Sunni Islam,Unknown
+11898182024,3301,muslim_sunni,,POINT (31.0708184 30.5993594),31.0708184,30.5993594,Islam,Sunni Islam,Unknown
+11898182025,3301,muslim_sunni,المسجد البحري,POINT (31.0711729 30.5976867),31.0711729,30.5976867,Islam,Sunni Islam,Unknown
+11898182026,3301,muslim_sunni,,POINT (31.0717874 30.5936909),31.0717874,30.5936909,Islam,Sunni Islam,Unknown
+11898182027,3301,muslim_sunni,المسجد القبلي,POINT (31.0712347 30.5957401),31.0712347,30.5957401,Islam,Sunni Islam,Unknown
+11898182028,3301,muslim_sunni,مسجد عمر بن عبدالعزيز,POINT (31.0749 30.5994867),31.0749,30.5994867,Islam,Sunni Islam,Mosque
+11904131569,3100,christian,Saint Anthony and Saint George Coptic Orthodox Church,POINT (31.3557427 30.1147663),31.3557427,30.1147663,Christianity,Christianity,Church
+11914887741,3300,muslim,,POINT (29.892159 31.198209),29.892159,31.198209,Islam,Sunni Islam,Unknown
+11914887974,3300,muslim,,POINT (29.8919852 31.1983929),29.8919852,31.1983929,Islam,Sunni Islam,Unknown
+11914887976,3300,muslim,مسجد الرحمن,POINT (29.9022992 31.1990111),29.9022992,31.1990111,Islam,Sunni Islam,Mosque
+11915625813,3300,muslim,مسجد الفحام,POINT (29.8893588 31.192775),29.8893588,31.192775,Islam,Sunni Islam,Mosque
+11915625814,3300,muslim,,POINT (29.8902185 31.1901683),29.8902185,31.1901683,Islam,Sunni Islam,Unknown
+11915625819,3100,christian,,POINT (29.8902424 31.1907956),29.8902424,31.1907956,Christianity,Christianity,Unknown
+11915625820,3300,muslim,,POINT (29.8892345 31.1918322),29.8892345,31.1918322,Islam,Sunni Islam,Unknown
+11915625833,3300,muslim,مسجد أبو علي,POINT (29.8859864 31.194603),29.8859864,31.194603,Islam,Sunni Islam,Mosque
+11915625834,3300,muslim,مسجد على بك جنينة,POINT (29.8867847 31.1944634),29.8867847,31.1944634,Islam,Sunni Islam,Mosque
+11925996826,3300,muslim,,POINT (31.7840454 30.1638875),31.7840454,30.1638875,Islam,Sunni Islam,Unknown
+11931745233,3301,muslim_sunni,مسجد المنشية,POINT (31.5646596 31.2842556),31.5646596,31.2842556,Islam,Sunni Islam,Mosque
+11943530837,3300,muslim,,POINT (32.4511019 30.1462738),32.4511019,30.1462738,Islam,Sunni Islam,Unknown
+11964615784,3300,muslim,,POINT (29.9183324 31.211989),29.9183324,31.211989,Islam,Sunni Islam,Unknown
+12001194969,3300,muslim,مسجد السوق,POINT (32.0008673 26.2891464),32.0008673,26.2891464,Islam,Sunni Islam,Mosque
+12109180302,3300,muslim,,POINT (31.5982337 30.1603085),31.5982337,30.1603085,Islam,Sunni Islam,Unknown
+12119662935,3301,muslim_sunni,مسجد أبوبكر الصديق بابوصماده,POINT (30.5844966 30.8016264),30.5844966,30.8016264,Islam,Sunni Islam,Mosque
+12139857487,3300,muslim,مسجد عباد الرحمان,POINT (30.9006881 31.0981746),30.9006881,31.0981746,Islam,Sunni Islam,Mosque
+12213499122,3300,muslim,,POINT (33.8571497 27.0798521),33.8571497,27.0798521,Islam,Sunni Islam,Unknown
+12222985658,3301,muslim_sunni,Rahma Mosque,POINT (31.3453426 30.0866465),31.3453426,30.0866465,Islam,Sunni Islam,Mosque
+12235059010,3300,muslim,,POINT (29.8811825 31.2026273),29.8811825,31.2026273,Islam,Sunni Islam,Unknown
+12235878869,3100,christian,,POINT (29.8992748 31.1945369),29.8992748,31.1945369,Christianity,Christianity,Unknown
+12235907236,3300,muslim,,POINT (29.8924288 31.19181),29.8924288,31.19181,Islam,Sunni Islam,Unknown
+12236594181,3100,christian,,POINT (29.9074376 31.1913715),29.9074376,31.1913715,Christianity,Christianity,Unknown
+12236594200,3300,muslim,مسجد سيدى محمد الشاطبى,POINT (29.9141482 31.2109633),29.9141482,31.2109633,Islam,Sunni Islam,Mosque
+12236648311,3300,muslim,,POINT (29.9002756 31.1933681),29.9002756,31.1933681,Islam,Sunni Islam,Unknown
+12236648396,3100,christian,,POINT (29.916343 31.2096901),29.916343,31.2096901,Christianity,Christianity,Unknown
+12242492464,3300,muslim,,POINT (31.6424703 29.9595823),31.6424703,29.9595823,Islam,Sunni Islam,Unknown
+12242492465,3300,muslim,,POINT (31.6318702 29.9494686),31.6318702,29.9494686,Islam,Sunni Islam,Unknown
+12242492466,3300,muslim,,POINT (31.6289467 29.9320995),31.6289467,29.9320995,Islam,Sunni Islam,Unknown
+12242492467,3300,muslim,,POINT (31.6243708 29.9407391),31.6243708,29.9407391,Islam,Sunni Islam,Unknown
+12252504079,3300,muslim,,POINT (31.4096385 29.8447526),31.4096385,29.8447526,Islam,Sunni Islam,Unknown
+12252504080,3300,muslim,,POINT (31.3957661 29.8553724),31.3957661,29.8553724,Islam,Sunni Islam,Unknown
+12252504084,3300,muslim,,POINT (31.3715082 29.8499312),31.3715082,29.8499312,Islam,Sunni Islam,Unknown
+12252504086,3300,muslim,,POINT (31.3822129 29.8439127),31.3822129,29.8439127,Islam,Sunni Islam,Unknown
+12252539234,3300,muslim,,POINT (31.4197022 29.8592269),31.4197022,29.8592269,Islam,Sunni Islam,Unknown
+12252539239,3300,muslim,,POINT (31.4205766 29.8544396),31.4205766,29.8544396,Islam,Sunni Islam,Unknown
+12252539240,3300,muslim,,POINT (31.4159417 29.8553654),31.4159417,29.8553654,Islam,Sunni Islam,Unknown
+12252539247,3300,muslim,,POINT (31.4263326 29.8526995),31.4263326,29.8526995,Islam,Sunni Islam,Unknown
+12252539248,3300,muslim,,POINT (31.4269924 29.852981),31.4269924,29.852981,Islam,Sunni Islam,Unknown
+12252539249,3300,muslim,,POINT (31.4323568 29.8526437),31.4323568,29.8526437,Islam,Sunni Islam,Unknown
+12252539250,3300,muslim,,POINT (31.4322442 29.8567681),31.4322442,29.8567681,Islam,Sunni Islam,Unknown
+12252539251,3300,muslim,,POINT (31.4269093 29.8562889),31.4269093,29.8562889,Islam,Sunni Islam,Unknown
+12252539298,3300,muslim,,POINT (31.4255333 29.8560424),31.4255333,29.8560424,Islam,Sunni Islam,Unknown
+12260550733,3300,muslim,,POINT (31.4110494 29.7023704),31.4110494,29.7023704,Islam,Sunni Islam,Unknown
+12260550734,3300,muslim,,POINT (31.3985248 29.714622),31.3985248,29.714622,Islam,Sunni Islam,Unknown
+12334312252,3300,muslim,مسجد ابو بكر الصديق,POINT (31.1574693 29.9946251),31.1574693,29.9946251,Islam,Sunni Islam,Mosque
+12343784343,3300,muslim,,POINT (31.2975943 29.8571188),31.2975943,29.8571188,Islam,Sunni Islam,Unknown
+12343874861,3300,muslim,,POINT (31.2571734 30.0349095),31.2571734,30.0349095,Islam,Sunni Islam,Unknown
+12408309207,3300,muslim,,POINT (35.4162715 23.9826287),35.4162715,23.9826287,Islam,Sunni Islam,Unknown
+12478418414,3301,muslim_sunni,مسجد كوم النص,POINT (30.6783367 31.1865706),30.6783367,31.1865706,Islam,Sunni Islam,Mosque
+12478418415,3301,muslim_sunni,مسجد صحبة الخير,POINT (30.6769926 31.1855743),30.6769926,31.1855743,Islam,Sunni Islam,Mosque
+12478418416,3301,muslim_sunni,مسجد عمرو بن العاص,POINT (30.6791053 31.1847501),30.6791053,31.1847501,Islam,Sunni Islam,Mosque
+12483470252,3300,muslim,khan,POINT (31.5057664 29.9732233),31.5057664,29.9732233,Islam,Sunni Islam,Unknown
+12483820926,3300,muslim,,POINT (31.2155291 30.5437851),31.2155291,30.5437851,Islam,Sunni Islam,Unknown
+12584497503,3301,muslim_sunni,مسجد الأشراف,POINT (29.5877825 30.8598926),29.5877825,30.8598926,Islam,Sunni Islam,Mosque
+12631236228,3300,muslim,مسجد المتوكل,POINT (31.6408361 30.1714013),31.6408361,30.1714013,Islam,Sunni Islam,Mosque
+12631280919,3300,muslim,مسجد الرحمن الرحيم,POINT (31.639274 30.168509),31.639274,30.168509,Islam,Sunni Islam,Mosque
+12631286258,3300,muslim,مسجد أحباب المصطفى,POINT (31.6409978 30.1597994),31.6409978,30.1597994,Islam,Sunni Islam,Mosque
+12640044211,3300,muslim,مسجد الشناوي البحري,POINT (30.4465504 30.842619),30.4465504,30.842619,Islam,Sunni Islam,Mosque
+12640055507,3300,muslim,مسجد الشناوي الشرقي,POINT (30.4467939 30.8399333),30.4467939,30.8399333,Islam,Sunni Islam,Mosque
+12729760351,3300,muslim,مسجد الفردوس,POINT (31.2228276 30.0111185),31.2228276,30.0111185,Islam,Sunni Islam,Mosque
+12729760353,3300,muslim,مسجد التوحيد,POINT (31.2273546 30.0153336),31.2273546,30.0153336,Islam,Sunni Islam,Mosque
+12729765692,3300,muslim,مسجد الخلوتي,POINT (31.2499859 30.0396564),31.2499859,30.0396564,Islam,Sunni Islam,Mosque
+12730196526,3300,muslim,مسجد اليسر,POINT (31.2247121 30.0129314),31.2247121,30.0129314,Islam,Sunni Islam,Mosque
+12730239172,3300,muslim,مسجد المقياس,POINT (31.2239436 30.013789),31.2239436,30.013789,Islam,Sunni Islam,Mosque
+12732127599,3300,muslim,مسجد أم القرى,POINT (31.2248263 30.0118517),31.2248263,30.0118517,Islam,Sunni Islam,Mosque
+12732137011,3300,muslim,مسجد النور,POINT (31.2276906 30.0258581),31.2276906,30.0258581,Islam,Sunni Islam,Mosque
+12732137012,3300,muslim,مسجد الأندلس,POINT (31.2255225 30.0176647),31.2255225,30.0176647,Islam,Sunni Islam,Mosque
+12732137013,3300,muslim,مسجد السبيل,POINT (31.2257399 30.0127189),31.2257399,30.0127189,Islam,Sunni Islam,Mosque
+12732149472,3300,muslim,مسجد الهدى,POINT (31.2623206 30.0655957),31.2623206,30.0655957,Islam,Sunni Islam,Mosque
+12732190654,3300,muslim,مسجد الفرنساوي,POINT (31.2275223 30.0096166),31.2275223,30.0096166,Islam,Sunni Islam,Mosque
+12734613100,3300,muslim,جامع البنات,POINT (31.2544449 30.0467795),31.2544449,30.0467795,Islam,Sunni Islam,Mosque
+12734648690,3300,muslim,مسجد و سبيل الجنبلاط,POINT (31.2481352 30.0392141),31.2481352,30.0392141,Islam,Sunni Islam,Mosque
+12817872841,3300,muslim,,POINT (31.4900513 30.9664986),31.4900513,30.9664986,Islam,Sunni Islam,Unknown
+12839646448,3300,muslim,مسجد الدَّوَدة,POINT (31.2134533 30.1036034),31.2134533,30.1036034,Islam,Sunni Islam,Mosque
+12880596237,3300,muslim,,POINT (34.4951518 28.4851209),34.4951518,28.4851209,Islam,Sunni Islam,Unknown
+12995998680,3300,muslim,مسجد السمري,POINT (31.2117387 30.0341297),31.2117387,30.0341297,Islam,Sunni Islam,Mosque
+12995998681,3300,muslim,مسجد الإيمان,POINT (31.2123729 30.0351638),31.2123729,30.0351638,Islam,Sunni Islam,Mosque
+13011524867,3100,christian,,POINT (32.5596805 25.3776096),32.5596805,25.3776096,Christianity,Christianity,Unknown
+13011542824,3300,muslim,,POINT (32.4474834 25.3274602),32.4474834,25.3274602,Islam,Sunni Islam,Unknown
+13039856634,3300,muslim,مسجد شريبة,POINT (31.2299117 30.0157186),31.2299117,30.0157186,Islam,Sunni Islam,Mosque
+13060164156,3300,muslim,مسجد الايمان,POINT (31.224903 30.0103132),31.224903,30.0103132,Islam,Sunni Islam,Mosque
+13074502085,3300,muslim,,POINT (31.7156633 30.215775),31.7156633,30.215775,Islam,Sunni Islam,Unknown
+13092291443,3300,muslim,مسجدظ الصيرفى,POINT (31.2151077 30.0167682),31.2151077,30.0167682,Islam,Sunni Islam,Mosque
+13120518681,3300,muslim,,POINT (31.2574714 29.9600496),31.2574714,29.9600496,Islam,Sunni Islam,Unknown
+13120580945,3100,christian,,POINT (30.6237663 30.2700297),30.6237663,30.2700297,Christianity,Christianity,Unknown
+13120602213,3300,muslim,,POINT (30.7073179 30.2337883),30.7073179,30.2337883,Islam,Sunni Islam,Unknown
+13120632428,3100,christian,,POINT (30.2970788 30.4540997),30.2970788,30.4540997,Christianity,Christianity,Unknown
+13120681124,3300,muslim,,POINT (29.9081591 30.5802657),29.9081591,30.5802657,Islam,Sunni Islam,Unknown
+13120706919,3100,christian,,POINT (30.0150367 30.5450501),30.0150367,30.5450501,Christianity,Christianity,Unknown
+13123708839,3300,muslim,جامع التقوى,POINT (31.0714445 30.0553543),31.0714445,30.0553543,Islam,Sunni Islam,Mosque
+13124869016,3300,muslim,مصلى الرحمن,POINT (30.988991 30.0444937),30.988991,30.0444937,Islam,Sunni Islam,Unknown
+13136462139,3300,muslim,مصلى الهداية,POINT (31.2593404 29.9580514),31.2593404,29.9580514,Islam,Sunni Islam,Unknown
+13138230512,3300,muslim,مسجد الرحمن,POINT (31.7506528 26.4928779),31.7506528,26.4928779,Islam,Sunni Islam,Mosque
+13152561407,3300,muslim,مسجد الرحمن,POINT (31.3361 29.8513942),31.3361,29.8513942,Islam,Sunni Islam,Mosque
+13182026849,3300,muslim,,POINT (31.2288899 30.0156726),31.2288899,30.0156726,Islam,Sunni Islam,Unknown
+13184998611,3300,muslim,مسجد راتب باشا,POINT (31.2297895 30.0200653),31.2297895,30.0200653,Islam,Sunni Islam,Mosque
+13185380218,3300,muslim,مسجد الرحمن,POINT (31.2585916 29.9596696),31.2585916,29.9596696,Islam,Sunni Islam,Mosque
+13185643277,3300,muslim,,POINT (31.2873278 29.9489704),31.2873278,29.9489704,Islam,Sunni Islam,Unknown
+13185654649,3100,christian,,POINT (31.2861746 29.9405288),31.2861746,29.9405288,Christianity,Christianity,Unknown
+13190533839,3300,muslim,مسجد الحاجة رقية,POINT (31.2255931 30.0186896),31.2255931,30.0186896,Islam,Sunni Islam,Mosque
+13190622517,3300,muslim,,POINT (30.9659042 29.9722464),30.9659042,29.9722464,Islam,Sunni Islam,Unknown
+13196376784,3300,muslim,,POINT (31.6243912 30.1654459),31.6243912,30.1654459,Islam,Sunni Islam,Unknown
+13196376871,3300,muslim,,POINT (31.6080011 30.1707034),31.6080011,30.1707034,Islam,Sunni Islam,Unknown
+13196377035,3300,muslim,,POINT (31.6092042 30.1671387),31.6092042,30.1671387,Islam,Sunni Islam,Unknown
+13196377181,3300,muslim,,POINT (31.6078438 30.1627262),31.6078438,30.1627262,Islam,Sunni Islam,Unknown
+13196377318,3300,muslim,,POINT (31.5975319 30.1685221),31.5975319,30.1685221,Islam,Sunni Islam,Unknown
+13197406848,3300,muslim,,POINT (31.0827709 29.8618552),31.0827709,29.8618552,Islam,Sunni Islam,Unknown
+13205472185,3300,muslim,,POINT (32.828354 25.0747725),32.828354,25.0747725,Islam,Sunni Islam,Unknown
+13232212627,3300,muslim,مسجد / الجمعية الزراعية,POINT (31.2984641 30.2984446),31.2984641,30.2984446,Islam,Sunni Islam,Mosque
+13268876564,3300,muslim,مسجد الحمد,POINT (31.2143948 30.0328912),31.2143948,30.0328912,Islam,Sunni Islam,Mosque
+13300092773,3300,muslim,مسجد الشاغول,POINT (31.0526408 30.4659446),31.0526408,30.4659446,Islam,Sunni Islam,Mosque
+13305548488,3300,muslim,,POINT (31.3315921 29.9843062),31.3315921,29.9843062,Islam,Sunni Islam,Unknown
+13305620017,3300,muslim,مصلى,POINT (30.9660261 30.0284519),30.9660261,30.0284519,Islam,Sunni Islam,Unknown
+13327770718,3300,muslim,,POINT (31.0202407 30.0310744),31.0202407,30.0310744,Islam,Sunni Islam,Unknown
+13333730085,3300,muslim,,POINT (30.957153 29.9905704),30.957153,29.9905704,Islam,Sunni Islam,Unknown
+13334155860,3300,muslim,,POINT (31.2074166 29.9850978),31.2074166,29.9850978,Islam,Sunni Islam,Unknown
+13334192107,3300,muslim,,POINT (31.1758013 29.9755516),31.1758013,29.9755516,Islam,Sunni Islam,Unknown
+13334192108,3300,muslim,,POINT (31.1833732 29.9849857),31.1833732,29.9849857,Islam,Sunni Islam,Unknown
+13334195566,3300,muslim,,POINT (31.2314808 29.9803779),31.2314808,29.9803779,Islam,Sunni Islam,Unknown
+13334197288,3300,muslim,,POINT (31.1246474 29.9976654),31.1246474,29.9976654,Islam,Sunni Islam,Unknown
+13336042302,3300,muslim,mosque,POINT (31.1475 29.9651747),31.1475,29.9651747,Islam,Sunni Islam,Mosque
+13340636705,3300,muslim,AlMarasem Masjid,POINT (31.5352517 30.055427),31.5352517,30.055427,Islam,Sunni Islam,Unknown
+13353811903,3301,muslim_sunni,مسجد الإمام مالك,POINT (31.6568691 30.1347215),31.6568691,30.1347215,Islam,Sunni Islam,Mosque
+13368016961,3300,muslim,مسجد قرطبة,POINT (30.5549 30.3935709),30.5549,30.3935709,Islam,Sunni Islam,Mosque
+13376401707,3300,muslim,,POINT (32.6441663 25.7056048),32.6441663,25.7056048,Islam,Sunni Islam,Unknown
+13376401708,3300,muslim,Young Muslims Mosque,POINT (32.6464286 25.7074238),32.6464286,25.7074238,Islam,Sunni Islam,Mosque
+13376826662,3100,christian,كنيسة العذراء مريم و الانبا بولا بالمسلة,POINT (32.8947754 24.0755762),32.8947754,24.0755762,Christianity,Christianity,Church
+13436573393,3300,muslim,مسجد عزبة الشناوي,POINT (31.5640789 31.2890928),31.5640789,31.2890928,Islam,Sunni Islam,Mosque
+13459916085,3100,christian,,POINT (32.8921648 24.0860743),32.8921648,24.0860743,Christianity,Christianity,Unknown
+13480919040,3301,muslim_sunni,مسجد التوحيد,POINT (31.4612837 30.0616851),31.4612837,30.0616851,Islam,Sunni Islam,Mosque
+13506547673,3300,muslim,,POINT (31.2182897 30.0574604),31.2182897,30.0574604,Islam,Sunni Islam,Unknown
+13550935676,3300,muslim,Heraa Mosque,POINT (31.2817359 30.0132371),31.2817359,30.0132371,Islam,Sunni Islam,Mosque
+13565645491,3300,muslim,مسجد الأنصار,POINT (31.1993257 30.0391856),31.1993257,30.0391856,Islam,Sunni Islam,Mosque
+13565673203,3300,muslim,مسجد خاتم المرسلين,POINT (31.2039073 30.0375186),31.2039073,30.0375186,Islam,Sunni Islam,Mosque
+13574531262,3300,muslim,مسجد الفاروق,POINT (31.4671219 30.046396),31.4671219,30.046396,Islam,Sunni Islam,Mosque
+13647687919,3300,muslim,مسجد 28 B,POINT (30.5494231 30.3863617),30.5494231,30.3863617,Islam,Sunni Islam,Mosque
+13652330661,3301,muslim_sunni,مسجد الحمد,POINT (30.9707046 30.0098743),30.9707046,30.0098743,Islam,Sunni Islam,Mosque
+13671446725,3300,muslim,مسجد الفتح,POINT (31.1922162 30.0006288),31.1922162,30.0006288,Islam,Sunni Islam,Mosque
+13671446726,3300,muslim,مسجد الصفا والمروه,POINT (31.1911024 30.0012332),31.1911024,30.0012332,Islam,Sunni Islam,Mosque
+13699740102,3300,muslim,مسجد السيده زينب,POINT (31.4881086 30.0495268),31.4881086,30.0495268,Islam,Sunni Islam,Mosque
+13701312139,3301,muslim_sunni,مسجد الفضالي,POINT (30.0032126 31.2503073),30.0032126,31.2503073,Islam,Sunni Islam,Mosque
+13702444295,3301,muslim_sunni,مسجد الهدى,POINT (31.3744836 30.1267351),31.3744836,30.1267351,Islam,Sunni Islam,Mosque
+13704195238,3301,muslim_sunni,,POINT (31.3404559 30.1181681),31.3404559,30.1181681,Islam,Sunni Islam,Unknown
+13707699401,3100,christian,كنيسة الثلاث مقارات القديسين,POINT (30.3623135 30.4022193),30.3623135,30.4022193,Christianity,Christianity,Church
+13725155154,3300,muslim,,POINT (29.7346956 31.0626735),29.7346956,31.0626735,Islam,Sunni Islam,Unknown
+13744745975,3300,muslim,,POINT (31.6692126 30.0198957),31.6692126,30.0198957,Islam,Sunni Islam,Unknown
+13744797010,3300,muslim,,POINT (31.6417843 30.019066),31.6417843,30.019066,Islam,Sunni Islam,Unknown
+13744797011,3300,muslim,,POINT (31.7026725 30.01532),31.7026725,30.01532,Islam,Sunni Islam,Unknown
+13749567700,3301,muslim_sunni,مسجد التقوى,POINT (30.9960535 30.6895941),30.9960535,30.6895941,Islam,Sunni Islam,Mosque
+13815140506,3300,muslim,,POINT (34.0589234 28.6785566),34.0589234,28.6785566,Islam,Sunni Islam,Unknown
+13817462398,3300,muslim,,POINT (30.8263814 30.5050656),30.8263814,30.5050656,Islam,Sunni Islam,Unknown
+13817462399,3300,muslim,,POINT (30.8506769 30.498537),30.8506769,30.498537,Islam,Sunni Islam,Unknown
+13817462400,3300,muslim,,POINT (30.8277681 30.5029395),30.8277681,30.5029395,Islam,Sunni Islam,Unknown
+13817462401,3300,muslim,,POINT (30.8264056 30.4995215),30.8264056,30.4995215,Islam,Sunni Islam,Unknown
+13850092602,3300,muslim,مسجد شكري لبنة,POINT (31.2773017 29.8565365),31.2773017,29.8565365,Islam,Sunni Islam,Mosque
+13902043092,3300,muslim,,POINT (31.4785956 29.9629136),31.4785956,29.9629136,Islam,Sunni Islam,Unknown
+13905981941,3300,muslim,مسجد الرحمة,POINT (31.2134061 30.03612),31.2134061,30.03612,Islam,Sunni Islam,Mosque
+13905981945,3300,muslim,مسجد حلمي ثابت,POINT (31.3312033 30.082639),31.3312033,30.082639,Islam,Sunni Islam,Mosque
+13909346880,3301,muslim_sunni,مسجد الهدى بمدينة الياسمين,POINT (31.4446803 30.0639779),31.4446803,30.0639779,Islam,Sunni Islam,Mosque
+13909353752,3301,muslim_sunni,Al Hamza Mosque,POINT (31.4458502 30.0729808),31.4458502,30.0729808,Islam,Sunni Islam,Mosque
+13909380038,3301,muslim_sunni,Green Heights school mosque,POINT (31.442575 30.0690945),31.442575,30.0690945,Islam,Sunni Islam,Mosque
+13927953060,3100,christian,مطرانية الشهيد العظيم مارجرجس,POINT (31.2158661 30.0189113),31.2158661,30.0189113,Christianity,Christianity,Unknown
+13942619957,3300,muslim,مسجد الهدى,POINT (31.145854 29.9913186),31.145854,29.9913186,Islam,Sunni Islam,Mosque
+13942648297,3300,muslim,مسجد السلام,POINT (31.1446711 29.9910057),31.1446711,29.9910057,Islam,Sunni Islam,Mosque
+13959777890,3300,muslim,مسجد التوحيد,POINT (31.1220208 30.8967365),31.1220208,30.8967365,Islam,Sunni Islam,Mosque
+13973754662,3106,christian_orthodox,كنيسة القديسان العظيمان الانبا شنودة والانبا كاراس با,POINT (31.2055076 29.9868069),31.2055076,29.9868069,Christianity,Eastern Orthodox,Church
+13976362614,3106,christian_orthodox,كنيسة ماربولس الرسول بالعمرانية,POINT (31.1923456 29.9888825),31.1923456,29.9888825,Christianity,Eastern Orthodox,Church
+13992557509,3301,muslim_sunni,مسجد الجابري,POINT (31.2793614 29.784405),31.2793614,29.784405,Islam,Sunni Islam,Mosque
+14018838876,3301,muslim_sunni,مسجد بنت الصديق,POINT (30.9750382 30.0448864),30.9750382,30.0448864,Islam,Sunni Islam,Mosque
+14052243249,3300,muslim,,POINT (31.086165 29.9536333),31.086165,29.9536333,Islam,Sunni Islam,Unknown
+14070398984,3300,muslim,مسجد مصر الكبير,POINT (31.754807 30.001729),31.754807,30.001729,Islam,Sunni Islam,Mosque
+14070964078,3300,muslim,قاعة صلاة,POINT (31.7563998 30.0008676),31.7563998,30.0008676,Islam,Sunni Islam,Unknown
+14070974184,3300,muslim,ساحة الصلاة الرئيسية,POINT (31.7544451 30.0028029),31.7544451,30.0028029,Islam,Sunni Islam,Unknown
+14076866109,3300,muslim,مسجد عباد الرزاق,POINT (30.0150063 31.280412),30.0150063,31.280412,Islam,Sunni Islam,Mosque
+14079039460,3301,muslim_sunni,مسجد النور,POINT (31.3854326 30.0501206),31.3854326,30.0501206,Islam,Sunni Islam,Mosque
+14084616482,3301,muslim_sunni,,POINT (31.4951702 30.0440331),31.4951702,30.0440331,Islam,Sunni Islam,Unknown
+14088889303,3301,muslim_sunni,مسجد الصحابه,POINT (31.5191154 30.0340574),31.5191154,30.0340574,Islam,Sunni Islam,Mosque
+14092779865,3301,muslim_sunni,مسجد الطلائع,POINT (31.4863234 30.0520541),31.4863234,30.0520541,Islam,Sunni Islam,Mosque
+14092836743,3301,muslim_sunni,مسجد عصافير الجنه,POINT (31.4886387 30.0436172),31.4886387,30.0436172,Islam,Sunni Islam,Mosque
+14093363114,3300,muslim,مسجد قباء,POINT (29.960775 31.2113643),29.960775,31.2113643,Islam,Sunni Islam,Mosque
+14093406303,3300,muslim,مسجد الشهيد سعيد محمد سماحة,POINT (29.9631305 31.2154558),29.9631305,31.2154558,Islam,Sunni Islam,Mosque
+14093441085,3300,muslim,مسجد الرائد الشهيد محمد درويش الحمزاوي,POINT (29.9217984 31.1876012),29.9217984,31.1876012,Islam,Sunni Islam,Mosque
+14093586913,3300,muslim,مسجد القدس,POINT (29.9761312 31.2199041),29.9761312,31.2199041,Islam,Sunni Islam,Mosque
+14094801753,3301,muslim_sunni,,POINT (31.5393665 29.9655433),31.5393665,29.9655433,Islam,Sunni Islam,Unknown
+14097173719,3107,christian_protestant,الكنيسه الإنجيليه,POINT (31.5184864 30.0174355),31.5184864,30.0174355,Christianity,Protestant,Unknown
+14097185406,3301,muslim_sunni,مسجد مالك المللك,POINT (31.5190895 30.019713),31.5190895,30.019713,Islam,Sunni Islam,Mosque
+14097334088,3300,muslim,مسجد نفق شبرا,POINT (31.2446873 30.0641755),31.2446873,30.0641755,Islam,Sunni Islam,Mosque
+14097365965,3300,muslim,مصلى مجمع رمسيس الخدمي,POINT (31.2437211 30.061409),31.2437211,30.061409,Islam,Sunni Islam,Unknown
+14098637138,3301,muslim_sunni,مسجد أحمد مؤنس,POINT (31.5216281 30.0382815),31.5216281,30.0382815,Islam,Sunni Islam,Mosque
+14099245941,3300,muslim,مسجد علي بن ابي طالب,POINT (31.2111387 30.0423805),31.2111387,30.0423805,Islam,Sunni Islam,Mosque
+14099435486,3301,muslim_sunni,مسجد السلاب,POINT (31.5215755 30.0269803),31.5215755,30.0269803,Islam,Sunni Islam,Mosque
+14099444649,3301,muslim_sunni,مسجد المسك,POINT (31.5479636 29.9955964),31.5479636,29.9955964,Islam,Sunni Islam,Mosque
+14099602202,3301,muslim_sunni,مسجد نور الفؤاد,POINT (31.4489584 30.0545144),31.4489584,30.0545144,Islam,Sunni Islam,Mosque
+14099916269,3300,muslim,مسجد القومية الكبير,POINT (29.9917068 31.1184097),29.9917068,31.1184097,Islam,Sunni Islam,Mosque
+14099923608,3300,muslim,مسجد عباد الرحمن,POINT (29.995376 31.1193944),29.995376,31.1193944,Islam,Sunni Islam,Mosque
+14100060187,3300,muslim,مسجد قرية الزهور,POINT (29.1614339 30.8212753),29.1614339,30.8212753,Islam,Sunni Islam,Mosque
+14103443965,3300,muslim,مسجد الميرغني,POINT (29.9019401 31.1898813),29.9019401,31.1898813,Islam,Sunni Islam,Mosque
+14106060297,3301,muslim_sunni,مسجد المستشارين,POINT (31.4943 30.0355824),31.4943,30.0355824,Islam,Sunni Islam,Mosque
+14106082488,3301,muslim_sunni,مسجد روضة الأزهر,POINT (31.4943932 30.0414691),31.4943932,30.0414691,Islam,Sunni Islam,Mosque
+14106190992,3301,muslim_sunni,مسجد فاطمة الشربتلي,POINT (31.4451058 30.0051677),31.4451058,30.0051677,Islam,Sunni Islam,Mosque
+14107011012,3100,christian,بازيليك العذراء سيدة فاتيما للكلدان,POINT (31.3444088 30.10585),31.3444088,30.10585,Christianity,Christianity,Unknown
+14107186503,3300,muslim,مسجد عبد الله مكاوي,POINT (31.212745 30.0371829),31.212745,30.0371829,Islam,Sunni Islam,Mosque
+14108088480,3300,muslim,مسجد موسى,POINT (31.2152908 30.0309376),31.2152908,30.0309376,Islam,Sunni Islam,Mosque
+14108449162,3300,muslim,مسجد ابو سرحة,POINT (30.0323551 31.2385282),30.0323551,31.2385282,Islam,Sunni Islam,Mosque
+14108518098,3300,muslim,مسجد ابو سليمان الكبير,POINT (29.9800802 31.2253823),29.9800802,31.2253823,Islam,Sunni Islam,Mosque
+14108518289,3300,muslim,مسجد النور,POINT (29.9794336 31.2250637),29.9794336,31.2250637,Islam,Sunni Islam,Mosque
+14111298414,3300,muslim,,POINT (31.3204795 29.851584),31.3204795,29.851584,Islam,Sunni Islam,Unknown
+14111298778,3300,muslim,,POINT (31.3330706 29.8707497),31.3330706,29.8707497,Islam,Sunni Islam,Unknown
+14111357047,3300,muslim,مسجد الامام الذهبي,POINT (31.4685057 30.0552031),31.4685057,30.0552031,Islam,Sunni Islam,Mosque
+14111476878,3300,muslim,مسجد كرموز,POINT (29.8983532 31.177944),29.8983532,31.177944,Islam,Sunni Islam,Mosque
+14111503472,3300,muslim,مسجد سيدي علي السماك,POINT (29.9051371 31.1807937),29.9051371,31.1807937,Islam,Sunni Islam,Mosque
+14111541939,3300,muslim,مسجد,POINT (29.9012608 31.1778153),29.9012608,31.1778153,Islam,Sunni Islam,Mosque
+14111638607,3300,muslim,مسجد بدر,POINT (29.8999114 31.1751308),29.8999114,31.1751308,Islam,Sunni Islam,Mosque
+14112054516,3300,muslim,مسجد,POINT (29.9107662 31.1821649),29.9107662,31.1821649,Islam,Sunni Islam,Mosque
+14114073173,3300,muslim,Masjid syaikh Solah ja'fari,POINT (31.2698862 30.0470576),31.2698862,30.0470576,Islam,Sunni Islam,Unknown
+14114229498,3100,christian,كنيسة القديس العظيم الانبا ابرام,POINT (29.9171532 31.1917474),29.9171532,31.1917474,Christianity,Christianity,Church
+14114692425,3300,muslim,مسجد الدغيدي,POINT (29.9020839 31.1792559),29.9020839,31.1792559,Islam,Sunni Islam,Mosque
+14116128092,3300,muslim,Masjid al Fath,POINT (31.1645483 29.9755214),31.1645483,29.9755214,Islam,Sunni Islam,Unknown
+14116154117,3300,muslim,Sidi Ahmad Al -Dardir Mosque,POINT (31.2606756 30.0447512),31.2606756,30.0447512,Islam,Sunni Islam,Mosque
+14116244016,3300,muslim,Masjid Duwaidar,POINT (31.2639702 30.0439358),31.2639702,30.0439358,Islam,Sunni Islam,Unknown
+14116244164,3300,muslim,Maasjid Jamaluddin Istidar,POINT (31.263219 30.0506982),31.263219,30.0506982,Islam,Sunni Islam,Unknown
+14124205770,3300,muslim,مسجد الصباح,POINT (31.1441202 29.9883704),31.1441202,29.9883704,Islam,Sunni Islam,Mosque
+14124243665,3300,muslim,مسجد الرحمة,POINT (31.1579539 29.9971857),31.1579539,29.9971857,Islam,Sunni Islam,Mosque
+14124244541,3300,muslim,مسجد نصر الدين,POINT (31.2046521 30.0109579),31.2046521,30.0109579,Islam,Sunni Islam,Mosque
+14124349574,3300,muslim,مسجد الشيخ شفيق,POINT (31.179369 30.0056054),31.179369,30.0056054,Islam,Sunni Islam,Mosque
+14125016372,3300,muslim,مسجد السيسي,POINT (31.1508353 29.978987),31.1508353,29.978987,Islam,Sunni Islam,Mosque
+14128693144,3300,muslim,مسجد كفر نصار,POINT (31.1330636 29.9920767),31.1330636,29.9920767,Islam,Sunni Islam,Mosque
+14128707319,3300,muslim,مصلى موقف 28,POINT (31.1339096 29.9908212),31.1339096,29.9908212,Islam,Sunni Islam,Unknown
+14136936419,3300,muslim,مسجد جمعية المحافظة على القرآن الكريم,POINT (31.1982059 30.0138198),31.1982059,30.0138198,Islam,Sunni Islam,Mosque
+14140464383,3300,muslim,مسجد الشهيد النقيب عمر خالد سلامة,POINT (29.9147743 31.1857146),29.9147743,31.1857146,Islam,Sunni Islam,Mosque
+14140529225,3300,muslim,مسجد التوحيد,POINT (29.924943 31.1903066),29.924943,31.1903066,Islam,Sunni Islam,Mosque
+14140595136,3100,christian,كاتدرائية البشارة والملاك غبريال,POINT (29.9702889 31.2220979),29.9702889,31.2220979,Christianity,Christianity,Cathedral
+14140596735,3300,muslim,مسجد الاسراء,POINT (29.9668122 31.2212264),29.9668122,31.2212264,Islam,Sunni Islam,Mosque
+14140627779,3300,muslim,مسجد الشهيد اللواء ابراهيم عبد القادر حمدي,POINT (29.9870536 31.2220517),29.9870536,31.2220517,Islam,Sunni Islam,Mosque
+14141046271,3300,muslim,مسجد جندي شهيد علي ابراهيم امين,POINT (30.0274708 31.2026082),30.0274708,31.2026082,Islam,Sunni Islam,Mosque
+14142886124,3300,muslim,مسجد فاطمة الزهراء,POINT (29.9608858 31.2143266),29.9608858,31.2143266,Islam,Sunni Islam,Mosque
+14143103263,3301,muslim_sunni,آل ياسر,POINT (31.4865437 30.0085072),31.4865437,30.0085072,Islam,Sunni Islam,Unknown
+14143138270,3300,muslim,مسجد الصابرين والتنعيم,POINT (30.0123184 31.2590909),30.0123184,31.2590909,Islam,Sunni Islam,Mosque
+14143190410,3100,christian,كنيسة القديسين مكسيموس ودوماديوس والقوي الانبا موسى,POINT (30.0113362 31.2600501),30.0113362,31.2600501,Christianity,Christianity,Church
+14143421221,3301,muslim_sunni,مسجد المدينه المنوره,POINT (31.516234 30.0551485),31.516234,30.0551485,Islam,Sunni Islam,Mosque
+14143459351,3102,christian_catholic,كتدرائية العذراء مريم,POINT (31.5165943 30.0520006),31.5165943,30.0520006,Christianity,Catholic,Unknown
+14145319463,3301,muslim_sunni,مسجد القوي العزيز,POINT (31.5306406 30.0517394),31.5306406,30.0517394,Islam,Sunni Islam,Mosque
+14145333140,3106,christian_orthodox,العذراء والأنبا بيشوي,POINT (31.4570681 30.0100942),31.4570681,30.0100942,Christianity,Eastern Orthodox,Unknown
+14148506375,3300,muslim,مسجد الرحمن الرحيم,POINT (31.1359808 29.9898594),31.1359808,29.9898594,Islam,Sunni Islam,Mosque
+14155703569,3301,muslim_sunni,,POINT (31.5212154 30.0153066),31.5212154,30.0153066,Islam,Sunni Islam,Unknown
+14155773832,3301,muslim_sunni,,POINT (31.492959 30.0505642),31.492959,30.0505642,Islam,Sunni Islam,Unknown
+14155947747,3301,muslim_sunni,مسجد سيف الاسلام,POINT (31.3400581 30.1054703),31.3400581,30.1054703,Islam,Sunni Islam,Mosque
+14155962325,3300,muslim,مسجد التقوى,POINT (31.3352718 30.1047458),31.3352718,30.1047458,Islam,Sunni Islam,Mosque
+14156060107,3301,muslim_sunni,عبد الرحمن بن عوف,POINT (31.5189252 30.0700337),31.5189252,30.0700337,Islam,Sunni Islam,Unknown
+14156109247,3106,christian_orthodox,دير ماريوحنا الحبيب بطمس,POINT (31.5530385 30.0915968),31.5530385,30.0915968,Christianity,Eastern Orthodox,Monastery
+14156124455,3106,christian_orthodox,جاردينيا,POINT (31.3949093 30.0714307),31.3949093,30.0714307,Christianity,Eastern Orthodox,Unknown

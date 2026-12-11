@@ -1,0 +1,241 @@
+osm_id,religion,amenity,landuse,tourism,name,name_en,denomination,wikidata,lon,lat
+relation/2061990,christian,,,,دير القديسة كاترينا,Saint Catherine's Monastery of Mount Sinai,orthodox,Q185362,33.9760416,28.5559367
+relation/4753553,christian,monastery,,,دير الأنبا مقار,Monastery of Saint Macarius,coptic_orthodox,,30.4762324,30.2916155
+way/24783991,christian,place_of_worship,,,كنيسة البازليك,Basilica Church Heliopolis,catholic,,31.3251926,30.0936137
+way/28847332,christian,place_of_worship,,,كاتدرائية سانت ماري,Saint Mary Cathedral Al-Zeitoun,coptic_orthodox,,31.316305,30.1044928
+way/28863977,christian,place_of_worship,,,الكنيسة المرقسية الكبرى بكلوت بك,Saint Mark's Coptic Orthodox Cathedral in Azbakeya,,,31.2487315,30.0571052
+way/29975362,christian,place_of_worship,,,الكاتدرائية المرقسية,Saint Mark's Cathedral,coptic_orthodox,Q1581553,29.8996311,31.1984052
+way/32690683,christian,place_of_worship,,,القديسة مريم,St. Mariam,,,31.3409525,30.0637603
+way/52218006,christian,place_of_worship,,,كنيسة السيدة العذراء و القديس أثناسيوس,St. Mary and St. Athansius Church,catholic,,31.3334435,30.0546776
+way/81469290,christian,place_of_worship,,,كنيسة السيدة العذراء مريم,,orthodox,,31.3334125,30.0825801
+way/98246972,christian,place_of_worship,,,كنيسة البشارة الأرمنية الكسليكية,Armenian Catholic Cathedral of Annunciation,armenian_catholic,Q28519128,31.2395441,30.0467916
+way/98250751,christian,place_of_worship,,,كنيسة سان جوزيف للاباء الفرنسيسكان,St. Josef Church (desserved by Franciscans),roman_catholic,,31.2438984,30.0477804
+way/103072482,christian,place_of_worship,,,دير مارمينا بمريوط,Saint Mina Monastery in Mariut,,,29.6668344,30.8534431
+way/107418162,christian,place_of_worship,,,مار جرجس,St George's Orthodox Church,,Q126920709,31.3395054,30.1081097
+way/142391283,christian,monastery,religious,,دير الأنبا أنطونيوس,Monastery of Saint Anthony,orthodox,Q112628765,32.3502741,28.9238087
+way/169323231,christian,place_of_worship,,,كنيسة القديس اثناثيوس,Saint Athanassios Church,,,31.2251533,30.1852551
+way/169326897,christian,place_of_worship,,,كنيسة مار مرقس,Mary Marcus Church,,,31.2460303,30.094512
+way/169327110,christian,place_of_worship,,,كنيسة العدرا والملاك,Church of the Virgin and the Angel,,,31.248125,30.0971124
+way/170016209,christian,place_of_worship,,,كنيسة السيدة العذراء والقديس مارمرقس,Saint Mary and St. Marckos church,,,30.9197681,29.959507
+way/197960952,christian,place_of_worship,,attraction,كنيسة المغارة والشهيدين سرجيوس وواخس,"Cavern Church, and The Martyrs Sergius and Bacchus",coptic_orthodox,Q2965718,31.2306554,30.0062615
+way/210145984,christian,place_of_worship,,,كنيسة العذراء مريم,,,,30.5153981,30.3859739
+way/210732707,christian,place_of_worship,,,Holy Family Roman Catholic Community,,roman_catholic,,31.2654728,29.9593424
+way/210736403,christian,place_of_worship,,,The Curch of St John the Baptist,,,,31.2665832,29.9604301
+way/235670178,christian,place_of_worship,,,دير الشهيد مارجرجس بكوتسيكا,,,,31.2795799,29.9344184
+way/259650172,christian,place_of_worship,,,دير القديس مكاريوس,,,,30.288648,29.0863479
+way/300665263,christian,,,attraction,دير سمان,Saint Simeon Monastery,,Q3320333,32.8757717,24.0947147
+way/319004743,christian,,religious,,دير الأنبا سمعان الخراز,Saint Samaan The Tanner Monastery,coptic_orthodox,,31.2754164,30.0316702
+way/322841930,christian,place_of_worship,,,كنيسة سانت فاتيما,Basilica of Our Lady of Fatima,catholic,Q5052324,31.3445034,30.1058718
+way/326938597,christian,place_of_worship,,attraction,كتدرائية الملاك جبريل,Archangel Michael Cathedral for Coptic Orthodox,coptic_orthodox,Q131265047,32.8905126,24.0829025
+node/328954748,christian,place_of_worship,,,مار يوسف,Mar Youssef,,,31.2303668,30.0096227
+node/328955627,christian,place_of_worship,,,كنيسة أبو سفن,Saint Mercurius Church in Coptic Cairo,,Q7401898,31.2308439,30.0125111
+way/329381540,christian,place_of_worship,,,كنيسة سيدة السلام,Sayyidat As-Salam Church,coptic_catholic,,34.2969303,27.8844352
+way/329548899,christian,place_of_worship,,,Cathedral of All Saints Who Live in Heaven,Cathedral of All Saints Who Live in Heaven,coptic_orthodox,,34.295383,27.8879442
+node/329991947,christian,place_of_worship,,,الكنيسة المارونيه,Maronite Church,maronite,,31.3270685,30.0937603
+node/329992717,christian,place_of_worship,,,القلب المقدس,Eglise du Sacre-Coeur,,,31.3343131,30.0946817
+node/329992756,christian,place_of_worship,,,Immaculee conception,Immaculee conception,,,31.336844,30.0948931
+node/329992929,christian,place_of_worship,,,القديسة تيريز,Sainte Therese,,,31.3344351,30.0924588
+node/330151682,christian,place_of_worship,,,كنيسة القيامة,Al-Keyamah Church,,,31.2519055,30.0611629
+node/330151894,christian,place_of_worship,,,القديسة مريم,Saint Mary Church Faggalah,,,31.2502283,30.0607346
+node/330152005,christian,place_of_worship,,,كنيسة رؤاساء الملائكة,Roassa' Al-Malaeka Church,,,31.253931,30.0625447
+node/330152034,christian,place_of_worship,,,كاتدرائية الأرمن,Armenian Cathedral,,,31.2536307,30.0636588
+node/330153415,christian,place_of_worship,,,كنيسة القديس أنطونيوس الكبير,Great St. Antonio Church,,,31.2546177,30.059588
+node/330160485,christian,place_of_worship,,,سانتا دميانا,Santa Demiana,,,31.2368221,30.0574281
+node/330162899,christian,place_of_worship,,,الصعود,Assumption,,,31.255336,30.0504211
+node/330163939,christian,place_of_worship,,,مار مينا,St Mina,,,31.2363992,30.0252258
+node/331166343,christian,place_of_worship,,,سانت تيريزا,Saint Therese,,,31.2480012,30.0844143
+node/331166542,christian,place_of_worship,,,كنيسة الملاك ميخائيل بخماروية,Angel Michail Church,,,31.2474004,30.0833746
+node/331422296,christian,place_of_worship,,,عين شمس الإنجيلية,Ain Shams Evangelical,,,31.323075,30.128387
+way/333028542,christian,place_of_worship,,,Deir al-Arbain,,greek_orthodox,,33.9652115,28.5359256
+way/333028820,christian,,religious,,أرض الكنيسة الأرثوذكسية,,greek_orthodox,,33.9835834,28.5556091
+way/333028841,christian,,religious,,أرض الكنيسة الأرثوذكسية,,greek_orthodox,,33.9803893,28.5558779
+way/336004896,christian,place_of_worship,,,Monastery of Saint Macarius the Great,,coptic_orthodox,,30.4756388,30.2920777
+way/378107408,christian,place_of_worship,,,كنيسة السيدة العذراء مريم,Blessed Virgin Mary Church,orthodox,,31.4763346,30.0652481
+node/414554343,christian,place_of_worship,,,كنيسة مار أطنازيوس,St. Athanasios Church,,,31.2863125,30.011208
+way/420391135,christian,place_of_worship,,,كنيسة مريم العذراء,Virgin Mary Church,,,31.2316186,30.0069787
+way/422434859,christian,place_of_worship,,,كنيسة مار يوسف,Saint Joseph's Church,,,31.2202004,30.0622891
+way/459054511,christian,place_of_worship,,,مار مرقص,Saint Mark,coptic_orthodox,,31.2754543,30.072329
+way/459056951,christian,place_of_worship,,,Saints Peter and Paul,,coptic_orthodox,,31.2750423,30.0717655
+way/476726261,christian,place_of_worship,,,Church of Archangel Michael,,,,32.646105,25.6997737
+node/493191894,christian,place_of_worship,,,ميشل أنجيل,Mickael Angel,,,31.2328384,29.9979707
+way/512321930,christian,place_of_worship,,,Monastery of the Martyrs,,,,31.7914082,26.5982724
+way/515100191,christian,place_of_worship,,,Red Monastery,,coptic_orthodox,,31.6199145,26.5547453
+way/520698791,christian,place_of_worship,,,White Monastery,,,Q202661,31.6457342,26.5345534
+way/523637916,christian,place_of_worship,,,Al Ibrahimia Church,,greek_orthodox,,29.926758,31.2131791
+way/527246366,christian,place_of_worship,,,Church of the Great Martyr St. George the Martyr Barbara,,,,31.2228884,29.9939266
+way/547713993,christian,place_of_worship,,,Saint Mark,,,,31.0910973,29.9724084
+way/566174217,christian,place_of_worship,,,كنيسة الشهيد العظيم مار جرجس,Church of St. George the Great Martyr,coptic_orthodox,Q12236327,30.6414623,31.1318812
+way/583459047,christian,place_of_worship,,,Saint Anthony Church,,,,30.7493975,28.1117409
+way/641487873,christian,place_of_worship,,,كنيسه الملاك,,,,27.231123,31.3402547
+way/655944901,christian,place_of_worship,,,كنيسة سانت كاترين,Saint Catherine Cathedral,roman_catholic,Q1450280,29.8947063,31.194551
+way/655944907,christian,place_of_worship,,,الإغريق الأرتدكس,Cathedral of Evangelismos;Greek Orthodox Patriarchate of Alexandria,greek_orthodox,Q1356821;Q251268,29.895968,31.195215
+way/661386026,christian,place_of_worship,,,كاتدرائية ميلاد المسيح,Cathedral of the Nativity,coptic_orthodox,Q47166968,31.7204295,29.981197
+way/686194642,christian,place_of_worship,,,Kasr El Dobara Evangelical Church,,Evangelical_Church,Q63433351,31.2347799,30.0421628
+way/687256923,christian,place_of_worship,,,saint Mary chruch and The martyr Abanoub,,,,30.6707192,28.3691198
+way/705834570,christian,place_of_worship,,,اجتماع الاخوة,Brethren Church,,,31.3451157,30.0991579
+way/761734538,christian,place_of_worship,,,All Saints,,anglican,Q15179391,31.2237624,30.0580457
+way/762740018,christian,place_of_worship,,,كنيسة سيدة الكرمل للآباء الفرنسيسكان بولاق,Church of Carmelite Lady for Franciscan Padres,,,31.23309,30.0567818
+node/768032236,christian,place_of_worship,,,دير أنبا حور,Dayr al Anba Hur,,,30.7994233,28.0829615
+node/768078789,christian,place_of_worship,,,الأنبا باخوم,Al Anba Bakhum,,,32.833333,24.966667
+node/768087181,christian,place_of_worship,,,دير ريفة,Deir Rifa,,,31.186389,27.078056
+node/768091513,christian,place_of_worship,,,دير الأمير تادرس,Al Amir Tadros Monastery,,,30.966667,27.383333
+node/768095070,christian,place_of_worship,,,دير البراموس,Deir Baramus,,Q4120046,30.2706403,30.3570998
+node/768095209,christian,place_of_worship,,,دير السرياني,Dayr al Siryani,,,30.3548726,30.3178594
+node/768095210,christian,place_of_worship,,,دير الأنبا بشوي,Saint Bishoy Monastery,coptic,Q3320206,30.3600656,30.3190367
+node/768554316,christian,place_of_worship,,,دير الملاك,Dayr al Malak,,,30.866667,27.766667
+node/768556847,christian,place_of_worship,,,دير أبو خشبة,Dayr Abu Khashabah,,,30.875833,29.194722
+node/768557601,christian,place_of_worship,,,دير الميمون,Dayr al Maymun,,Q12212334,31.216667,29.216667
+node/768558466,christian,place_of_worship,,,دير الملاك,Dayr al Malak,,,32.316667,26.066667
+node/768582845,christian,place_of_worship,,,دير الست دميانة,Al Sitt Dimyanna Monastery,,,31.9070457,26.192365
+node/768583075,christian,place_of_worship,,,دير العجائبي,Dayr al Ajaibi,,,32.266667,26.0
+node/768585120,christian,place_of_worship,,,دير الجرنوس,Deir al Garnus,,,30.703889,28.61
+node/768731596,christian,place_of_worship,,,الدير المحرق,Al Dayr al Muharraq,,,30.775,27.380556
+node/768735647,christian,place_of_worship,,,دير القديس مار جرجس,Saint George Monastery,,,32.6984581,25.8282065
+node/768735650,christian,place_of_worship,,,دير أنبا شنودة,Amba Shinuda Monastery,,,32.7,25.85
+node/768736223,christian,place_of_worship,,,دير الأنبا تودرس المحارب,Dayr al Muharib / Saint Tawdros,koptic,,32.5891158,25.7169435
+node/768736250,christian,place_of_worship,,,دير الأنبا باخوم,Dayr al Anba Bakhum,,Q14207565,32.7,25.7
+node/768738364,christian,place_of_worship,,,دير الشهداء,Dayr al Shuhada,,,32.543056,25.255556
+node/768753349,christian,place_of_worship,,,دير درنكة,Deir Durunka,,,31.168056,27.110833
+node/768769484,christian,place_of_worship,,,دير أبي سيفين,Abi Seifein Monastery,,,31.25,29.933333
+node/768769500,christian,place_of_worship,,,دير العذراء,Dayr al Adhra,,,31.25,29.95
+node/768809676,christian,place_of_worship,,,دير مار بقطر,Mari Buqtur Monastery,,,32.833333,25.85
+node/768810648,christian,place_of_worship,,,دير الوسطاني,Al Wastani Monastery,,,31.783333,26.6
+node/768810735,christian,place_of_worship,,,دير الانبا صموئيل,Deir Samweil,,Q14207574,30.5079375,28.9123982
+way/771788817,christian,place_of_worship,,,مار مينا,Mar Mina,,,31.2308914,29.9967887
+way/771817571,christian,place_of_worship,,attraction,دير العذراء - السريان,Monastery of Saint Mary Deipara,coptic,,30.3592893,30.3188437
+way/772030018,christian,place_of_worship,,,Église Saint Georges,,,,31.2447995,30.0564458
+way/772537747,christian,place_of_worship,,,Evangelical Presbyterian Church,Evangelical Presbyterian Church,presbyterian,,31.2476176,30.0539653
+way/773085991,christian,place_of_worship,,,Cathedral of the Blessed Virgin Mary,Cathedral of the Blessed Virgin Mary,coptic_orthodox,Q137425697,32.6447981,25.7054116
+way/774515225,christian,place_of_worship,,,كنيسة العذراء مريم,,,,27.2432976,31.3542376
+way/783415665,christian,place_of_worship,,,كنيسة مار مرقس بالمعادي,St. Mark Maadi,coptic_orthodox,,31.265096,29.9632489
+way/801409083,christian,place_of_worship,,,"Saint Mary, Lady of Kneeling Church","Saint Mary, Lady of Kneeling Church",coptic,,31.2467033,30.0654463
+way/908330437,christian,place_of_worship,,,مصلى للثالوث المقدس,Chapel to the Holy Trinity,,,33.9752457,28.5386413
+way/921858078,christian,place_of_worship,,,كنيسة الرسولين الأنجيلين مارمرقس و مارلوقا,,orthodox,,31.2978142,29.9969956
+way/922017271,christian,place_of_worship,,,كنيسة السيدة العذراء مريم,,orthodox,,31.2838229,30.0666866
+way/922976164,christian,place_of_worship,,,العائلة المقدسة,,catholic,,31.3114804,30.1047198
+way/922977953,christian,place_of_worship,,,كنيسة السيدة العذراء (الظهور),,orthodox,,31.3154438,30.1046732
+node/969756018,christian,place_of_worship,,,دير الأنبا بولا,Saint Paul Monastery,,Q488773,32.5506905,28.8474343
+way/1008237824,christian,place_of_worship,,,كنيسه نجع الدير,Naga El Deer Church,,,31.8058234,26.4059352
+way/1057242854,christian,place_of_worship,,,كنيسة الشهيد العظيم إبي سيفين بأبيوها,The Great Martyr Abi Sefein Church in Abnuha,coptic_orthodox,,30.830111,27.9672406
+way/1057701992,christian,place_of_worship,,,كنيسة السيدة العذراء مريم ايبارشية أسوان و توابعها,Saint Mary Church Edfu,coptic_orthodox,,32.8769898,24.9764549
+way/1057706666,christian,place_of_worship,,,كنيسة مارجرجس في غمازة الكبرى,Saint George Church in Ghammaza Al Kobra,,,31.3001205,29.7116034
+way/1067251945,christian,monastery,,,دير السيدة العذراء مريم والشهيد العظيم مرقوريوس أبو سيفين,Monastery of the Virgin Mary and the Great Martyr Mercurius (Abou Seifain),orthodox,,31.7021028,30.2025605
+way/1067255105,christian,place_of_worship,,,كنيسة القديس العظيم الأنبا هرمينا السائح,Church of Saint Hermina the Anchorite,orthodox,,31.6945772,30.2126515
+way/1124094350,christian,place_of_worship,,,كاتدرائية مار مرقس الأنجليكانية,Saint Mark Anglican Cathedral,anglican,Q110259801,29.8943632,31.1974104
+way/1124108678,christian,place_of_worship,,,Sacred Heart Catholic Church,,catholic,,29.928485,31.2171162
+node/1133540892,christian,place_of_worship,,,كنيسة وكالة البلح,Wekalet Al-Balah Church,,,31.2283884,30.0609441
+way/1175361568,christian,place_of_worship,,,كنيسة العهد الجديد,,,,30.7084863,28.3108652
+way/1175765761,christian,,,,الكنيسة الانجيلة المشيخية,,,,30.8366355,28.0032973
+way/1176542042,christian,place_of_worship,,,كنيسة السيدة العذراء والانبا ابرام بالشرفا,,,,30.77077,28.1178426
+way/1176929380,christian,place_of_worship,,,Basilica of St. Therese of the Child Jesus,Basilica of St. Therese of the Child Jesus,catholic,Q4255555,31.2461867,30.0849348
+way/1178018879,christian,place_of_worship,,,Saint George Coptic Church,Saint George Coptic Church,coptic_orthodox,Q124645578,29.9143481,31.2064627
+node/1179120699,christian,place_of_worship,,,كنيسة القديسين,Al-Qiddissin,coptic_orthodox,Q17130584,29.9919724,31.2631918
+way/1190013796,christian,place_of_worship,,,كنيسة السبتية,Adventist Church,,,31.3137327,30.094206
+node/1190059095,christian,place_of_worship,,,كنيسة السيدة العذراء,Al-Sayeda Al-Azraa Church,,,29.6650027,30.8520493
+node/1190059182,christian,place_of_worship,,,كاتدرائية مارمينا,Marmina Cathedral,,,29.6661722,30.8515518
+way/1190220460,christian,place_of_worship,,,كنيسة السيدة العذراء العمرانية,St Mary church,,,31.2026928,30.0051063
+node/1194575835,christian,place_of_worship,,,كنيسة مصرالجديدة الإنجيلية,Heliopolis Evangelical Church,evangelical,,31.3279636,30.0911699
+way/1203850096,christian,place_of_worship,,,Cathedral of the Resurrection (Coptic Rite),,catholic,,29.9029744,31.2009216
+way/1229272963,christian,place_of_worship,religious,,Church of Saint Paula,,coptic_orthodox,,31.2760087,30.0310386
+way/1229272972,christian,place_of_worship,,,Church of Saint Mark,,catholic,,31.2755133,30.0305986
+way/1230273207,christian,place_of_worship,,,دير القديس سمعان الخراز,Virgin Mary and St. Simon the Tanner Cathedral,coptic_orthodox,,31.2767974,30.0306561
+way/1239971242,christian,place_of_worship,,,كنيسة القديس يوسف البار,Saint Joseph Church,,,31.8388405,26.4985877
+way/1240729445,christian,,religious,attraction,الكنيسة المعلقة,Hanging Church,coptic_orthodox,Q2422298,31.2301665,30.0052517
+way/1244575533,christian,,religious,attraction,كنيسة القديس جورج,Saint George's Church,greek_orthodox,Q4255568,31.2300186,30.00654
+way/1244575543,christian,,religious,attraction,كنيسة القديسة برباره الأثرية,Saint Barbara Church,coptic_orthodox,Q7401018,31.2313165,30.006132
+way/1246333023,christian,place_of_worship,,,دير الأبا إرميا,Deir Apa Jeremiah,,,31.2193434,29.8664148
+way/1253926528,christian,place_of_worship,,,كنيسة الأرمن الكاثوليك,,armenian_catholic,Q124643957,29.8967296,31.1994659
+way/1268833729,christian,monastery,religious,,دير القديس الانبا بلامون السائح للاقباط الأرثوذكس بالقصر و الصياد,Monastery of Saint Palaemon,coptic_orthodox,,32.3077704,26.0639326
+way/1268833730,christian,place_of_worship,,,كاتدرائية رئيس الملائكة الجليل ميخائيل بالرحمانية قبلى إيبارشيه دشنا و توابعها,,coptic_orthodox,,32.2982182,26.0657991
+way/1281362878,christian,place_of_worship,,,St. Mark's Church,St. Mark's Church,coptic_orthodox,Q125865811,30.4205056,31.4049719
+way/1283187417,christian,place_of_worship,,,Church of Martyr St.Abanoub,,,,33.8336225,27.2183164
+way/1284300558,christian,place_of_worship,,,كنيسة السيدة العذراء مريم و القديس القوى الأنبا موسى,Saint Mary and St. Moses the Black Coptic Orthodox Church,coptic_orthodox,Q130426928,29.892219,31.1989117
+way/1296400037,christian,place_of_worship,,,Mivida Church,,,,31.5343317,30.0163466
+way/1324391527,christian,place_of_worship,,,كنيسة الدبانة,,,Q112764051,29.8970074,31.1974948
+way/1415957470,christian,place_of_worship,,,كنيسة المسيح الملك,,catholic,,31.3934443,31.0504169
+way/1419965285,christian,place_of_worship,,,الكنيسة اليونانية,,romanian_orthodox,,31.3825044,31.0465711
+way/1419966167,christian,place_of_worship,,,الانجيلية,,anglican,,31.383272,31.0455552
+way/1420034989,christian,place_of_worship,,,كنيسة القديس نيقولاوس,,romanian_orthodox,,31.38745,31.0441531
+node/1432767400,christian,place_of_worship,,,First Baptist Church of Cairo Egypt,,baptist,,31.2467716,30.0961269
+node/1433946827,christian,place_of_worship,,,Damyana,Damyana,,,31.3893295,31.2948754
+way/1456649995,christian,place_of_worship,,,كنيسة السيدة العذراء مريم و الأنبا صمؤيل,St. Samual Church,,,30.9789915,30.0571771
+way/1457586069,christian,place_of_worship,,,كنيسة الشهيد أبي سيفين والأنبا مقار,Church of Saint Mercerius and Saint Macarius,orthodox,,31.4487936,30.0664839
+way/1470903214,christian,place_of_worship,,,كاتدرائية مار مرقص,St. Mark Cathedral,roman_catholic,,31.2422527,30.0688669
+way/1473650364,christian,place_of_worship,,,كنيسة الأنبا بيشوي,,orthodox,,31.2893027,29.9583499
+node/1495717757,christian,place_of_worship,,,كنيسة السيدة العذراء بمم,Al-Sayeda Al-Azraa' Church,,,30.9064976,30.6829537
+node/1496506702,christian,place_of_worship,,,كنيسة ماري يوحنا,Mary Johanna Church,,,31.2166599,30.1750126
+node/1497279388,christian,place_of_worship,,,كنيسة العذراء الاثرية,Al-Azraa' Al-Athareya Church,,,31.257479,30.1797756
+node/1497853117,christian,place_of_worship,,,بيت ايل,Beet Eil,,,31.2091272,30.1800089
+node/1497863807,christian,place_of_worship,,,كنيسة ماري جرجس قليوب البلد,Mary Girgis Church,coptic_orthodox,,31.2049751,30.1788866
+node/1497885446,christian,place_of_worship,,,كنيسة السيدة العذراء القناطر الخيرية,Al Qanatir al Khairiya Virgin Mary Church,,,31.1368685,30.1952643
+way/1518777035,christian,place_of_worship,,,كنيسة القديس العظيم يوحنا المعمدان بالقوصية,Church of the Great Saint John the Baptist in Qusiyah,coptic_orthodox,,30.8143547,27.4396663
+way/1518777036,christian,place_of_worship,,,كنيسه الملاك غبريال بالقوصيه,Church of the Archangel Gabriel in Qusiyah,coptic_orthodox,,30.8124606,27.4382886
+way/1530040580,christian,place_of_worship,,,كنيسة العلمين,Al Alamein Church,,,28.9028201,30.8475037
+way/1573805856,christian,place_of_worship,,,كنيسة السيدة العذراء مريم,,catholic,,31.5164928,30.0519795
+way/1573807974,christian,place_of_worship,,,الكنيسة الإنجيلية,,protestant,,31.5184664,30.01742
+node/2710018090,christian,place_of_worship,,,Deir Abū Fānā,,coptic_orthodox,Q11256333,30.698018,27.8452619
+node/3165347188,christian,place_of_worship,,,St. George Church Mataria,,orthodox,,31.2976552,30.1260673
+node/3395318194,christian,place_of_worship,,,مصلى سانت بانتاليمون,Chapel of St. Pantalaimon,,,33.967514,28.5476308
+node/3665856203,christian,place_of_worship,,,Church of Christ كنيسة المسيح,,,,31.3250699,30.0973686
+node/3841904030,christian,place_of_worship,,,كنيسة الملاك مخائيل,,,,29.9527212,31.222477
+node/4349054902,christian,place_of_worship,,,Maadi Evangelical Church,,,,31.2576594,29.9644928
+node/4421290689,christian,place_of_worship,,,كنيسة مارمرقس كليوباترا,St Markos Church Cleopatra,coptic_orthodox,,31.3296252,30.0924362
+node/4500144689,christian,place_of_worship,,,كنيسة ابونا عبد المسيح المناهري مطاي المنيا,,,,30.7747491,28.3970606
+node/4518035489,christian,place_of_worship,,,كنيسة السيدة العذراء,,,,31.1644318,30.9647079
+node/4530991990,christian,place_of_worship,,,دير الانبا انطونيوس,Monastery of Saint Anthony,,,32.3519493,28.9265248
+node/4612364092,christian,place_of_worship,,,كنيسة العذراء والملاك ميخائيل,St Mary and archangel Mikhail,,,31.3332165,30.1255743
+node/4754435231,christian,place_of_worship,,,كنيسه مارمرقس,,catholic,,31.2728005,30.7405664
+node/5314628360,christian,place_of_worship,,,Virgin Mary's Church / Massarra,,coptic_orthodox,,31.2433125,30.0732591
+node/5317142837,christian,place_of_worship,,,Virgin Mary Church,,coptic_orthodox,,31.2009451,30.0335065
+node/5420143273,christian,place_of_worship,,,كنيسة القديس الانبا شنوده,,,,31.844378,26.3685757
+node/5475422270,christian,place_of_worship,,,كنيسة رئيس الملائكة الجليل ميخائيل,,orthodox,,31.0816582,29.084417
+node/5510611423,christian,place_of_worship,,,كاتدرائية مار يوسف المارونية,St. Jospeh Maronite Cathedral,,,31.2600086,30.0649415
+node/5551676104,christian,place_of_worship,,,Blessed Virgin Mary,,,,31.8346011,31.5164763
+node/5976468132,christian,place_of_worship,,,كنيسة العذراء والبابا كرولوس,Virgin Mary and Pope Cyril VI,coptic_orthodox,,31.2438382,30.0987292
+node/6008183686,christian,place_of_worship,,,كنيسة العذراء مريم بالمعادي,,coptic,,31.2560628,29.952406
+node/6176575482,christian,place_of_worship,,,Church of Archangle Michael,,,,31.3733763,30.1002739
+node/6182222499,christian,place_of_worship,,,Gebel al Teir,,coptic,,30.747868,28.2804732
+node/6182222717,christian,place_of_worship,,,Gebel al-Teir,,coptic_orthodox,,30.7487025,28.2783204
+node/6568600106,christian,place_of_worship,,,Roman Catholic Church,Roman Catholic Church,roman_catholic,,32.6426967,25.7022672
+node/6579727670,christian,place_of_worship,,,كنيسة الانبا بولا,,orthodox,,31.3366771,30.0778725
+node/6588060400,christian,place_of_worship,,,Saint Teresa Catholic Church,,catholic,,32.89907,24.0960704
+node/6595710485,christian,place_of_worship,,,الكنيسة الكاثوليكية اليونانية,Greek Catholic Church,greek_catholic,,29.8925564,31.1960265
+node/7179248086,christian,place_of_worship,,,Saint Theresa Church,Saint Theresa Church,,,32.3074523,31.2673025
+node/7464934913,christian,place_of_worship,,,كنيسة السيدة العذراء,,orthodox,,31.0068003,30.5526623
+node/8269386026,christian,place_of_worship,,,كنيسة الشهيد العظيم مارجرجس,,orthodox,,31.3504636,30.0871934
+node/8279112361,christian,place_of_worship,,,الكنيسه الانجيليه بالناصريه مركز الفتح,,evangelical,,31.1962358,27.205994
+node/8411329878,christian,place_of_worship,,,كنيسة الشهيد العظيم مارجرجس,,orthodox,,31.2989035,30.0887065
+node/8422419806,christian,place_of_worship,,,كنيسة دير الملاك البحرى,,orthodox,,31.2743881,30.0783042
+node/8428421089,christian,monastery,,,دير العذراء مريم,Monastery of the Virgin Mary,,,33.9509905,28.5583219
+node/8461742826,christian,place_of_worship,,,كنيسة مار جرجس منشية الصدر,Mar gerges church,,,31.2871476,30.0821706
+node/8494104864,christian,place_of_worship,,,كنيسة السيدة العذراء والقديس يوحنا الحبيب بجناكليس,Church of Our Lady and St. John,orthodox,,29.9726165,31.2445533
+node/8549600961,christian,place_of_worship,,,مارمرقس,St. Mark's Coptic Orthodox Church,orthodox,,31.5326799,29.9753459
+node/8553739963,christian,place_of_worship,,,دار الامير تادرس لرعاية الايتام,,orthodox,,31.3096616,30.100604
+node/9243691594,christian,place_of_worship,,,كنيسة القديس بيشوى طنطا,Saint Bishoy Church Tanta,,,30.9895238,30.7905771
+node/9411241099,christian,place_of_worship,,,كنيسة القديس جورج,Saint George Church,,,30.7589841,28.1489466
+node/9454528094,christian,place_of_worship,,,كنيسة الشهيد العظيم مار جرجس,Saint George Church,orthodox,,31.226525,30.0192756
+node/9569328931,christian,place_of_worship,,,كنسيه الاخلاص,Al Ikhlas Church,,,31.1803797,29.9853502
+node/9787616094,christian,place_of_worship,,,الكنيسة الكاثوليكية,,catholic,,30.8205016,27.9327675
+node/9787616095,christian,place_of_worship,,,الكنيسة الانجيلية,,,,30.8210548,27.9335172
+node/10601458632,christian,place_of_worship,,,Coptic Orthodox Church of St. Mary and St. Mina,,coptic_catholic,,34.3056991,27.8504085
+node/10776540297,christian,place_of_worship,,,كنيسة اسحق القبطية الأرثوذكسية,Issac Coptic Orthodox Church,,,31.2151202,27.2819874
+node/10796679806,christian,place_of_worship,,,كاثدرالية مار مرقس القبطية,Saint Mark cathedral,,,32.3188262,31.2310387
+node/10867001998,christian,place_of_worship,,,كنيسه السيده العذراء ومار مينا والبابا كيرلس,,orthodox,,31.3522421,30.2024024
+node/10948508705,christian,place_of_worship,,,Church of the Martyrs of the Faith and Homeland,Church of the Martyrs of the Faith and Homeland,,,30.6785818,28.3526945
+node/11697381108,christian,place_of_worship,,,كنيسة الأنبا أنطونيوس - زهراء المعادي,,orthodox,,31.3234309,29.9699363
+node/11784654508,christian,place_of_worship,,,كنيسة الشهيد العظيم مارجرجس الروماني بالرحمانية قبلي,,coptic,,32.2952371,26.0674612
+node/11896004446,christian,place_of_worship,,,الكنيسة السويسرية,Protestant Church of Alexandria,protestant,Q125869568,29.8946089,31.1989451
+node/11904131569,christian,place_of_worship,,,Saint Anthony and Saint George Coptic Orthodox Church,,,,31.3557427,30.1147663
+node/13376826662,christian,place_of_worship,,,كنيسة العذراء مريم و الانبا بولا بالمسلة,,,,32.8947754,24.0755762
+node/13707699401,christian,place_of_worship,,,كنيسة الثلاث مقارات القديسين,,,,30.3623135,30.4022193
+node/13927953060,christian,place_of_worship,,,مطرانية الشهيد العظيم مارجرجس,Diocese Great Martyr St. George,,,31.2158661,30.0189113
+node/13956463218,christian,,,,Virgin Mary,,,,31.3082103,30.1206382
+node/13973754662,christian,place_of_worship,,,كنيسة القديسان العظيمان الانبا شنودة والانبا كاراس بالعمرانية,,orthodox,,31.2055076,29.9868069
+node/13976362614,christian,place_of_worship,,,كنيسة ماربولس الرسول بالعمرانية,,orthodox,,31.1923456,29.9888825
+node/14114229498,christian,place_of_worship,,,كنيسة القديس العظيم الانبا ابرام,The Great Saint Abraam Church,,,29.9169639,31.1916889
+node/14140595136,christian,place_of_worship,,,كاتدرائية البشارة والملاك غبريال,Cathedral of the Annunciation and Archangel Gabriel,,,29.9702889,31.2220979
+node/14143190410,christian,place_of_worship,,,كنيسة القديسين مكسيموس ودوماديوس والقوي الانبا موسى,"Church of Saints Maximus, Domadios, and Saint Moses the Strong",,,30.0113362,31.2600501
+node/14145333140,christian,place_of_worship,,,العذراء والأنبا بيشوي,The Virgin Mary and Saint Bishoy,orthodox,,31.4570681,30.0100942
+node/14156109247,christian,place_of_worship,,,دير ماريوحنا الحبيب بطمس,,orthodox,,31.5530385,30.0915968
+node/14156124455,christian,place_of_worship,,,جاردينيا,,orthodox,,31.3949093,30.0714307
+node/14158190215,christian,place_of_worship,,,السيده العذراء ومارمينا,,orthodox,,31.3725479,30.0568514

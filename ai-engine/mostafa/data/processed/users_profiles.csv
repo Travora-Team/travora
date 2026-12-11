@@ -1,0 +1,101 @@
+﻿user_id,preferred_religion,interest_type,max_visit_duration_min,preferred_region,pilgrimage_interest
+USER_001,Islam,Architecture,30,Delta & Coast,True
+USER_002,Heritage,Quick Visit,30,Sinai,False
+USER_003,All,Architecture,90,Greater Cairo,False
+USER_004,Christianity,History,60,Delta & Coast,False
+USER_005,Islam,Quick Visit,60,Delta & Coast,True
+USER_006,Islam,History,30,Sinai,True
+USER_007,Islam,Quick Visit,120,Greater Cairo,True
+USER_008,All,Quick Visit,60,Sinai,False
+USER_009,Christianity,Spirituality,120,Greater Cairo,True
+USER_010,All,History,60,All,False
+USER_011,Islam,Architecture,120,Upper Egypt,True
+USER_012,Heritage,Architecture,90,Upper Egypt,False
+USER_013,All,History,120,Upper Egypt,False
+USER_014,Islam,Architecture,90,Sinai,False
+USER_015,Islam,Architecture,90,All,True
+USER_016,Islam,History,120,Greater Cairo,False
+USER_017,Islam,Quick Visit,90,Delta & Coast,False
+USER_018,Christianity,History,30,Greater Cairo,True
+USER_019,Christianity,Quick Visit,90,Delta & Coast,True
+USER_020,Islam,Architecture,60,Greater Cairo,False
+USER_021,Christianity,Architecture,120,All,False
+USER_022,Islam,Architecture,30,Delta & Coast,True
+USER_023,Islam,Spirituality,120,Sinai,False
+USER_024,Islam,Quick Visit,60,Greater Cairo,False
+USER_025,Christianity,Spirituality,60,Greater Cairo,False
+USER_026,All,Spirituality,60,Delta & Coast,True
+USER_027,Islam,History,90,Sinai,True
+USER_028,Christianity,Spirituality,90,Sinai,True
+USER_029,Christianity,History,120,All,False
+USER_030,Islam,History,120,Sinai,False
+USER_031,Christianity,Spirituality,30,Sinai,True
+USER_032,Islam,Quick Visit,30,Sinai,False
+USER_033,Islam,Quick Visit,120,Upper Egypt,False
+USER_034,Heritage,Quick Visit,90,All,True
+USER_035,Heritage,Quick Visit,60,Greater Cairo,True
+USER_036,All,Quick Visit,120,Delta & Coast,True
+USER_037,Islam,Spirituality,30,Greater Cairo,False
+USER_038,Islam,Spirituality,90,All,False
+USER_039,Christianity,Architecture,120,Delta & Coast,False
+USER_040,Christianity,Quick Visit,120,All,False
+USER_041,Islam,Spirituality,90,Sinai,False
+USER_042,Christianity,Architecture,120,Delta & Coast,False
+USER_043,Islam,Quick Visit,90,Sinai,True
+USER_044,Heritage,History,60,Greater Cairo,False
+USER_045,Islam,Architecture,90,Greater Cairo,True
+USER_046,Christianity,Spirituality,90,Delta & Coast,True
+USER_047,Islam,History,90,Delta & Coast,True
+USER_048,Christianity,History,120,All,True
+USER_049,Christianity,History,120,All,True
+USER_050,Islam,Architecture,90,Sinai,True
+USER_051,Heritage,Spirituality,120,Delta & Coast,False
+USER_052,All,History,30,Greater Cairo,True
+USER_053,Heritage,Quick Visit,30,All,True
+USER_054,All,History,120,All,False
+USER_055,Christianity,History,120,Greater Cairo,False
+USER_056,Heritage,Architecture,90,All,True
+USER_057,Islam,Architecture,60,Sinai,False
+USER_058,Islam,Spirituality,120,Delta & Coast,False
+USER_059,Islam,Quick Visit,30,Greater Cairo,True
+USER_060,Islam,Architecture,90,Delta & Coast,False
+USER_061,Islam,History,120,All,False
+USER_062,Islam,Spirituality,30,All,True
+USER_063,All,History,30,Greater Cairo,True
+USER_064,Islam,History,60,Sinai,False
+USER_065,Islam,Architecture,90,Upper Egypt,False
+USER_066,Christianity,Spirituality,90,Greater Cairo,False
+USER_067,Islam,Quick Visit,60,Upper Egypt,False
+USER_068,All,Quick Visit,60,Upper Egypt,False
+USER_069,Islam,Architecture,90,Sinai,False
+USER_070,Heritage,Architecture,90,Upper Egypt,False
+USER_071,All,Spirituality,120,Upper Egypt,False
+USER_072,Islam,Quick Visit,120,Sinai,False
+USER_073,Islam,Quick Visit,60,Upper Egypt,False
+USER_074,All,Quick Visit,120,Upper Egypt,False
+USER_075,All,History,30,Upper Egypt,False
+USER_076,All,Quick Visit,120,Greater Cairo,True
+USER_077,All,History,120,Greater Cairo,False
+USER_078,Islam,Spirituality,30,Greater Cairo,False
+USER_079,Islam,History,60,Sinai,False
+USER_080,Islam,Spirituality,30,All,False
+USER_081,All,Quick Visit,120,Upper Egypt,False
+USER_082,Christianity,Quick Visit,60,Upper Egypt,True
+USER_083,Islam,Spirituality,120,Sinai,True
+USER_084,Islam,Architecture,30,Upper Egypt,True
+USER_085,Islam,Spirituality,30,Greater Cairo,False
+USER_086,Islam,Architecture,120,All,True
+USER_087,All,History,90,Delta & Coast,False
+USER_088,Christianity,History,90,Upper Egypt,True
+USER_089,All,History,30,Greater Cairo,False
+USER_090,Christianity,Quick Visit,30,Delta & Coast,False
+USER_091,Islam,History,90,All,False
+USER_092,All,Architecture,90,Delta & Coast,True
+USER_093,All,History,120,Greater Cairo,True
+USER_094,Christianity,Spirituality,120,Delta & Coast,False
+USER_095,All,Spirituality,90,Sinai,False
+USER_096,Christianity,Quick Visit,120,Delta & Coast,True
+USER_097,Christianity,Spirituality,120,Upper Egypt,False
+USER_098,Christianity,Architecture,60,Upper Egypt,True
+USER_099,Islam,History,120,Sinai,False
+USER_100,Islam,Quick Visit,30,Greater Cairo,False

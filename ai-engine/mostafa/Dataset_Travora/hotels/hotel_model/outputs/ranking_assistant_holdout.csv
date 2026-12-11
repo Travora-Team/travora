@@ -1,0 +1,5 @@
+query_id,ndcg_at_5,precision_at_5,setting,reviewer_type
+H01,0.3294935004685617,0.0,text_priority,assistant
+H02,0.6285017577619344,0.8,text_priority,assistant
+H03,0.8595003587096537,0.8,text_priority,assistant
+H04,0.5972924695123232,0.6,text_priority,assistant
